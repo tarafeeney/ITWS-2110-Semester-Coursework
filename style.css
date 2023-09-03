@@ -1,0 +1,30 @@
+#goldman-left{
+    float: left;
+    text-align: left;
+}
+#goldman-right{
+    float: right;
+    text-align: right;
+}
+.goldman-tab{
+    display: inline;
+}
+#goldman-selfie{
+    border-radius: 50%;
+}
+#goldman-base-right{
+    display: inline;
+    float: right;
+    text-align: right;
+}
+#goldman-base-left{
+    float: left;
+    display: inline;
+}
+#goldman-baseinfo{
+    display: grid;
+}
+.goldman-inline-baseinfo{
+    display: inline;
+    float: flex;
+}
