@@ -13,10 +13,10 @@ $(document).ready(function (){
         if($(this).html() == "Education"){
             console.log("education");
             $('#goldman-right').html("Expected Graduation: May 2026<br>"+
-            +"<i>"
-                +"Computer Science and<br>"
+            "<i>"+
+                "Computer Science and<br>"
                 +"Information Technology & Web Science"+
-            +"</i>");
+            "</i>");
             //-------
             $('#goldman-left').html("<b>Rensselaer Polytechnic Institue</b>, Troy NY<br>"
             +"Pursuing B.S. (Double Major):<br>"+
