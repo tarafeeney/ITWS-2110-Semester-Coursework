@@ -6,25 +6,37 @@
     float: right;
     text-align: right;
 }
-.goldman-tab{
-    display: inline;
+#goldman-baseinfo{
+    height: 266.67px;
+    background-color: rgb(187, 187, 187);
+    border: 0;
+    margin: 0;
+    padding: 0;
 }
-#goldman-selfie{
-    border-radius: 50%;
+#goldman-portbar{
+    height:100px;
+    background-color: rgba(255, 239, 253, 0.708); 
+}
+.goldman-tab{ 
+    width: 50%;
+    display: inline;
+    text-align: center;
+    margin-right: 5%;
+}
+#goldman-focused{
+    background-color: rgba(255, 210, 249, 0.708); 
 }
 #goldman-base-right{
-    display: inline;
     float: right;
     text-align: right;
 }
 #goldman-base-left{
     float: left;
-    display: inline;
 }
-#goldman-baseinfo{
-    display: grid;
+#goldman-base-middle{
+    float: center;
 }
-.goldman-inline-baseinfo{
-    display: inline;
-    float: flex;
+.goldman-name{
+    text-align: middle;
+    margin: 0;
 }

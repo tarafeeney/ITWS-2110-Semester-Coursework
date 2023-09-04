@@ -1,5 +1,13 @@
 $(document).ready(function (){
+
+    /* ***************************** *
+    EMILY'S TAB CODE FOR HER PORTFOLIO
+    *  ***************************** */
+    //for assigning focus id later on
+    var focused = "";
+    //Controls tab operation and highlighting.
     $('.goldman-tab').click(function (){
+        focused = $(this).html();
         console.log("clicked");
         //===========
         if($(this).html() == "Education"){
@@ -79,5 +87,16 @@ $(document).ready(function (){
             +"<i>Markov Chain Author Bot</i>, Java<br>"+
             "&nbsp&nbsp&nbsp Implemented stochastic model that authored new stories using flexible content");
         }
+
+        //Assigns/unassigns the 'goldman-focused' id to make things look pretty.
+        $('.goldman-tab').each(function (){
+            if($(this).html()==focused){
+                $(this).attr('id', 'goldman-focused');
+                console.log("added attribute goldman-focused to: " + $(this).html());
+            } else if($(this).html()!=focused && (typeof $(this).attr('id') !=='undefined' || $(this).attr('id') !== false)){
+                $(this).removeAttr('id');
+                console.log("removed attribute goldman-focused from: " + $(this).html());
+            }
+        });
     });
 });
