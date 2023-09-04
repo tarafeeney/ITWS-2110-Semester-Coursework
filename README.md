@@ -13,4 +13,7 @@ Dr. Callahan - Help with suggesting VM sudo privelages and connecting github to 
 
 1. Frontend for Ebay.com's Home and Site Navigation functions
 2. Database management for DoorDash
-3. 
+3. Reworking Panera App for smoother Online Ordering and using Rewards
+4. J&J internal inventory alert system - inform management when stock on a product is running low.
+5. Pentesting for the RPI Club Websites.
+**Blurb:** We are a team of five passionate women in CS with a broad range of skills from webdev to machine learning!
