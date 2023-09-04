@@ -16,16 +16,19 @@
     padding: 0;
 }
 #goldman-portbar{
-    height:100px;
+    text-align: center;
+    height: 10em;
+    width: 100%;
     background-color: rgba(255, 239, 253, 0.708); 
 }
 .goldman-tab{ 
-    width: 50%;
+    height: 100%;
+    font-size: 17pt;
     display: inline;
-    text-align: center;
     margin-right: 5%;
 }
 #goldman-focused{
+    width: 20%;
     background-color: rgba(255, 210, 249, 0.708); 
 }
 #goldman-base-right{
