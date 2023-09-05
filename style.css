@@ -1,3 +1,28 @@
+/* GROUP CSS */
+#resume-cards {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:15px;
+}
+
+section {
+    width:17%;
+    height:10%;
+    padding:5px 5px 20px 5px;
+    background-color:rgb(214, 214, 214);
+    border-radius: 10px;
+    text-align: center;
+}
+
+section img {
+    width: 15%;
+}
+
+
 /* EMILY'S CSS */
 
 #goldman-left{
