@@ -241,3 +241,59 @@ nav a {
 .contact-li {
     padding:0px 15px 0px 0px;
 }
+
+/* ELIZABETH'S CSS */
+.rice-h1 {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.rice-h2{
+    text-align: center;
+}
+
+.rice-pic {
+    width: 15%;
+    height: 15%;
+    border-radius: 7px;
+    margin-right: 40px;
+}
+
+.port-page {
+    background:#b6a2ba9b;
+    padding: 30px;
+    border-radius: 14px;
+    margin:10px;
+}
+
+.profile-back {
+    display:flex;
+    -ms-flex-align: center;
+}
+
+.profile-back p {
+    font-size: 20px;
+   
+}
+
+.contact-info {
+    padding:0px 15px 0px 0px;
+}
+
+#rice-info {
+    margin-top:30px;
+    display: flex;
+    flex-flow: row wrap;
+    list-style:none;
+    margin-left: 100px;
+    font: size 15px;
+}
+
+.linkedin-pic {
+    width: 50%;
+    height: 25%;
+    border-radius: 7px;
+    margin-top: 55px;
+    margin-left: 10px;
+    
+}
