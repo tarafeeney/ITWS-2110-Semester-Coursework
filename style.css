@@ -1,5 +1,32 @@
 /* GROUP CSS */
-#resume-cards {
+
+nav {
+    display: flex;
+    justify-content:space-between; 
+    align-items: center;
+    padding: 5px 40px 5px 40px;
+    background: rgb(214, 214, 214);
+}
+
+nav ul {
+    display: flex;
+    list-style: none; 
+}
+
+nav li {
+    padding-left: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#resume-cards, #accomplishment-cards{
     align-items: center;
     display: flex;
     flex-direction: row;
@@ -9,7 +36,7 @@
     gap:15px;
 }
 
-section {
+.personal-resume {
     width:17%;
     height:10%;
     padding:5px 5px 20px 5px;
@@ -18,10 +45,37 @@ section {
     text-align: center;
 }
 
-section img {
-    width: 15%;
+.personal-resume button {
+    margin-top:15px;
+    background-color: rgb(187, 187, 187);
+    border: none;
+    border-radius:30px;
+    text-align: center;
+    text-decoration: none;
+    padding: 5px 10px;
 }
 
+.acc-card {
+    width: 17%;
+    text-align: center;
+}
+
+.acc-card img {
+    margin-top: 15px;
+    width: 60%;
+}
+
+#accomplishments {
+    text-align: center;
+    background-color: rgb(214, 214, 214);
+    padding: 20px;
+}
+
+#meet-the-team {
+    margin-bottom:20px;
+    padding: 15px;
+    text-align:center;
+}
 
 /* EMILY'S CSS */
 

@@ -8,12 +8,23 @@ Checking if an element contains a specific attribute (used when changing focused
 Keeping proportions nice when resizing images: https://www.printsgicleeshop.com/image-resize-calculator/
 
 ### Other help
-Dr. Callahan - Help with suggesting VM sudo privelages and connecting github to the VM through the sudo account.
 
+Dr. Callahan - Help with suggesting VM sudo privelages and connecting github to the VM through the sudo account.
 
 1. Frontend for Ebay.com's Home and Site Navigation functions
 2. Database management for DoorDash
 3. Reworking Panera App for smoother Online Ordering and using Rewards
 4. J&J internal inventory alert system - inform management when stock on a product is running low.
 5. Pentesting for the RPI Club Websites.
-**Blurb:** We are a team of five passionate women in CS with a broad range of skills from webdev to machine learning!
+   **Blurb:** We are a team of five passionate women in CS with a broad range of skills from webdev to machine learning!
+
+Icon attributions:
+UX: <a href="https://www.flaticon.com/free-icons/ux" title="ux icons">Ux icons created by feen - Flaticon</a>
+
+database: <a href="https://www.flaticon.com/free-icons/database" title="database icons">Database icons created by Freepik - Flaticon</a>
+
+bread: <a href="https://www.flaticon.com/free-icons/bread" title="bread icons">Bread icons created by kerismaker - Flaticon</a>
+
+inventory: <a href="https://www.flaticon.com/free-icons/inventory" title="inventory icons">Inventory icons created by BomSymbols - Flaticon</a>
+
+pentesting: <a href="https://www.flaticon.com/free-icons/hacking" title="hacking icons">Hacking icons created by Good Ware - Flaticon</a>
