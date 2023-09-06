@@ -130,7 +130,7 @@ nav a {
     float: left;
 }
 #goldman-base-middle{
-    float: middle;
+    float: center;
 }
 .goldman-name{
     text-align: middle;
@@ -325,6 +325,7 @@ nav a {
   
 }
 
+
 .rice-tab label:hover {
   background:#b6a2ba9b;
 }
@@ -339,7 +340,7 @@ nav a {
   border-radius: 0 0 8px 8px;
   background: #b6a2ba9b;
   transition: 
-    opacity 0.8s ease,
+    opacity 0,
     transform 0.8s ease;
     opacity: 0;
     transform: scale(0.1);
@@ -375,7 +376,9 @@ nav a {
     transform: scale(1);
 }
   
-
+.rice-foot{
+    text-align: center;
+}
 
 
 /* GIULIANNA'S CSS*/

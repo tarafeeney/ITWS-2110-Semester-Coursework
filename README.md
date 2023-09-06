@@ -6,7 +6,8 @@
 
 Checking if an element contains a specific attribute (used when changing focused tab color): https://stackoverflow.com/questions/1318076/jquery-hasattr-checking-to-see-if-there-is-an-attribute-on-an-element
 Keeping proportions nice when resizing images: https://www.printsgicleeshop.com/image-resize-calculator/
-Helped with linking "https://stackoverflow.com/questions/58266029/redirect-to-another-page-by-clicking-image"
+Helped with linking https://stackoverflow.com/questions/58266029/redirect-to-another-page-by-clicking-image
+Helped build tabs - https://discord.com/channels/@me/1069300986465747116/1148668642066694167
 
 ### Other help
 
