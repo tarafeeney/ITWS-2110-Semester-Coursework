@@ -286,7 +286,7 @@ nav a {
     flex-flow: row wrap;
     list-style:none;
     margin-left: 100px;
-    font: size 15px;
+    font-size: 15px;
 }
 
 .linkedin-pic {
