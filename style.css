@@ -25,6 +25,10 @@ nav a {
     color: black;
 }
 
+.team-headshots{
+    width: 100px;
+}
+
 #resume-cards, #accomplishment-cards{
     align-items: center;
     display: flex;
@@ -92,11 +96,11 @@ nav a {
 /* EMILY'S CSS */
 
 .goldman-link:link{
-    color:rgba(255, 227, 251, 0.849);
+    color:black;
     text-decoration: none;
 }
 .goldman-link:visited{
-    color: rgba(255, 202, 247, 0.708);
+    color: black;
     text-decoration: none;
 }
 
