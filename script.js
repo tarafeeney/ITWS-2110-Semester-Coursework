@@ -121,5 +121,25 @@ $(document).ready(function (){
 });
 
 /* ***************************** *
-       ELIZABETH'S TAB CODE FOR HER PORTFOLIO
-    *  ***************************** */
+   ELIZABETH'S TAB CODE FOR HER PORTFOLIO
+*  ***************************** */
+function openTab(tabId) {
+    // Get all tab content elements
+    var tabContents = document.querySelectorAll(".Ricetab-content");
+  
+    // Hide all tab content
+    for (var i = 0; i < tabContents.length; i++) {
+      tabContents[i].style.display = "none";
+    }
+  
+    // Show the selected tab content
+    document.getElementById(tabId).style.display = "block";
+  }
+  
+  document.addEventListener("DOMContentLoaded", function() {
+    openTab('Ricetab1');
+  });
+  
+
+     
+      

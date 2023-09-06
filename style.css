@@ -319,115 +319,46 @@ nav a {
     height: 65%;
     border-radius: 7px;
     margin-top: 15px;
-    margin-left: 10px;
-    
-}
-
-/* Style the tab */
-.tab {
-    overflow: hidden;
-    border: 1px solid #ccc;
-    background-color: #f1f1f1;
-  }
-  
-  /* Style the buttons inside the tab */
-  .tab button {
-    background-color: inherit;
-    float: left;
-    border: none;
-    outline: none;
-    cursor: pointer;
-    padding: 14px 16px;
-    transition: 0.3s;
-    font-size: 17px;
-  }
-  
-  /* Change background color of buttons on hover */
-  .tab button:hover {
-    background-color: #ddd;
-  }
-  
-  /* Create an active/current tablink class */
-  .tab button.active {
-    background-color: #ccc;
-  }
-  
-  /* Style the tab content */
-  .tabcontent {
-    display: none;
-    padding: 6px 12px;
-    border: 1px solid #ccc;
-    border-top: none;
-  }
-
-
-.rice-tab label {
-    display: block;
-    box-sizing: border-box;
-    height: 40px;
-    max-width: 480px;
-    padding: 10px;
-    text-align: center;
-    background: rgba(210, 180, 140, 0.237);
-    cursor: pointer;
-    border-style: solid;
-    border-color: black;  
-}
-
-.rice-tabs {
-  position: relative;
-  display: flex;
-  min-height: 500px;
-  border-radius: 8px 8px 0 0;
-  overflow:visible;
-  margin: 10px;
-}
-
-.rice-tab {
-  flex: 1;
-}
-
-.rice-tab label:hover {
-  background:rgba(210, 180, 140, 0.551);
-}
- 
-.rice-content {
-  position: absolute;
-  left: 0px; 
-  bottom: 0px; 
-  right: 0px;
-  top: 40px; 
-  padding: 20px;
-  border-radius: 0px 0px 8px 8px;
-  background: rgba(210, 180, 140, 0.237);
-  transition: 
-    transform 0.8s ease;
-    opacity: 0;
-}
-
-/* Hide radio buttons */
-.rice-tab [type=radio] {
-    display: none;
-  }
-
-/* When a radio button is checked, and its associated label is clicked, do the following: */
-[type=radio]:checked ~ label ~ .rice-content {
-    /* Make the content visible */
-    opacity: 1;
-} 
-
-/* When a radio button is checked, do the following: */
-[type=radio]:checked ~ label {
-    /* Change the background color to tan*/
-    background:  rgba(210, 180, 140, 0.237);
-    /* Bring the tab to the front */
-    z-index: 2;
+    margin-left: 10px; 
 }
 
 .rice-foot{
     text-align: center;
 }
 
+/* Modify the CSS to make tabs span across the page */
+.Ricetab-container {
+    display: flex;
+    width: 100%;
+    background-color:rgba(210, 180, 140, 0.237);
+    
+  }
+  
+  .Ricetab-button {
+    flex: 1; /* Distribute equal width across tabs */
+    background-color: rgba(179, 152, 118, 0.237);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: rgb(0, 0, 0); /* Text color for tab buttons */
+    text-align: center; /* Center-align tab text */
+    border: 2px solid #333; /* Add border styling */
+    border-radius: 5px; 
+  }
+  
+  .Ricetab-button:hover {
+    background-color: rgba(210, 180, 140, 0.897); 
+  }
+  
+  .Ricetab-content {
+    display: none;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box; /* Include padding in width calculation */
+    background-color: rgba(210, 180, 140, 0.237);
+  }
+  
+  
 
 /* GIULIANNA'S CSS*/
 
