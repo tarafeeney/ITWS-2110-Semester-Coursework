@@ -260,7 +260,7 @@ nav a {
 }
 
 .port-page {
-    background:#b6a2ba9b;
+    background: rgba(210, 180, 140, 0.237);
     padding: 30px;
     border-radius: 14px;
     margin:10px;
@@ -298,6 +298,34 @@ nav a {
     
 }
 
+.rice-content img {
+    float: left;
+    margin-right: 20px;
+    border-radius: 8px;
+  }
+
+.rice-tab label {
+    display: block;
+    box-sizing: border-box;
+    height: 40px;
+    max-width: 480px;
+    padding: 10px;
+    text-align: center;
+    background: rgba(210, 180, 140, 0.237);
+    cursor: pointer;
+    border-style: solid;
+    border-color: black;
+    
+}
+
+/* When a radio button is checked, and its associated label is clicked, do the following: */
+[type=radio]:checked ~ label ~ .rice-content {
+    /* Make the content visible */
+    opacity: 1;
+    /* Restore the content's normal size */
+    transform: scale(1);
+} 
+
 .rice-tabs {
   position: relative;
   display: flex;
@@ -307,27 +335,12 @@ nav a {
   margin: 10px;
 }
 
-
 .rice-tab {
   flex: 1;
 }
 
-.rice-tab label {
-  display: block;
-  box-sizing: border-box;
-  height: 40px;
-  max-width: 480px;
-  padding: 10px;
-  text-align: center;
-  background:#775d899b;
-  cursor: pointer;
-  transition: background 0.5s ease;
-  
-}
-
-
 .rice-tab label:hover {
-  background:#b6a2ba9b;
+  background:rgba(210, 180, 140, 0.551);
 }
 
 .rice-content {
@@ -338,7 +351,7 @@ nav a {
   top: 40px; 
   padding: 20px;
   border-radius: 0 0 8px 8px;
-  background: #b6a2ba9b;
+  background: rgba(210, 180, 140, 0.237);
   transition: 
     opacity 0,
     transform 0.8s ease;
@@ -347,13 +360,10 @@ nav a {
     transform-origin: top left;
   
 }
-
-.rice-content img {
-  float: left;
-  margin-right: 20px;
-  border-radius: 8px;
+  
+.rice-foot{
+    text-align: center;
 }
-
 
 /* Hide radio buttons */
 .rice-tab [type=radio] {
@@ -363,21 +373,9 @@ nav a {
 /* When a radio button is checked, do the following: */
 [type=radio]:checked ~ label {
     /* Change the background color to light purple */
-    background: #b6a2ba9b;
+    background:  rgba(210, 180, 140, 0.237);
     /* Bring the tab to the front */
     z-index: 2;
-}
-  
-/* When a radio button is checked, and its associated label is clicked, do the following: */
-[type=radio]:checked ~ label ~ .rice-content {
-    /* Make the content visible */
-    opacity: 1;
-    /* Restore the content's normal size */
-    transform: scale(1);
-}
-  
-.rice-foot{
-    text-align: center;
 }
 
 
