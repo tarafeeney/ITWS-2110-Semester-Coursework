@@ -1,48 +1,131 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <title>Elizabeth's Resume</title>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-    <script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
-    <script src="script.js"></script>
-  </head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Elizabeth's Resume</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <nav>
+    <img src="./images/team11-logo.png" alt="female symbol w/ headphones logo" id="logo" onclick="window.location.href='index.html';">
+    <ul>
+      <li><a href="morgan-portfolio.html">Morgan</a></li>
+      <li><a href="goldman-portfolio.html">Emily</a></li>
+      <li><a href="rice-portfolio.html">Elizabeth</a></li>
+      <li><a href="farina-portfolio.html">Giulianna</a></li>
+      <li><a href="#">Tara</a></li>
+    </ul>
+  </nav>
 
-  <body>
-    <nav>
-        <img src="./images/team11-logo.png" alt="female symbol w/ headphones logo" id="logo" onclick = "window.location.href='index.html';">
-        <ul>
-          <li><a href="morgan-portfolio.html">Morgan</a></li>
-          <li><a href="goldman-portfolio.html">Emily</a></li>
-          <li><a href="#">Elizabeth</a></li>
-          <li><a href="#">Giulianna</a></li>
-          <li><a href="#">Tara</a></li>
-        </ul>
-    </nav>
-
-      <h1 class="rice-h1">Welcome!</h1>
-    <div class="port-page">
-        <h2 class="rice-h2">Elizabeth Rice's Portfolio</h2>
-        <div class="profile-back">
-          <img src="./images/rice-photo.png" alt="Elizabeths photo" class="rice-pic">
-        <p>
-            Hi everyone! My name is Elizabeth Rice I am from Colonie, New York and I am currently 
-            studying Information Technology and Web Science or ITWS at Rensselaer Polytechnic Institue.
-            A fun fact about me is that I have a 3 year old pet bunny named Chip. I am currently learning 
-            web development to gain more knowledge in both the frontend and backend work of IT.
-        </p>
-        <ul id="rice-info">
-            <li class="contact-info"> <b>Name -</b> Elizabeth Rice</li>
-            <br>
-            <li class="contact-info"> <b>Located -</b> Albany, New York</li>
-            <br>
-            <li class="contact-info"> <b>Phone Number -</b> (518)478-1735</li>
-            <br>
-            <li class="contact-info"> <b>Email -</b> ricee3@rpi.edu</li>
-            <br>
-            <img src="./images/linkedin.png" alt="Elizabeths photo" class="linkedin-pic">
-        </ul>
-        
-      
-        </div>
+  <h1 class="rice-h1">Welcome Everyone!</h1>
+  <div class="port-page">
+    <h2 class="rice-h2">Elizabeth Rice's Portfolio</h2>
+    <div class="profile-back">
+      <img src="./images/rice-photo.png" alt="Elizabeth's photo" class="rice-pic">
+      <p>
+        Hi everyone! My name is Elizabeth Rice I am from Colonie, New York and I am currently 
+        studying Information Technology and Web Science or ITWS at Rensselaer Polytechnic Institute. I recently
+        transferred to RPI from the University of Maryland in the Spring of 2023.
+        I am currently learning web development to gain more knowledge in both the frontend and backend work of IT.
+        A fun fact about me is that I have a 3 year old pet bunny named Chip.
+      </p>
+      <ul id="rice-info">
+        <li class="contact-info"> <b>Name -</b> Elizabeth Rice</li>
+        <li class="contact-info"> <b>Address -</b> 58 West Hearthstone Drive, Colonie NY 12205</li>
+        <li class="contact-info"> <b>Phone Number -</b> (518) 478-1735</li>
+        <li class="contact-info"><b>Email - </b><a href="mailto:ricee3@rpi.edu">ricee3@rpi.edu</a></li>
+        <li class="contact-info"><a href="https://www.linkedin.com/in/elizabeth-rice-665736266/"><img src="./images/linkedin.png" alt="LinkedIn photo" class="linkedin-pic" ></a></li>
+      </ul>
     </div>
+  </div>
+
+  <div class="rice-tabs">
+    <div class="rice-tab">
+      <input type="radio" id="tab-1" name="rice-tabs" checked>
+      <label for="tab-1">Education</label>
+      <div class="rice-content">
+        <h5>Rensselaer Polytechnic Institute</h5>
+        <ul>
+          <li>Major: Information Technology and Web Science</li>
+          <li>Spring 2023-present</li>
+          <li>3.33 GPA</li>
+        </ul>
+
+        <h5>University of Maryland</h5>
+        <ul>
+          <li>Major: Information Science</li>
+          <li>2021-Fall 2022</li>
+          <li>3.53 GPA</li>
+        </ul>
+
+        <h5>South Colonie Central High School</h5>
+        <ul>
+          <li>High School</li>
+          <li>2017-2021</li>
+          <li>4.0 GPA</li>
+          <li>Advanced Regents Diploma</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rice-tab">
+      <input type="radio" id="tab-2" name="rice-tabs">
+      <label for="tab-2">Work</label>
+      <div class="rice-content">
+        <h5>Colonie Youth Center (CYC)</h5>
+        <ul>
+          <li>Counselor</li>
+          <li>Fall 2020-present</li>
+          <li>Supervised children from grades Kindergarten through Eighth grade.</li>
+          <li>Help kids with doing crafts, games, and homework.</li>
+        </ul>
+
+        <h5>Hawaiian Holiday Tanning</h5>
+        <ul>
+          <li>Manager of the Guilderland Store</li>
+          <li>Spring 2023-present</li>
+          <li>Managing up to 5+ employees.</li>
+          <li>In charge of both hiring and training incoming staff.</li>
+        </ul>
+
+        <h5>Cybersecurity Analyst Intern</h5>
+        <ul>
+          <li>Southwest Airlines</li>
+          <li>Summer 2024, May-August</li>
+          <li>Employees all get equal opportunity for learning and personal growth.</li>
+          <li>Interns working in Technology to make an impact on their Team in real-time 
+          projects, work collaboratively with other Technology Interns and workgroups.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rice-tab">
+      <input type="radio" id="tab-4" name="rice-tabs">
+      <label for="tab-4">Skills</label>
+      <div class="rice-content">
+        <ul>
+          <li>HTML, CSS</li>
+          <li>Problem Solving</li>
+          <li>Teamwork</li>
+          <li>Communication</li>
+          <li>Management</li>
+          <li>Critical Thinking</li>
+          <li>Leadership</li>
+          <li>Decision Making</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="rice-foot">
+      <p>
+        Copyright © 2023
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

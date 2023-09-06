@@ -272,7 +272,7 @@ nav a {
 }
 
 .port-page {
-    background:#b6a2ba9b;
+    background: rgba(210, 180, 140, 0.237);
     padding: 30px;
     border-radius: 14px;
     margin:10px;
@@ -298,17 +298,98 @@ nav a {
     flex-flow: row wrap;
     list-style:none;
     margin-left: 100px;
-    font: size 15px;
+    font-size: 15px;
 }
 
 .linkedin-pic {
-    width: 50%;
-    height: 25%;
+    width: 60%;
+    height: 65%;
     border-radius: 7px;
-    margin-top: 55px;
+    margin-top: 15px;
     margin-left: 10px;
     
 }
 
+.rice-content img {
+    float: left;
+    margin-right: 20px;
+    border-radius: 8px;
+  }
+
+.rice-tab label {
+    display: block;
+    box-sizing: border-box;
+    height: 40px;
+    max-width: 480px;
+    padding: 10px;
+    text-align: center;
+    background: rgba(210, 180, 140, 0.237);
+    cursor: pointer;
+    border-style: solid;
+    border-color: black;
+    
+}
+
+/* When a radio button is checked, and its associated label is clicked, do the following: */
+[type=radio]:checked ~ label ~ .rice-content {
+    /* Make the content visible */
+    opacity: 1;
+    /* Restore the content's normal size */
+    transform: scale(1);
+} 
+
+.rice-tabs {
+  position: relative;
+  display: flex;
+  min-height: 500px;
+  border-radius: 8px 8px 0 0;
+  overflow:visible;
+  margin: 10px;
+}
+
+.rice-tab {
+  flex: 1;
+}
+
+.rice-tab label:hover {
+  background:rgba(210, 180, 140, 0.551);
+}
+
+.rice-content {
+  position: absolute;
+  left: 0; 
+  bottom: 0; 
+  right: 0;
+  top: 40px; 
+  padding: 20px;
+  border-radius: 0 0 8px 8px;
+  background: rgba(210, 180, 140, 0.237);
+  transition: 
+    opacity 0,
+    transform 0.8s ease;
+    opacity: 0;
+    transform: scale(0.1);
+    transform-origin: top left;
+  
+}
+  
+.rice-foot{
+    text-align: center;
+}
+
+/* Hide radio buttons */
+.rice-tab [type=radio] {
+    display: none;
+  }
+  
+/* When a radio button is checked, do the following: */
+[type=radio]:checked ~ label {
+    /* Change the background color to light purple */
+    background:  rgba(210, 180, 140, 0.237);
+    /* Bring the tab to the front */
+    z-index: 2;
+}
+
 
 /* GIULIANNA'S CSS*/
+
