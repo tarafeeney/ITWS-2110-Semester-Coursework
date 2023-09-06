@@ -6,6 +6,9 @@
 
 Checking if an element contains a specific attribute (used when changing focused tab color): https://stackoverflow.com/questions/1318076/jquery-hasattr-checking-to-see-if-there-is-an-attribute-on-an-element
 Keeping proportions nice when resizing images: https://www.printsgicleeshop.com/image-resize-calculator/
+HCard sources: 
+- https://www.htmlandcssbook.com/extras/introduction-to-hcard/
+- https://microformats.org/wiki/h-card
 
 ### Other help
 

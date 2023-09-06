@@ -32,7 +32,7 @@ $(document).ready(function (){
             + "Summer, 2021<br><br><br>"
             + "2018-2022");
             //-------
-            $('#goldman-left').html("<i>Undergraduate Research</i>, Mentor: Dr. Brian Callahan<br>"+
+            $('#goldman-left').html("<i>Undergraduate Research</i>, Supervisor: Dr. Brian Callahan<br>"+
             "&nbsp&nbsp&nbsp Evaluating Compiler-Based anti-ROP Mitigations in the OpenBSD Operating System<br>"
             + "<i>Code Coach</i> The Coder School, Syosset, NY (paid position)<br>"+
             "&nbsp&nbsp&nbsp Recruited new students through compelling trial sessions<br>"+
