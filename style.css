@@ -357,7 +357,62 @@ nav a {
     box-sizing: border-box; /* Include padding in width calculation */
     background-color: rgba(210, 180, 140, 0.237);
   }
-  
+  /* Tara's css*/
+       html {
+          width: 100%;
+       }
+
+      body {
+         width: 95%;
+         font-family:'Times New Roman', Times, serif;
+        overflow: hidden;
+      }
+      h1 {
+        text-align: center; 
+        margin: 0;
+        padding: 0;
+        font-variant: small-caps;
+        font-family:'Times New Roman', Times, serif;
+
+      }
+      h2 {
+        text-align:left;
+        width: 50%;
+        margin: 10px 0 0 10px;
+        padding: 0;
+        font-size: 1.1em;
+        font-family:'Times New Roman', Times, serif;
+      }
+      h3{
+        text-align:left;
+        margin:10px 10px 0 90px;
+        font-size:0.9em;
+        font-family:'Times New Roman', Times, serif;
+      }
+      p{
+        text-align:left;
+        margin: 0 0 0 140px;
+      }
+
+      .leader {
+         color:blue;
+      }
+
+
+      #contactInfo {
+        border-top: 2px solid #333;
+        border-bottom: 2px solid #333;
+        padding: 4px 0  4px 0;
+        margin: 0;
+        text-align: center;
+        white-space: nowrap;
+      }
+      #contactInfo li {
+        display: inline;
+        list-style: none;
+        margin: 0 0.25em 0 0.25em;
+      }
+
   
 
 /* GIULIANNA'S CSS*/
