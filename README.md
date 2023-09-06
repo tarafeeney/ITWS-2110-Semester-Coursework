@@ -28,3 +28,5 @@ bread: <a href="https://www.flaticon.com/free-icons/bread" title="bread icons">B
 inventory: <a href="https://www.flaticon.com/free-icons/inventory" title="inventory icons">Inventory icons created by BomSymbols - Flaticon</a>
 
 pentesting: <a href="https://www.flaticon.com/free-icons/hacking" title="hacking icons">Hacking icons created by Good Ware - Flaticon</a>
+
+linking - <a href = "https://stackoverflow.com/questions/58266029/redirect-to-another-page-by-clicking-image" title= "stack flow"> Redirect to another page by Clicking Image </a>
