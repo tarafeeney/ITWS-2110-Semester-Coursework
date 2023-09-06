@@ -91,6 +91,15 @@ nav a {
 
 /* EMILY'S CSS */
 
+.goldman-link:link{
+    color:rgba(255, 227, 251, 0.849);
+    text-decoration: none;
+}
+.goldman-link:visited{
+    color: rgba(255, 202, 247, 0.708);
+    text-decoration: none;
+}
+
 #goldman-left{
     float: left;
     text-align: left;
