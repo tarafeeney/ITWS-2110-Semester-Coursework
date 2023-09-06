@@ -118,9 +118,3 @@ $(document).ready(function (){
     });
        
 });
-
-
-        /* ***************************** *
-      ELIZABETH'S TAB CODE FOR HER PORTFOLIO
-    *  ***************************** */
-   

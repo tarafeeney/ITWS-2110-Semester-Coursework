@@ -298,12 +298,6 @@ nav a {
     
 }
 
-.rice-content img {
-    float: left;
-    margin-right: 20px;
-    border-radius: 8px;
-  }
-
 .rice-tab label {
     display: block;
     box-sizing: border-box;
@@ -314,17 +308,8 @@ nav a {
     background: rgba(210, 180, 140, 0.237);
     cursor: pointer;
     border-style: solid;
-    border-color: black;
-    
+    border-color: black;  
 }
-
-/* When a radio button is checked, and its associated label is clicked, do the following: */
-[type=radio]:checked ~ label ~ .rice-content {
-    /* Make the content visible */
-    opacity: 1;
-    /* Restore the content's normal size */
-    transform: scale(1);
-} 
 
 .rice-tabs {
   position: relative;
@@ -345,39 +330,41 @@ nav a {
 
 .rice-content {
   position: absolute;
-  left: 0; 
-  bottom: 0; 
-  right: 0;
+  left: 0px; 
+  bottom: 0px; 
+  right: 0px;
   top: 40px; 
   padding: 20px;
-  border-radius: 0 0 8px 8px;
+  border-radius: 0px 0px 8px 8px;
   background: rgba(210, 180, 140, 0.237);
   transition: 
     opacity 0,
     transform 0.8s ease;
     opacity: 0;
-    transform: scale(0.1);
-    transform-origin: top left;
-  
-}
-  
-.rice-foot{
-    text-align: center;
 }
 
 /* Hide radio buttons */
 .rice-tab [type=radio] {
     display: none;
   }
-  
+
+/* When a radio button is checked, and its associated label is clicked, do the following: */
+[type=radio]:checked ~ label ~ .rice-content {
+    /* Make the content visible */
+    opacity: 1;
+} 
+
 /* When a radio button is checked, do the following: */
 [type=radio]:checked ~ label {
-    /* Change the background color to light purple */
+    /* Change the background color to tan*/
     background:  rgba(210, 180, 140, 0.237);
     /* Bring the tab to the front */
     z-index: 2;
 }
 
+.rice-foot{
+    text-align: center;
+}
 
 /* GIULIANNA'S CSS*/
 
