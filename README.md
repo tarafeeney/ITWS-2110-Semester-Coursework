@@ -6,6 +6,7 @@
 
 Checking if an element contains a specific attribute (used when changing focused tab color): https://stackoverflow.com/questions/1318076/jquery-hasattr-checking-to-see-if-there-is-an-attribute-on-an-element
 Keeping proportions nice when resizing images: https://www.printsgicleeshop.com/image-resize-calculator/
+Helped with linking "https://stackoverflow.com/questions/58266029/redirect-to-another-page-by-clicking-image"
 
 ### Other help
 
@@ -29,4 +30,4 @@ inventory: <a href="https://www.flaticon.com/free-icons/inventory" title="invent
 
 pentesting: <a href="https://www.flaticon.com/free-icons/hacking" title="hacking icons">Hacking icons created by Good Ware - Flaticon</a>
 
-linking - <a href = "https://stackoverflow.com/questions/58266029/redirect-to-another-page-by-clicking-image" title= "stack flow"> Redirect to another page by Clicking Image </a>
+

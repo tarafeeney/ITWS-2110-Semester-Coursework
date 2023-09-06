@@ -298,16 +298,15 @@ nav a {
     
 }
 
-
-
 .rice-tabs {
   position: relative;
   display: flex;
-  min-height: 450px;
+  min-height: 500px;
   border-radius: 8px 8px 0 0;
   overflow:visible;
   margin: 10px;
 }
+
 
 .rice-tab {
   flex: 1;
@@ -332,17 +331,13 @@ nav a {
 
 .rice-content {
   position: absolute;
-  
-  
   left: 0; 
   bottom: 0; 
   right: 0;
   top: 40px; 
-  
   padding: 20px;
   border-radius: 0 0 8px 8px;
   background: #b6a2ba9b;
-  
   transition: 
     opacity 0.8s ease,
     transform 0.8s ease;
@@ -359,21 +354,28 @@ nav a {
 }
 
 
-.rice-tab [type=radio] { 
-    display: none; 
-}
-[type=radio]:checked ~ label {
-  background: #b6a2ba9b;
+/* Hide radio buttons */
+.rice-tab [type=radio] {
+    display: none;
+  }
   
-  z-index: 2;
+/* When a radio button is checked, do the following: */
+[type=radio]:checked ~ label {
+    /* Change the background color to light purple */
+    background: #b6a2ba9b;
+    /* Bring the tab to the front */
+    z-index: 2;
 }
-
+  
+/* When a radio button is checked, and its associated label is clicked, do the following: */
 [type=radio]:checked ~ label ~ .rice-content {
-    /* z-index: 1; */
+    /* Make the content visible */
     opacity: 1;
+    /* Restore the content's normal size */
     transform: scale(1);
-    
 }
+  
+
 
 
 /* GIULIANNA'S CSS*/

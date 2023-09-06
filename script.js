@@ -123,4 +123,20 @@ $(document).ready(function (){
         /* ***************************** *
       ELIZABETH'S TAB CODE FOR HER PORTFOLIO
     *  ***************************** */
-       
+       // Get all radio inputs and their corresponding labels
+const radioInputs = document.querySelectorAll('input[type="radio"]');
+const labels = document.querySelectorAll('label');
+const contents = document.querySelectorAll('.rice-content');
+
+// Add event listeners to the radio inputs
+radioInputs.forEach((input, index) => {
+  input.addEventListener('change', () => {
+    // Remove the active class from all labels and contents
+    labels.forEach(label => label.classList.remove('active'));
+    contents.forEach(content => content.classList.remove('active'));
+    
+    // Add the active class to the selected label and content
+    labels[index].classList.add('active');
+    contents[index].classList.add('active');
+  });
+});
