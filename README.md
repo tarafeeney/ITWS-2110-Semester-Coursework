@@ -8,6 +8,9 @@ Checking if an element contains a specific attribute (used when changing focused
 Keeping proportions nice when resizing images: https://www.printsgicleeshop.com/image-resize-calculator/
 Helped with linking https://stackoverflow.com/questions/58266029/redirect-to-another-page-by-clicking-image
 Helped build tabs - https://discord.com/channels/@me/1069300986465747116/1148668642066694167
+HCard sources: 
+- https://www.htmlandcssbook.com/extras/introduction-to-hcard/
+- https://microformats.org/wiki/h-card
 
 ### Other help
 
