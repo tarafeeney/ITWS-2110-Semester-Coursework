@@ -363,9 +363,8 @@ nav a {
   border-radius: 0px 0px 8px 8px;
   background: rgba(210, 180, 140, 0.237);
   transition: 
-    opacity 0px,
     transform 0.8s ease;
-    opacity: 0px;
+    opacity: 0;
 }
 
 /* Hide radio buttons */
