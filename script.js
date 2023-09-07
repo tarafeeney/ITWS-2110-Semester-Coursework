@@ -32,7 +32,7 @@ $(document).ready(function (){
             + "Summer, 2021<br><br><br>"
             + "2018-2022");
             //-------
-            $('#goldman-left').html("<i>Undergraduate Research</i>, Mentor: Dr. Brian Callahan<br>"+
+            $('#goldman-left').html("<i>Undergraduate Research</i>, Supervisor: Dr. Brian Callahan<br>"+
             "&nbsp&nbsp&nbsp Evaluating Compiler-Based anti-ROP Mitigations in the OpenBSD Operating System<br>"
             + "<i>Code Coach</i> The Coder School, Syosset, NY (paid position)<br>"+
             "&nbsp&nbsp&nbsp Recruited new students through compelling trial sessions<br>"+
@@ -106,11 +106,12 @@ $(document).ready(function (){
     *  ***************************** */
        jQuery(document).ready(function() {
         jQuery('.tabs .tab-links a').on('click', function(e) {
+            // sets currentAttrValue to the href attribute of the clicked item
             var currentAttrValue = jQuery(this).attr('href');
     
-            // Show/Hide Tabs
+            // shows item with the currentAttrValue, then hides all other items with class .tabs
             jQuery(currentAttrValue).show().siblings().hide();
-            // Change/remove current tab to active
+            // for css: adds "active" class to tab item, which changes the color
             jQuery(this).parent('li').addClass('active').siblings().removeClass('active');
     
             e.preventDefault();
@@ -118,3 +119,27 @@ $(document).ready(function (){
     });
        
 });
+
+/* ***************************** *
+   ELIZABETH'S TAB CODE FOR HER PORTFOLIO
+*  ***************************** */
+function openTab(tabId) {
+    // Get all tab content elements
+    var tabContents = document.querySelectorAll(".Ricetab-content");
+  
+    // Hide all tab content
+    for (var i = 0; i < tabContents.length; i++) {
+      tabContents[i].style.display = "none";
+    }
+  
+    // Show the selected tab content
+    document.getElementById(tabId).style.display = "block";
+  }
+  
+  document.addEventListener("DOMContentLoaded", function() {
+    openTab('Ricetab1');
+  });
+  
+
+     
+      
