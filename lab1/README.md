@@ -35,3 +35,11 @@ pentesting: <a href="https://www.flaticon.com/free-icons/hacking" title="hacking
 
 Reflections:
 Morgan- This lab was a pretty good refresher on all of my intro skills! I enjoyed getting back into it, plus learning about h-cards was kind of interesting as well.
+
+Elizabeth - Everything we did in this lab was pretty easy to understand, since I just recently took Intro to ITWS. Emily was really 
+helpful with helping me understand how to use the h-cards. Overall, this lab went pretty smoothly and all my group members were really
+helpful whenever I had a question or problem.
+
+
+
+
