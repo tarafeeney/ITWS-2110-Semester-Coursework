@@ -140,6 +140,3 @@ function openTab(tabId) {
     openTab('Ricetab1');
   });
   
-
-     
-      

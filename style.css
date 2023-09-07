@@ -421,15 +421,34 @@ nav a {
   
 
 /* GIULIANNA'S CSS*/
-.gf_h1 {
+
+.gf_hi {
     margin-top: 40px;
-    color: rgb(84, 94, 158);
+    color: rgb(125, 132, 181);
+    text-align: center;
 }
 
 .gf_aboutme {
+    background-color: rgb(148, 177, 230);
+    padding: 20px;
+    border-radius: 14px;
 
+}
+.gf_info{
+    padding: 0px 15px 0px 0px;
+}
+.gf_contactinfo{
+    margin-top:30px;
+    display: flex;
+    flex-flow: row wrap;
+    list-style:none;
+    margin-left: 100px;
+    font-size: 15px;
 }
 
 .gf_profilephoto {
-    
+    width: 200px;
+    text-align: left;
 }
+
+
