@@ -322,10 +322,6 @@ nav a {
     margin-left: 10px; 
 }
 
-.rice-foot{
-    text-align: center;
-}
-
 /* Modify the CSS to make tabs span across the page */
 .Ricetab-container {
     display: flex;
@@ -357,16 +353,12 @@ nav a {
     box-sizing: border-box; /* Include padding in width calculation */
     background-color: rgba(210, 180, 140, 0.237);
   }
-  /* Tara's css*/
-       html {
-          width: 100%;
-       }
 
-      body {
-         width: 95%;
-         font-family:'Times New Roman', Times, serif;
-        overflow: hidden;
-      }
+  .rice-foot{
+    text-align: center;
+}
+  /* Tara's css*/
+  
       h1 {
         text-align: center; 
         margin: 0;
@@ -375,14 +367,14 @@ nav a {
         font-family:'Times New Roman', Times, serif;
 
       }
-      h2 {
+      /* h2 {
         text-align:left;
         width: 50%;
         margin: 10px 0 0 10px;
         padding: 0;
         font-size: 1.1em;
         font-family:'Times New Roman', Times, serif;
-      }
+      } */
       h3{
         text-align:left;
         margin:10px 10px 0 90px;
