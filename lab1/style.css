@@ -470,7 +470,7 @@ nav a {
   
   
   
-  #info {
+  #infoFeeney {
     border-top: 2px solid #333;
     border-bottom: 2px solid #333;
     padding: 4px 0  4px 0;
@@ -479,7 +479,7 @@ nav a {
     white-space: nowrap;
   }
   
-  #info li {
+  #infoFeeney li {
     display: inline;
     list-style: none;
     margin: 0 0.25em 0 0.25em;
@@ -492,7 +492,7 @@ nav a {
       height:50px;
       width:50px; 
       position:absolute;
-      left:50px;
+      left:35px;
       top:140px;
   }
   .feenetLogo{
