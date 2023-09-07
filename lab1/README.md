@@ -13,6 +13,8 @@ HCard sources:
 - https://www.htmlandcssbook.com/extras/introduction-to-hcard/
 - https://microformats.org/wiki/h-card
 
+jQuery tabs: https://www.educative.io/answers/how-to-create-tabs-in-html-using-jquery (ended up doing things a little differently, but this mostly helped)
+
 ### Other help
 
 Dr. Callahan - Help with suggesting VM sudo privelages and connecting github to the VM through the sudo account.
@@ -30,3 +32,6 @@ database: <a href="https://www.flaticon.com/free-icons/database" title="database
 bread: <a href="https://www.flaticon.com/free-icons/bread" title="bread icons">Bread icons created by kerismaker - Flaticon</a>
 inventory: <a href="https://www.flaticon.com/free-icons/inventory" title="inventory icons">Inventory icons created by BomSymbols - Flaticon</a>
 pentesting: <a href="https://www.flaticon.com/free-icons/hacking" title="hacking icons">Hacking icons created by Good Ware - Flaticon</a>
+
+Reflections:
+Morgan- This lab was a pretty good refresher on all of my intro skills! I enjoyed getting back into it, plus learning about h-cards was kind of interesting as well.
