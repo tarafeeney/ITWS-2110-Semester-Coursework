@@ -221,7 +221,7 @@ nav a {
     padding-top:10px;
 }
 
-.profile {
+#profile {
     background:#d4d4d49b;
     padding: 30px;
     border-radius: 14px;
@@ -269,7 +269,12 @@ nav a {
 }
 
 .contact-li {
-    padding:0px 15px 0px 0px;
+    padding:7px 15px 0px 0px;
+}
+
+.contact-li a {
+    text-decoration: none;
+    color: black;
 }
 
 /* ELIZABETH'S CSS */
@@ -364,61 +369,157 @@ nav a {
     text-align: center;
 }
   /* Tara's css*/
+
+  .feeneyTitle h1{
+    text-align: center; 
+    margin: 20px 20px 20px 20px;
+    padding: 0;
+    font-variant: small-caps;
+    font-family:'Times New Roman', Times, serif;
   
-/*   
-      body {
-         width: 95%;
-         font-family:'Times New Roman', Times, serif;
-        overflow: hidden;
-      }
-
-      h1 {
-        text-align: center; 
-        margin: 0;
-        padding: 0;
-        font-variant: small-caps;
-        font-family:'Times New Roman', Times, serif;
-
-      }
-      h2 {
-        text-align:left;
-        width: 50%;
-        margin: 10px 0 0 10px;
-        padding: 0;
-        font-size: 1.1em;
-        font-family:'Times New Roman', Times, serif;
-      }
-      h3{
-        text-align:left;
-        margin:10px 10px 0 90px;
-        font-size:0.9em;
-        font-family:'Times New Roman', Times, serif;
-      }
-      p{
-        text-align:left;
-        margin: 0 0 0 140px;
-      }
-
-      .leader {
-         color:blue;
-      }
-
-
-      #contactInfo {
-        border-top: 2px solid #333;
-        border-bottom: 2px solid #333;
-        padding: 4px 0  4px 0;
-        margin: 0;
-        text-align: center;
-        white-space: nowrap;
-      }
-      #contactInfo li {
-        display: inline;
-        list-style: none;
-        margin: 0 0.25em 0 0.25em;
-      } */
-
+  }
   
+  .Education {
+      margin: 150px 10px 10px 10px;
+      width:30%;
+      background-color:lightblue;
+      position:absolute;
+      height:61%;
+      left:20px;
+      top:150px;
+  
+  }
+  
+  .Education p{
+      text-align:left;
+      margin: 0 0 0 30px;
+      font-family:'Times New Roman', Times, serif;
+  }
+  
+  .Education h1{ 
+      text-align:left;
+      margin:5px 10px 0 10px;
+      font-size:0.9em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+    .Education h2 {
+      text-align:left;
+      width: 50%;
+      margin: 10px 0 0 10px;
+      padding: 0;
+      font-size: 1.1em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+  .CommunityInvolvement {
+      margin: 150px 10px 10px 10px;
+      width:30%;
+      background-color:lightblue;
+      position:absolute;
+      left:420px;
+      height:61%;
+      top:150px;
+  }
+  .CommunityInvolvement p{
+      text-align:left;
+      margin: 0 0 0 30px;
+      font-family:'Times New Roman', Times, serif;
+  }
+  
+  .CommunityInvolvement h1{
+      text-align:left;
+      margin:5px 10px 0 10px;
+      font-size:0.9em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+    .CommunityInvolvement h2 {
+      text-align:left;
+      margin: 10px 0 0 10px;
+      padding: 0;
+      font-size: 1.1em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+  
+  .WorkExperience {
+      margin: 150px 10px 10px 10px;
+      width:30%;
+      background-color:lightblue;
+      position:absolute;
+      left:820px;
+      height:61%;
+      top:150px;
+  }
+  .WorkExperience p{
+      text-align:left;
+      margin: 0 0 0 30px;
+      font-family:'Times New Roman', Times, serif;
+  }
+  
+  .WorkExperience h1{
+      text-align:left;
+      margin:5px 10px 0 10px;
+      font-size:0.9em;
+      font-family:'Times New Roman', Times, serif;
+    }
+    .WorkExperience h2 {
+      text-align:left;
+      width: 50%;
+      margin: 10px 0 0 10px;
+      padding: 0;
+      font-size: 1.1em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+  
+  
+  #infoFeeney {
+    border-top: 2px solid #333;
+    border-bottom: 2px solid #333;
+    padding: 4px 0  4px 0;
+    margin: 0;
+    text-align: center;
+    white-space: nowrap;
+  }
+  
+  #infoFeeney li {
+    display: inline;
+    list-style: none;
+    margin: 0 0.25em 0 0.25em;
+  }
+  
+  html{
+      overflow: scroll;
+  }
+  .feenetImg{
+      height:50px;
+      width:50px; 
+      position:absolute;
+      left:35px;
+      top:140px;
+  }
+  .feenetLogo{
+  
+      position:absolute;
+      top:15px
+  
+  }
+  #AboutMe{
+      background-color:lightpink;
+      height:130px;
+      width:95%;
+      margin:25px 0px 0px 25px;
+      padding:10px;
+  }
+  #AboutMe h2{
+      margin: 0px 0px 10px 150px;
+  }
+  
+  #AboutMe u-email{
+      margin: 0px 0px 0px 150px;
+  }
 
 /* GIULIANNA'S CSS*/
 
