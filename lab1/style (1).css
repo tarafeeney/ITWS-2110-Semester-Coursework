@@ -1,0 +1,532 @@
+/* GROUP CSS */
+html {
+    width: 100%;
+ }
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content:space-between; 
+    align-items: center;
+    padding: 0px 40px 0px 20px;
+    background: rgb(214, 214, 214);
+}
+
+nav ul {
+    display: flex;
+    list-style: none; 
+}
+
+nav li {
+    padding-left: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+.team-headshots{
+    width: 100px;
+}
+
+#resume-cards, #accomplishment-cards{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:15px;
+}
+
+.personal-resume {
+    width:17%;
+    height:10%;
+    padding:5px 5px 20px 5px;
+    background-color:rgb(214, 214, 214);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.personal-resume button {
+    margin-top:15px;
+    background-color: rgb(187, 187, 187);
+    border: none;
+    border-radius:30px;
+    text-align: center;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+.personal-resume button:hover {
+    background-color: rgb(174, 174, 174);
+}
+
+.acc-card {
+    width: 17%;
+    text-align: center;
+}
+
+.acc-card img {
+    margin-top: 40px;
+    width: 60%;
+}
+
+#accomplishments {
+    text-align: center;
+    background-color: rgb(214, 214, 214);
+    padding: 20px;
+    padding-top:50px;
+    height:450px;
+}
+
+#meet-the-team {
+    margin-bottom:20px;
+    padding: 15px;
+    text-align:center;
+    padding-top:50px;
+    height:350px;
+}
+
+#logo {
+    width:50px;
+    padding:7px;
+}
+
+/* EMILY'S CSS */
+
+.goldman-link:link{
+    color:black;
+    text-decoration: none;
+}
+.goldman-link:visited{
+    color: black;
+    text-decoration: none;
+}
+
+#goldman-left{
+    float: left;
+    text-align: left;
+}
+#goldman-right{
+    float: right;
+    text-align: right;
+}
+#goldman-baseinfo{
+    height: 300px;
+    width:100%;
+    background-color: rgb(187, 187, 187);
+    border: 0;
+    margin: 0;
+    padding: 0;
+    font-size: 15pt;
+}
+#goldman-portbar{
+    height: 4%;
+    width: 100%;
+}
+
+.goldman-tab{ 
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    height: 100%;
+    float: left;
+    font-size: 14pt;
+    width: 20%;
+    background-color: rgba(255, 227, 251, 0.849);
+}
+#goldman-focused{
+    background-color: rgba(255, 202, 247, 0.708); 
+}
+#goldman-base-right{
+    float: right;
+    text-align: right;
+    width: 20%;
+}
+#goldman-base-left{
+    float: left;
+    height: 100%;
+    width: 20%;
+}
+#goldman-selfie{
+    height: 100%;
+}
+#goldman-base-middle{
+    width: 50%;
+}
+.goldman-name{
+    text-align: center;
+    margin: 0;
+}
+
+
+/* MORGAN'S CSS */
+
+.tabs {
+	display:inline-block;
+    margin-bottom:0px;
+    width:100%;
+}
+
+.tab-links li {
+	margin:0px;
+	float:right;
+	list-style:none;
+}
+
+.tab-links a {
+    border-radius: 7px 7px 0px 0px;
+    margin-left:2px;
+	padding:10px 25px;
+	display:inline-block;
+    background:#d4d4d49b;
+	font-size:16px;
+	font-weight:600;
+    text-decoration:none;
+    color:black;
+}
+
+.tab-links a:hover {
+	background:#c1c1c19b;
+}
+
+#tabs-section li.active a, li.active a:hover {
+	background:#b0b0b0;
+	color:#282828;
+}
+
+.tab-content {
+    margin-top:0px;
+	padding:5px 15px 20px 30px;
+	border-radius:7px 0px 7px 7px;
+	background:#d4d4d49b;
+}
+
+.tab {
+	display:none;
+}
+
+.tab.active {
+	display:block;
+}
+
+.morgan-footer {
+    text-align: center;
+    padding-top:10px;
+}
+
+.profile {
+    background:#d4d4d49b;
+    padding: 30px;
+    border-radius: 14px;
+    margin:10px;
+}
+
+.profile-flex {
+    display:flex;
+    -ms-flex-align: center;
+}
+
+.profile-flex p {
+    font-size: 20px;
+}
+
+.morgan-img {
+    width: 15%;
+    height: 15%;
+    border-radius: 7px;
+    margin-right: 40px;
+}
+
+.morgan-h1, .morgan-h2 {
+    text-align: center;
+}
+
+.morgan-h1 {
+    margin-top: 40px;
+}
+
+#tabs-section {
+    margin:10px;
+}
+
+.name-and-date {
+    float:left;
+}
+
+#info {
+    margin-top:30px;
+    display: flex;
+    flex-flow: row wrap;
+    list-style:none;
+    font-size:14px;
+}
+
+.contact-li {
+    padding:0px 15px 0px 0px;
+}
+
+/* ELIZABETH'S CSS */
+
+.rice-h1 {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.rice-h2{
+    text-align: center;
+}
+
+.rice-pic {
+    width: 15%;
+    height: 15%;
+    border-radius: 7px;
+    margin-right: 40px;
+}
+
+.port-page {
+    background: rgba(210, 180, 140, 0.237);
+    padding: 30px;
+    border-radius: 14px;
+    margin:10px;
+}
+
+.profile-back {
+    display:flex;
+    -ms-flex-align: center;
+}
+
+.profile-back p {
+    font-size: 20px;
+   
+}
+
+.contact-info {
+    padding:0px 15px 0px 0px;
+}
+
+#rice-info {
+    margin-top:30px;
+    display: flex;
+    flex-flow: row wrap;
+    list-style:none;
+    margin-left: 100px;
+    font-size: 15px;
+}
+
+.linkedin-pic {
+    width: 60%;
+    height: 65%;
+    border-radius: 7px;
+    margin-top: 15px;
+    margin-left: 10px; 
+}
+
+/* Modify the CSS to make tabs span across the page */
+.Ricetab-container {
+    display: flex;
+    width: 100%;
+    background-color:rgba(210, 180, 140, 0.237);
+    
+  }
+  
+  .Ricetab-button {
+    flex: 1; /* Distribute equal width across tabs */
+    background-color: rgba(179, 152, 118, 0.237);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: rgb(0, 0, 0); /* Text color for tab buttons */
+    text-align: center; /* Center-align tab text */
+    border: 2px solid #333; /* Add border styling */
+    border-radius: 5px; 
+  }
+  
+  .Ricetab-button:hover {
+    background-color: rgba(210, 180, 140, 0.897); 
+  }
+  
+  .Ricetab-content {
+    display: none;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box; /* Include padding in width calculation */
+    background-color: rgba(210, 180, 140, 0.237);
+  }
+
+  .rice-foot{
+    text-align: center;
+}
+  /* Tara's css*/
+
+  .feeneyTitle h1{
+    text-align: center; 
+    margin: 20px 20px 20px 20px;
+    padding: 0;
+    font-variant: small-caps;
+    font-family:'Times New Roman', Times, serif;
+  
+  }
+  
+  .Education {
+      margin: 150px 10px 10px 10px;
+      width:30%;
+      background-color:lightblue;
+      position:absolute;
+      height:61%;
+      left:20px;
+      top:150px;
+  
+  }
+  
+  .Education p{
+      text-align:left;
+      margin: 0 0 0 30px;
+      font-family:'Times New Roman', Times, serif;
+  }
+  
+  .Education h1{ 
+      text-align:left;
+      margin:5px 10px 0 10px;
+      font-size:0.9em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+    .Education h2 {
+      text-align:left;
+      width: 50%;
+      margin: 10px 0 0 10px;
+      padding: 0;
+      font-size: 1.1em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+  .CommunityInvolvement {
+      margin: 150px 10px 10px 10px;
+      width:30%;
+      background-color:lightblue;
+      position:absolute;
+      left:420px;
+      height:61%;
+      top:150px;
+  }
+  .CommunityInvolvement p{
+      text-align:left;
+      margin: 0 0 0 30px;
+      font-family:'Times New Roman', Times, serif;
+  }
+  
+  .CommunityInvolvement h1{
+      text-align:left;
+      margin:5px 10px 0 10px;
+      font-size:0.9em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+    .CommunityInvolvement h2 {
+      text-align:left;
+      margin: 10px 0 0 10px;
+      padding: 0;
+      font-size: 1.1em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+  
+  .WorkExperience {
+      margin: 150px 10px 10px 10px;
+      width:30%;
+      background-color:lightblue;
+      position:absolute;
+      left:820px;
+      height:61%;
+      top:150px;
+  }
+  .WorkExperience p{
+      text-align:left;
+      margin: 0 0 0 30px;
+      font-family:'Times New Roman', Times, serif;
+  }
+  
+  .WorkExperience h1{
+      text-align:left;
+      margin:5px 10px 0 10px;
+      font-size:0.9em;
+      font-family:'Times New Roman', Times, serif;
+    }
+    .WorkExperience h2 {
+      text-align:left;
+      width: 50%;
+      margin: 10px 0 0 10px;
+      padding: 0;
+      font-size: 1.1em;
+      font-family:'Times New Roman', Times, serif;
+    }
+  
+  
+  
+  #info {
+    border-top: 2px solid #333;
+    border-bottom: 2px solid #333;
+    padding: 4px 0  4px 0;
+    margin: 0;
+    text-align: center;
+    white-space: nowrap;
+  }
+  
+  #info li {
+    display: inline;
+    list-style: none;
+    margin: 0 0.25em 0 0.25em;
+  }
+  
+  html{
+      overflow: scroll;
+  }
+
+  .feenetImg{
+      height:50px;
+      width:50px; 
+      position:absolute;
+      left:50px;
+      top:140px;
+  }
+  .feenetLogo{
+  
+      position:absolute;
+      top:15px
+  
+  }
+  #AboutMe{
+      background-color:lightpink;
+      height:130px;
+      width:95%;
+      margin:25px 0px 0px 25px;
+      padding:10px;
+  }
+  #AboutMe h2{
+      margin: 0px 0px 10px 150px;
+  }
+  
+  #AboutMe u-email{
+      margin: 0px 0px 0px 150px;
+  }
+
+/* GIULIANNA'S CSS*/
+.gf_h1 {
+    margin-top: 40px;
+    color: rgb(84, 94, 158);
+}
+
+.gf_aboutme {
+
+}
+
+.gf_profilephoto {
+    
+}
