@@ -221,7 +221,7 @@ nav a {
     padding-top:10px;
 }
 
-.profile {
+#profile {
     background:#d4d4d49b;
     padding: 30px;
     border-radius: 14px;
@@ -269,7 +269,12 @@ nav a {
 }
 
 .contact-li {
-    padding:0px 15px 0px 0px;
+    padding:7px 15px 0px 0px;
+}
+
+.contact-li a {
+    text-decoration: none;
+    color: black;
 }
 
 /* ELIZABETH'S CSS */
