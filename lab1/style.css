@@ -526,6 +526,11 @@ nav a {
     font-family: 'Times New Roman', Times, serif;
     font-weight: bold;
   }
+
+  .feenet-photo{
+    width: 140px;
+    height: 130px;
+  }
   
 
 
