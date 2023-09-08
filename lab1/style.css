@@ -221,7 +221,7 @@ nav a {
     padding-top:10px;
 }
 
-.profile {
+#profile {
     background:#d4d4d49b;
     padding: 30px;
     border-radius: 14px;
@@ -269,7 +269,12 @@ nav a {
 }
 
 .contact-li {
-    padding:0px 15px 0px 0px;
+    padding:7px 15px 0px 0px;
+}
+
+.contact-li a {
+    text-decoration: none;
+    color: black;
 }
 
 /* ELIZABETH'S CSS */
@@ -525,15 +530,34 @@ nav a {
 
 
 /* GIULIANNA'S CSS*/
-.gf_h1 {
+
+.gf_hi {
     margin-top: 40px;
-    color: rgb(84, 94, 158);
+    color: rgb(125, 132, 181);
+    text-align: center;
 }
 
 .gf_aboutme {
+    background-color: rgb(148, 177, 230);
+    padding: 20px;
+    border-radius: 14px;
 
+}
+.gf_info{
+    padding: 0px 15px 0px 0px;
+}
+.gf_contactinfo{
+    margin-top:30px;
+    display: flex;
+    flex-flow: row wrap;
+    list-style:none;
+    margin-left: 100px;
+    font-size: 15px;
 }
 
 .gf_profilephoto {
-    
+    width: 200px;
+    text-align: left;
 }
+
+
