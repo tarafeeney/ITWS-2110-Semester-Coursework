@@ -386,7 +386,7 @@ nav a {
       position:absolute;
       height:61%;
       left:20px;
-      top:150px;
+      top:120px;
   
   }
   
@@ -419,7 +419,7 @@ nav a {
       position:absolute;
       left:420px;
       height:61%;
-      top:150px;
+      top:120px;
   }
   .CommunityInvolvement p{
       text-align:left;
@@ -450,7 +450,7 @@ nav a {
       position:absolute;
       left:820px;
       height:61%;
-      top:150px;
+      top:120px;
   }
   .WorkExperience p{
       text-align:left;
@@ -497,29 +497,37 @@ nav a {
       height:50px;
       width:50px; 
       position:absolute;
-      left:35px;
-      top:140px;
+      left:45px;
+      top:100px;
   }
-  .feenetLogo{
-  
-      position:absolute;
-      top:15px
-  
-  }
+
   #AboutMe{
       background-color:lightpink;
       height:130px;
       width:95%;
-      margin:25px 0px 0px 25px;
+      margin:20px 0px 0px 25px;
       padding:10px;
+      text-align:left;
+
   }
   #AboutMe h2{
       margin: 0px 0px 10px 150px;
   }
-  
-  #AboutMe u-email{
-      margin: 0px 0px 0px 150px;
+  #feeney-text{
+    position:absolute;
+    left:200px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
   }
+
+  #feeney-text .p-name{
+    font-size: 25px;
+    padding: 0px 5px 5px 0px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+  }
+  
+
 
 /* GIULIANNA'S CSS*/
 
