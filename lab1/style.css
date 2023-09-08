@@ -279,12 +279,12 @@ nav a {
 
 /* ELIZABETH'S CSS */
 
-.rice-h1 {
+#rice-h1 {
     margin-top: 40px;
     text-align: center;
 }
 
-.rice-h2{
+#rice-h2{
     text-align: center;
 }
 
@@ -312,7 +312,7 @@ nav a {
    
 }
 
-.contact-info {
+#contact-info {
     padding:0px 15px 0px 0px;
 }
 
