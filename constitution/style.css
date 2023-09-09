@@ -9,4 +9,108 @@
 
 body {
     font-family: constitution;
+    background-color: bisque;
+    color:rgb(24, 23, 20);
+}
+
+nav {
+    display: flex;
+    justify-content:space-between; 
+    align-items: center;
+    padding: 0px 40px 0px 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none; 
+}
+
+nav li {
+    padding-left: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+img {
+    width: 40px;
+    margin-top:10px;
+}
+
+#title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 13px;
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tab-links {
+    margin:0px;
+}
+
+.tab-links li {
+	margin:0px;
+	float:right;
+	list-style:none;
+}
+
+.tab-links a {
+    border-radius: 5px 5px 0px 0px;
+    margin-left:2px;
+	padding:10px 25px;
+	display:flex;
+    background:rgb(252, 235, 213);
+	font-size:16px;
+	font-weight:600;
+    text-decoration:none;
+    color:rgb(24, 23, 20);
+}
+
+.tab-links a:hover {
+	background: rgb(213, 191, 164);
+}
+
+#tabs-section li.active a, li.active a:hover {
+	background: rgb(215, 191, 165);
+	color:rgb(24, 23, 20);
+}
+
+.constitution {
+    margin:0px 30px 15px 30px;
+	padding:40px;
+	border-radius:7px 0px 7px 7px;
+	background: rgb(255, 241, 224);
+}
+
+.tab {
+	display:none;
+}
+
+.tab.active {
+	display:block;
+}
+
+.article-box {
+    display: flex;
+}
+
+.article {
+    width: 55%;
+    margin-right: 50px;
+}
+
+.article-commentary {
+    background-color: rgba(255, 223, 186, 0.384);
+    width: 40%;
+    border-radius: 10px;
+    padding: 10px 30px 20px 30px;
 }
