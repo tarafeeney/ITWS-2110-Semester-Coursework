@@ -15,4 +15,4 @@
 
 **Resources**
 font: https://www.1001fonts.com/im-fell-dw-pica-font.html
-background: <a href="https://www.freepik.com/free-photo/pastel-yellow-vignette-concrete-textured-background_17118471.htm#query=papyrus%20background&position=6&from_view=keyword&track=ais">Image by rawpixel.com</a> on Freepik
+american flag icon: <a href="https://www.flaticon.com/free-icons/usa" title="usa icons">Usa icons created by ppangman - Flaticon</a>

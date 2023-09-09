@@ -39,18 +39,51 @@ img {
     margin-top:10px;
 }
 
-#title {
+.title {
     text-align: center;
     margin-bottom: 30px;
 }
 
-p {
+#history-info {
+    background-color: rgb(255, 241, 224);
+    margin: 20px 30px 20px 30px;
+    padding: 10px 30px 10px 30px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.info-block {
+    width: 45%;
+    text-align: center;
+}
+
+.info-block p {
+    padding:15px;
+    font-size: 18px;
+}
+
+#constitution-icon {
+    width:200px;
+    margin-top:0px;
+}
+
+.button-block {
+    text-align: center;
+    background-color: rgb(255, 241, 224);
+    margin: 20px 30px 20px 30px;
+    padding: 10px 30px 10px 30px;
+    border-radius: 7px;
+}
+
+.text p {
     font-size: 13px;
 }
 
 .tabs {
     display: flex;
-    justify-content: space-evenly;
+    justify-content:cetner;
+    width:100%;
 }
 
 .tab-links {
@@ -65,7 +98,7 @@ p {
 
 .tab-links a {
     border-radius: 5px 5px 0px 0px;
-    margin-left:2px;
+    margin-left:5px;
 	padding:10px 25px;
 	display:flex;
     background:rgb(252, 235, 213);
@@ -87,7 +120,7 @@ p {
 .constitution {
     margin:0px 30px 15px 30px;
 	padding:40px;
-	border-radius:7px 0px 7px 7px;
+	border-radius:7px 7px 7px 7px;
 	background: rgb(255, 241, 224);
 }
 
@@ -99,16 +132,16 @@ p {
 	display:block;
 }
 
-.article-box {
+.text-box {
     display: flex;
 }
 
-.article {
+.text {
     width: 55%;
     margin-right: 50px;
 }
 
-.article-commentary {
+.commentary {
     background-color: rgba(255, 223, 186, 0.384);
     width: 40%;
     border-radius: 10px;
