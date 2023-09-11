@@ -7,6 +7,11 @@
     font-style: normal;
 }
 
+* {
+    cursor: url(https://cur.cursors-4u.net/nature/nat-4/nat341.cur),
+    auto !important;
+} 
+
 body {
     font-family: constitution;
     background-color: bisque;
@@ -147,3 +152,5 @@ img {
     border-radius: 10px;
     padding: 10px 30px 20px 30px;
 }
+
+ 
