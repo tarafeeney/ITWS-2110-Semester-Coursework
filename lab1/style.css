@@ -212,7 +212,7 @@ nav a {
 	display:none;
 }
 
-.tab.active {
+.tab-active {
 	display:block;
 }
 
