@@ -4,5 +4,5 @@
 https://www.government-and-constitution.org/articles-of-the-constitution/article-5-of-us-constitution.htm
 https://www.government-and-constitution.org/articles-of-the-constitution/article-6-of-us-constitution.htm
 https://www.annenbergclassroom.org/article-vi/
-https://kids.laws.com/article-6
-
+https://www.coolkidfacts.com/third-amendment-facts/
+https://www.coolkidfacts.com/fourth-amendment-for-kids/
