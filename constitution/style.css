@@ -23,7 +23,7 @@ nav {
     display: flex;
     justify-content:space-between; 
     align-items: center;
-    padding: 0px 40px 0px 20px;
+    padding: 15px 40px 0px 20px;
 }
 
 nav ul {
@@ -42,7 +42,6 @@ nav a {
 
 img {
     width: 40px;
-    margin-top:10px;
 }
 
 .title {
@@ -67,7 +66,7 @@ img {
 
 .info-block p {
     padding:15px;
-    font-size: 18px;
+    font-size: 15px;
 }
 
 #constitution-icon {
@@ -81,6 +80,10 @@ img {
     margin: 20px 30px 20px 30px;
     padding: 10px 30px 10px 30px;
     border-radius: 7px;
+}
+
+.button-block h2 {
+    margin-bottom:0px;
 }
 
 .text p {
