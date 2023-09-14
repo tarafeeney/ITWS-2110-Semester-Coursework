@@ -24,3 +24,5 @@ The Third Amendment gives us the right to refuse housing for soldiers during pea
 *Fourth Amendment*
 The Fourth Amendment protects us from warrants. This Amendment says that warrants must have an exact place to be searched. This includes people, places, or possessions, to be taken and/or arrested. Following these rules, warrants can only be issued if there is probable cause.
 
+**Notes**
+Along with writing the commentary for some of the Amendments and Articles, I helped with coming up with ideas for the design of the website. I want to work on more of the development side of the labs from now on, so I can improve my coding skills. 
