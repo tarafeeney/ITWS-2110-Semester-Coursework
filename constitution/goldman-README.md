@@ -6,4 +6,5 @@
 - Information mentioned in the Sixth Amendment commentary regarding the speed of a trial and selection of a jury: I had jury duty last summer. Also, https://www.ned.uscourts.gov/content/37-how-long-does-trial-last and https://www.uscourts.gov/services-forms/jury-service/juror-selection-process
 - https://www.law.umich.edu/special/exoneration/Documents/NRE%20Annual%20Report%202021.pdf (namely, page 11)
 
-Creativity: I went on a political tangent in my assigned sections: The Preamble, Article II, and the Fifth and Sixth Amendments.
+## Creativity: 
+I went on a political tangent in my assigned sections: The Preamble, Article II, and the Fifth and Sixth Amendments.
