@@ -1,76 +1,41 @@
-// JavaScript for the Image Slider with Wrap-around
-
-
-const slider = document.querySelector("#slider");
-const sliderContainer = document.querySelector(".slider-container");
-const slides = document.querySelectorAll(".slider-slide");
-const prevBtn = document.querySelector("#prevBtn");
-const nextBtn = document.querySelector("#nextBtn");
-
-
-let currentIndex = 0;
-
-
-function showSlide(index) {
-    // Calculate the position based on the number of slides
-    const slideCount = slides.length;
-    currentIndex = (index + slideCount) % slideCount;
-    sliderContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
-}
-
-
-function nextSlide() {
-    currentIndex++;
-    showSlide(currentIndex);
-}
-
-
-function prevSlide() {
-    currentIndex--;
-    showSlide(currentIndex);
-}
-
-
-nextBtn.addEventListener("click", nextSlide);
-prevBtn.addEventListener("click", prevSlide);
-
-
-// Initial slide to avoid empty space at the beginning
-showSlide(currentIndex);
-
-
-// JavaScript for the News Slider
-const newsSlider = document.querySelector("#news .news-slider");
-const newsArticles = document.querySelectorAll("#news .news-article");
-const newsPrevBtn = document.querySelector("#newsPrevBtn");
-const newsNextBtn = document.querySelector("#newsNextBtn");
-
-
-let newsCurrentIndex = 0;
-
-
-function showNewsArticle(index) {
-    newsArticles.forEach((article, i) => {
-        article.style.transform = `translateX(${100 * (i - index)}%)`;
+document.addEventListener("DOMContentLoaded", function () {
+    // Get references to the buttons and slider container
+    var prevBtn = document.getElementById("prevBtn");
+    var nextBtn = document.getElementById("nextBtn");
+    var sliderContainer = document.querySelector(".slider-container");
+  
+    // Initialize the current slide index
+    var currentSlide = 0;
+  
+    // Add click event listeners to the buttons
+    prevBtn.addEventListener("click", function () {
+      showSlide(currentSlide - 1);
     });
-}
-
-
-function nextNewsArticle() {
-    newsCurrentIndex = (newsCurrentIndex + 1) % newsArticles.length;
-    showNewsArticle(newsCurrentIndex);
-}
-
-
-function prevNewsArticle() {
-    newsCurrentIndex = (newsCurrentIndex - 1 + newsArticles.length) % newsArticles.length;
-    showNewsArticle(newsCurrentIndex);
-}
-
-
-newsNextBtn.addEventListener("click", nextNewsArticle);
-newsPrevBtn.addEventListener("click", prevNewsArticle);
-
-
-// Initial article to avoid empty space at the beginning
-showNewsArticle(newsCurrentIndex);
+  
+    nextBtn.addEventListener("click", function () {
+      showSlide(currentSlide + 1);
+    });
+  
+    // Function to show a specific slide
+    function showSlide(slideIndex) {
+      var slides = document.querySelectorAll(".slider-slide");
+      if (slideIndex < 0) {
+        slideIndex = slides.length - 1;
+      } else if (slideIndex >= slides.length) {
+        slideIndex = 0;
+      }
+      currentSlide = slideIndex;
+  
+      // Hide all slides
+      slides.forEach(function (slide) {
+        slide.style.display = "none";
+      });
+  
+      // Show the current slide
+      slides[currentSlide].style.display = "block";
+    }
+  
+    // Show the initial slide (usually the first one)
+    showSlide(currentSlide);
+  });
+  
