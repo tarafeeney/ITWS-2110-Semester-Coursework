@@ -1,0 +1,313 @@
+/* styles.css */
+
+
+/* Reset some default browser styles */
+body, h1, h2, p, ul, li {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+
+header {
+    background-color: #d6001c;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+header h1 {
+    font-size: 36px;
+}
+
+
+nav ul {
+    list-style-type: none;
+}
+
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+}
+
+
+section {
+    padding: 40px;
+}
+
+
+section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+
+footer {
+    background-color: #d6001c;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+
+/* Image Slider Styles */
+/* styles.css */
+
+
+/* ... (previous styles) */
+
+
+/* Image Slider Styles */
+#slider {
+    text-align: center;
+    position: relative;
+    max-height: 300px; /* Set a maximum height for the slider */
+    overflow: hidden;
+}
+
+
+.slider-container {
+    display: flex;
+    width: 100%; /* Ensure the container takes the full width of the screen */
+    transition: transform 0.5s ease-in-out;
+}
+
+
+.slider-slide {
+    flex: 0 0 100%;
+    max-width: 100%; /* Make images fill the width of the screen */
+}
+
+
+.slider-slide img {
+    width: 100%; /* Ensure images fill the width of their containers */
+    height: auto;
+}
+
+
+/* Slider Navigation Buttons */
+#prevBtn, #nextBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+
+#prevBtn {
+    left: 10px;
+}
+
+
+#nextBtn {
+    right: 10px;
+}
+
+
+/* styles.css */
+
+
+/* ... (previous styles) */
+
+
+/* Featured Courses Section Styles */
+#featured-courses {
+    background-color: #f9f9f9;
+    padding: 40px;
+    text-align: center;
+}
+
+
+.course-card {
+    display: inline-block; /* Display cards horizontally */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: left; /* Align content to the left */
+    width: 25%; /* Adjust the width to fit your layout */
+}
+
+
+.course-card h3 {
+    font-size: 20px;
+}
+
+
+.course-card p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+
+.course-card a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #EC2F24;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+
+.course-card a:hover {
+    background-color: #555;
+}
+
+
+/* styles.css */
+
+
+/* ... (previous styles) */
+
+
+/* Faculty Section Styles */
+#faculty {
+    background-color: #f9f9f9;
+    padding: 40px;
+    text-align: center;
+}
+
+
+.faculty-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Create a responsive grid */
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.faculty-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+/* Set a fixed width and height for faculty member images */
+.faculty-card img {
+    width: 150px; /* Adjust as needed */
+    height: 150px; /* Adjust as needed */
+    border-radius: 50%; /* Make faculty member images circular */
+}
+
+
+.faculty-card h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+
+.faculty-card p {
+    font-size: 16px;
+}
+
+
+.faculty-card a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #d6001c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+
+.faculty-card a:hover {
+    background-color: #555;
+}
+
+
+#news {
+    background-color: #f9f9f9;
+    padding: 40px;
+    text-align: center;
+}
+
+
+.news-slider {
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    max-height: 300px; /* Set a maximum height for the slider */
+}
+
+
+.news-article {
+    flex: 0 0 100%;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-right: 20px; /* Add some spacing between articles */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+
+.news-article h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+
+.news-article p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+
+.news-article a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #d6001c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+
+.news-article a:hover {
+    background-color: #555;
+}
+
+
+button {
+    background-color: #d6001c; /* Replace with your desired red color */
+    color: #fff; /* Text color for buttons */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+button:hover {
+    background-color: #B8221E; /* Red color on hover */
+}
