@@ -1,41 +1,44 @@
-document.addEventListener("DOMContentLoaded", function () {
-    // Get references to the buttons and slider container
-    var prevBtn = document.getElementById("prevBtn");
-    var nextBtn = document.getElementById("nextBtn");
-    var sliderContainer = document.querySelector(".slider-container");
-  
-    // Initialize the current slide index
-    var currentSlide = 0;
-  
-    // Add click event listeners to the buttons
-    prevBtn.addEventListener("click", function () {
-      showSlide(currentSlide - 1);
-    });
-  
-    nextBtn.addEventListener("click", function () {
-      showSlide(currentSlide + 1);
-    });
-  
-    // Function to show a specific slide
-    function showSlide(slideIndex) {
-      var slides = document.querySelectorAll(".slider-slide");
-      if (slideIndex < 0) {
-        slideIndex = slides.length - 1;
-      } else if (slideIndex >= slides.length) {
-        slideIndex = 0;
-      }
-      currentSlide = slideIndex;
-  
-      // Hide all slides
-      slides.forEach(function (slide) {
-        slide.style.display = "none";
-      });
-  
-      // Show the current slide
-      slides[currentSlide].style.display = "block";
-    }
-  
-    // Show the initial slide (usually the first one)
-    showSlide(currentSlide);
-  });
-  
+// JavaScript for the Image Slider with Continuous Loop
+
+const slider = document.querySelector("#slider");
+const sliderContainer = document.querySelector(".slider-container");
+const slides = document.querySelectorAll(".slider-slide");
+const prevBtn = document.querySelector("#prevBtn");
+const nextBtn = document.querySelector("#nextBtn");
+
+let currentIndex = 0;
+const slideCount = slides.length;
+
+function showSlide(index) {
+    currentIndex = (index + slideCount) % slideCount;
+    sliderContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+}
+
+function nextSlide() {
+    currentIndex++;
+    showSlide(currentIndex);
+}
+
+function prevSlide() {
+    currentIndex--;
+    showSlide(currentIndex);
+}
+
+nextBtn.addEventListener("click", nextSlide);
+prevBtn.addEventListener("click", prevSlide);
+
+// Initial slide to avoid empty space at the beginning
+showSlide(currentIndex);
+
+// Automatic sliding (optional)
+const autoSlide = setInterval(nextSlide, 5000); // Change slide every 5 seconds
+
+// Stop auto sliding when hovering over the slider
+slider.addEventListener("mouseenter", () => {
+    clearInterval(autoSlide);
+});
+
+// Resume auto sliding when not hovering
+slider.addEventListener("mouseleave", () => {
+    autoSlide = setInterval(nextSlide, 5000);
+});
