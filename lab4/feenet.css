@@ -59,3 +59,29 @@ footer {
     line-height: 0.5; /* Adjust the line height to reduce spacing */
 
 }
+/* Style for the container */
+        .image-container {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        /* Style for the inner container to hold images */
+        .inner-container {
+            display: flex;
+            animation: scroll 20s linear infinite; /* Adjust the duration as needed */
+        }
+
+        /* Style for individual images */
+        .inner-container img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
