@@ -1,0 +1,61 @@
+#contact {
+    background-color: #f0f0f0; /* Background color */
+    padding: 20px; /* Padding around the content inside the div */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); /* Box shadow for a 3D effect */
+}
+nav ul {
+    list-style-type: none; /* Remove bullet points */
+    padding: 0; /* Remove default padding */
+    margin: 0; /* Remove default margin */
+    background-color: #333; /* Background color for the navigation bar */
+    display: flex; /* Display list items horizontally using flexbox */
+    justify-content: center; /* Center the items horizontally */
+    padding-top: 10px; /* Add padding to the top of the navigation bar */
+    padding-bottom: 10px; /* Add padding to the bottom of the navigation bar */
+}
+
+nav ul li {
+    display: inline; /* Display list items as inline elements */
+    margin-right: 20px; /* Add margin for spacing between items */
+}
+
+nav ul li a {
+    text-decoration: none; /* Remove underlines from links */
+    color: #fff; /* Text color for links */
+}
+
+nav ul li a:hover {
+    text-decoration: underline; /* Underline links on hover */
+}
+h2 {
+    text-align: center;
+    color: darkred; /* Set the text color to dark red */
+    font-size: 24px;
+    background-color: #f2f2f2; /* Subtle background color */
+    padding: 5px 10px; /* Add padding for spacing */
+    
+
+    
+}
+#news h2 {
+    text-align: center;
+    color: darkred;
+}
+h1 {
+    text-align: center;
+    font-size: 36px; /* Increase the font size significantly */
+    background-color: #f2f2f2;
+    padding: 10px 20px;
+    color: darkred; /* Change text color for prominence */
+    border: 2px solid darkred; /* Add a border for emphasis */
+    border-radius: 10px; /* Add rounded corners to the heading */
+}
+footer {
+    text-align: center;
+    background-color: #333; /* Dark gray or light black background color */
+    color: #fff; /* Text color for content inside the footer */
+    padding: 10px; /* Add padding for spacing inside the footer */
+    line-height: 0.5; /* Adjust the line height to reduce spacing */
+
+}
