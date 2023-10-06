@@ -1,61 +1,59 @@
 :root {
-    --lightGray: rgb(62,62,62);
-    --darkGray: rgb(42,42,42);
-    --offWhite: #F5E8E4;
-    --orange: #E57124;
+  --lightGray: rgb(62, 62, 62);
+  --darkGray: rgb(42, 42, 42);
+  --offWhite: #f5e8e4;
+  --orange: #e57124;
 }
 
 fieldset {
-    border: 2px solid var(--orange);
-    background-color: var(--lightGray);
-    color: var(--offWhite);
-    border-radius: 8px;
-    border-color: var(--orange);
-    padding:10px 2% 20px 2%;
-    margin: 20px 1% 10px 1%;
-    list-style: none;
+  border: 2px solid var(--orange);
+  background-color: var(--lightGray);
+  color: var(--offWhite);
+  border-radius: 8px;
+  padding: 10px 2% 20px 2%;
+  margin: 20px 1% 10px 1%;
+  list-style: none;
 }
- 
+
 fieldset legend {
-    all: revert;
-    width: 70%;
-    text-align: center;
-    /* margin-left: 30%; */
-    padding: 5px 20px 5px 20px;
-    font-size: larger;
-    background-color: #E57124;
-    color: var(--offWhite);
-    border-radius: 15px;;
+  all: revert;
+  width: 70%;
+  text-align: center;
+  padding: 5px 20px 5px 20px;
+  font-size: larger;
+  background-color: #e57124;
+  color: var(--offWhite);
+  border-radius: 15px;
 }
 
 .page-content {
-    margin-left:2%;
-    padding-top: 10px;
-    display: flex;
+  margin-left: 2%;
+  padding-top: 10px;
+  display: flex;
 }
 
 #day-at-a-glance {
-    width:30%;
-    margin-right: 2%;
+  width: 30%;
+  margin-right: 2%;
 }
 
 #everything-else {
-    width: 100%;
+  width: 100%;
 }
 
 #health-section {
-    display: flex;
-    width:100%;
+  display: flex;
+  width: 100%;
 }
 
 #upcoming-assignments {
-    width: 90%;
+  width: 90%;
 }
 
 #trackers {
-    width: 44%;
+  width: 44%;
 }
 
 #suggested-workout {
-    width: 44%;
+  width: 44%;
 }

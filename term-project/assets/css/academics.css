@@ -1,0 +1,31 @@
+:root {
+  --lightGray: rgb(62, 62, 62);
+  --darkGray: rgb(42, 42, 42);
+  --offWhite: #f5e8e4;
+  --orange: #e57124;
+}
+
+.container {
+  width: 40%;
+}
+
+.container li {
+  list-style: none;
+  margin-left: 0;
+}
+
+#add-button {
+  border-color: var(--orange);
+  background-color: var(--orange);
+  border-radius: 0 8px 8px 0;
+}
+
+#add-text {
+  border-radius: 8px 0 0 8px;
+}
+
+#todo {
+  color: var(--offWhite);
+  background-color: var(--lightGray);
+  border: 2px solid var(--orange);
+}
