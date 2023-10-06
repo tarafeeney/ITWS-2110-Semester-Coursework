@@ -59,6 +59,16 @@ body {
 }
 
 .header h1 {
-    /* color | offset-x | offset-y | blur-radius */
     text-shadow: var(--orange) 3px 2px 6px;
+}
+
+footer {
+    background-color: var(--lightGray);
+    text-align: center;
+    color: var(--offWhite);
+    margin-top: 20px;
+}
+
+footer p {
+    padding: 8px;
 }
