@@ -1,0 +1,54 @@
+:root {
+    --lightGray: rgb(62,62,62);
+    --darkGray: rgb(42,42,42);
+    --offWhite: #F5E8E4;
+    --orange: #E57124;
+}
+
+fieldset {
+    color: var(--offWhite);
+    border-style: solid;
+    border-radius: 8px;
+    border-color: var(--orange);
+    padding:10px 2% 20px 2%;
+    margin: 20px 2% 10px 2%;
+    list-style: none;
+}
+
+fieldset legend {
+    padding: 5px 20px 5px 20px;
+    font-size: larger;
+    background-color: #E57124;
+    color: var(--offWhite);
+    border-radius: 15px;;
+}
+
+.page-content {
+    padding-top: 20px;
+    display: flex;
+}
+
+#day-at-a-glance {
+    width:30%;
+}
+
+#everything-else {
+    width: 100%;
+}
+
+#health-section {
+    display: flex;
+    width:100%;
+}
+
+#upcoming-assignments {
+    width: 90%;
+}
+
+#trackers {
+    width: 41%;
+}
+
+#suggested-workout {
+    width: 40.5%;
+}
