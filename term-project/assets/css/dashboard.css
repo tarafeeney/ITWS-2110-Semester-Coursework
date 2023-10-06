@@ -6,17 +6,21 @@
 }
 
 fieldset {
+    border: 2px solid var(--orange);
     background-color: var(--lightGray);
     color: var(--offWhite);
-    border-style: solid;
     border-radius: 8px;
     border-color: var(--orange);
     padding:10px 2% 20px 2%;
     margin: 20px 1% 10px 1%;
     list-style: none;
 }
-
+ 
 fieldset legend {
+    all: revert;
+    width: 70%;
+    text-align: center;
+    /* margin-left: 30%; */
     padding: 5px 20px 5px 20px;
     font-size: larger;
     background-color: #E57124;
@@ -49,9 +53,9 @@ fieldset legend {
 }
 
 #trackers {
-    width: 41.5%;
+    width: 44%;
 }
 
 #suggested-workout {
-    width: 42%;
+    width: 44%;
 }
