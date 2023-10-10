@@ -34,6 +34,7 @@
       <h2>Track your health here.</h2>
     </div>
 
+<<<<<<< Updated upstream
     <fieldset id="trackers">
       <legend>Your Trackers</legend>
 
@@ -70,6 +71,117 @@
 
 
     <script src="./assets/script.js"></script>
+=======
+    <div id="page-content">
+      <fieldset id="trackers">
+        <legend>Your Trackers</legend>
+        <section class="tracker" id="water">
+          <h5>Water</h5>
+          <div class="count">
+            <button class="change-value" onClick="">-</button>
+            <h6>0</h6>
+            <button class="change-value" onClick="">+</button>
+          </div>
+          <p id="water-goal"></p>
+        </section>
+        <section class="tracker" id="sleep">
+          <h5>Sleep</h5>
+          <div class="count">
+            <button class="change-value" onClick="">-</button>
+            <h6>8</h6>
+            <button class="change-value" onClick="">+</button>
+          </div>
+          <p id="sleep-goal"></p>
+        </section>
+        <section class="tracker" id="study">
+          <h5>Study</h5>
+          <div class="count">
+            <button class="change-value" onClick="">-</button>
+            <h6>2</h6>
+            <button class="change-value" onClick="">+</button>
+          </div>
+          <p id="study-goal"></p>
+        </section>
+        <section class="tracker" id="protein">
+          <h5>Add another!</h5>
+          <button id="new-tracker">+</button>
+        </section>
+      </fieldset>
+
+      <fieldset id="suggested-workout">
+        <legend>Today's Workout</legend>
+        <h4>Push Day</h4>
+        <section id="muscle-groups">
+          <div class="muscle">
+            <h4 id="muscle-group1">Chest</h4>
+            <div id="exercise-info1" class="exercises">
+              <ol>
+                <li>3 x 8 bench press</li>
+                <li>2 x 8 incline bench</li>
+                <li>3 x 10 chest fly</li>
+              </ol>
+            </div>
+          </div>
+          <div class="muscle">
+            <h4 id="muscle-group2">Shoulders</h4>
+            <div id="exercise-info2" class="exercises">
+              <ol>
+                <li>3 x 8 shoulder press</li>
+                <li>2 x 10 lateral raises</li>
+                <li>3 x 8 rear delt fly</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+        <h5>Estimated time:</h5>
+        <p>45 minutes, 4:00-4:45pm</p>
+        <a id="see-schedule" href="./weekly.html"> See on schedule </a>
+      </fieldset>
+
+      <fieldset id="meals">
+        <legend>Nutrition</legend>
+
+        <section class="tracker" id="fruits">
+          <h5>Fruits</h5>
+          <div class="count">
+            <button class="change-value" onClick="">-</button>
+            <h6>9</h6>
+            <button class="change-value" onClick="">+</button>
+          </div>
+          <p id="fruit-goal"></p>
+        </section>
+        <section class="tracker" id="grains">
+          <h5>Grains</h5>
+          <div class="count">
+            <button class="change-value" onClick="">-</button>
+            <h6>9</h6>
+            <button class="change-value" onClick="">+</button>
+          </div>
+          <p id="grain-goal"></p>
+        </section>
+        <section class="tracker" id="vegetables">
+          <h5>Vegetables</h5>
+          <div class="count">
+            <button class="change-value" onClick="">-</button>
+            <h6>9</h6>
+            <button class="change-value" onClick="">+</button>
+          </div>
+          <p id="veggie-goal"></p>
+        </section>
+        <section class="tracker" id="protein">
+          <h5>Protein</h5>
+          <div class="count">
+            <button class="change-value" onClick="">-</button>
+            <h6>9</h6>
+            <button class="change-value" onClick="">+</button>
+          </div>
+          <p id="protein-goal"></p>
+        </section>
+      </fieldset>
+    </div>
+
+    <script src="./assets/health.js"></script>
+>>>>>>> Stashed changes
 
     <footer>
       <p>

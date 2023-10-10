@@ -1,4 +1,5 @@
 :root {
+<<<<<<< Updated upstream
     --lightGray: rgb(62, 62, 62);
     --darkGray: rgb(42, 42, 42);
     --offWhite: #f5e8e4;
@@ -111,3 +112,141 @@
     background-color: #bd5915;
   }
   
+=======
+  --lightGray: rgb(62, 62, 62);
+  --darkGray: rgb(42, 42, 42);
+  --offWhite: #f5e8e4;
+  --orange: #e57124;
+}
+
+#page-content {
+  display: flex;
+}
+
+#page-content fieldset {
+  width: 33.3%;
+}
+
+fieldset {
+  border: 2px solid var(--orange);
+  background-color: var(--lightGray);
+  color: var(--offWhite);
+  border-radius: 8px;
+  padding: 10px 2% 20px 2%;
+  margin: 20px 1% 10px 1%;
+  list-style: none;
+}
+
+fieldset legend {
+  all: revert;
+  width: 70%;
+  text-align: center;
+  padding: 5px 20px 5px 20px;
+  font-size: larger;
+  background-color: #e57124;
+  color: var(--offWhite);
+  border-radius: 15px;
+}
+
+#suggested-workout {
+  text-align: center;
+  padding: 20px;
+}
+
+.muscle-group {
+  padding: 15px;
+  background-color: rgb(82, 82, 82);
+}
+
+.accordion-body {
+  background-color: rgb(82, 82, 82);
+}
+
+#meals {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#trackers {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tracker {
+  text-align: center;
+  background-color: rgb(82, 82, 82);
+  color: var(--offWhite);
+  width: 47%;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 5px;
+}
+
+.change-value {
+  margin-top: 5px;
+  border: none;
+  border-radius: 50%;
+  height: 50%;
+  background-color: var(--orange);
+  color: var(--offWhite);
+  width: 25px;
+}
+
+.change-value:hover {
+  background-color: #bd5915;
+}
+
+.count {
+  margin-left: 15%;
+  display: flex;
+}
+
+.count h6 {
+  margin: 10px 15px 10px 15px;
+}
+
+.tracker h5 {
+  margin-top: 15px;
+}
+
+#new-tracker {
+  border: none;
+  background-color: var(--orange);
+  color: var(--offWhite);
+  font-size: x-large;
+  border-radius: 50%;
+  width: 40px;
+}
+
+.active-exercise {
+  display: none;
+}
+
+.muscle {
+  background-color: rgb(82, 82, 82);
+  padding: 5px;
+  margin: 5px 5px 15px 5px;
+  border-radius: 8px;
+}
+
+.muscle h4 {
+  padding-top: 5px;
+}
+
+#see-schedule {
+  background-color: var(--orange);
+  border: none;
+  padding: 10px 20px;
+  color: var(--offWhite);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+#see-schedule:hover {
+  background-color: #bd5915;
+}
+
+.exercises {
+  display: none;
+}
+>>>>>>> Stashed changes
