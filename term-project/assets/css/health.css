@@ -1,0 +1,113 @@
+:root {
+    --lightGray: rgb(62, 62, 62);
+    --darkGray: rgb(42, 42, 42);
+    --offWhite: #f5e8e4;
+    --orange: #e57124;
+  }
+  
+  fieldset {
+    border: 2px solid var(--orange);
+    background-color: var(--lightGray);
+    color: var(--offWhite);
+    border-radius: 8px;
+    padding: 10px 2% 20px 2%;
+    margin: 20px 1% 10px 1%;
+    list-style: none;
+  }
+  
+  fieldset legend {
+    all: revert;
+    width: 70%;
+    text-align: center;
+    padding: 5px 20px 5px 20px;
+    font-size: larger;
+    background-color: #e57124;
+    color: var(--offWhite);
+    border-radius: 15px;
+  }
+  
+  .page-content {
+    margin-left: 2%;
+    padding-top: 10px;
+    display: flex;
+  }
+  
+  #trackers {
+    display: flex;
+    width: 63%;
+  }
+  
+  
+  .plus {
+    background-color: var(--orange);
+    color: var(--offWhite);
+    font-size: larger;
+    border: none;
+    border-radius: 50%;
+    padding: 0 9%;
+    margin-bottom: 0;
+  }
+  
+  .minus {
+    background-color: var(--orange);
+    color: var(--offWhite);
+    font-size: larger;
+    border: none;
+    border-radius: 50%;
+    padding: 0 10%;
+    margin-bottom: 0;
+  }
+  
+  .minus:hover {
+    background-color: #bd5915;
+  }
+  
+  .plus:hover {
+    background-color: #bd5915;
+  }
+  
+  .tracker {
+    display: flex;
+    padding-left: 7%;
+  }
+  
+  .tracker-full h4 {
+    margin-top: 20%;
+  }
+  
+  .tracker h6 {
+    padding: 0px 15px 0px 15px;
+    margin-bottom: 0px;
+  }
+  
+  .tracker-full {
+    background-color: rgb(72, 72, 72);
+    border-radius: 8px;
+    padding: 3%;
+    width: 40%;
+    text-align: center;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  
+  #first {
+    margin-top: 10px;
+  }
+  
+  
+  #add-tracker {
+    background-color: var(--orange);
+    color: var(--offWhite);
+    border: none;
+    border-radius: 8px;
+    width: 20%;
+    margin-top: 5px;
+    position:relative;
+
+  }
+  
+  #add-tracker:hover {
+    background-color: #bd5915;
+  }
+  
