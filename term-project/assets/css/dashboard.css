@@ -47,6 +47,7 @@ fieldset legend {
 }
 
 #upcoming-assignments {
+  display: flex;
   width: 90%;
 }
 
@@ -156,4 +157,13 @@ fieldset legend {
 
 #add-tracker:hover {
   background-color: #bd5915;
+}
+
+.assignment {
+  width: 33.3%;
+  text-align: center;
+  background-color: rgb(72, 72, 72);
+  border-radius: 8px;
+  padding: 15px;
+  margin: 5px;
 }
