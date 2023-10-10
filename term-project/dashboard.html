@@ -37,14 +37,38 @@
     <div class="page-content">
       <fieldset id="day-at-a-glance">
         <legend>Today at a Glance</legend>
-        <li>8:00 --> Comp Org</li>
-        <li>10:00 --> FOCS</li>
-        <li>12:00 --> Lunch</li>
-        <li>2:00 --> Web Sys</li>
-        <li>4:00 --> Workout</li>
-        <li>6:00 --> Dinner</li>
-        <li>7:00 --> Study</li>
-        <li>11:00 --> Bedtime</li>
+        <ul class="list-group list-group-horizontal" id="first">
+          <li class="list-group-item time">8:00</li>
+          <li class="list-group-item event">Comp Org</li>
+        </ul>
+        <ul class="list-group list-group-horizontal">
+          <li class="list-group-item time">10:00</li>
+          <li class="list-group-item event">FOCS</li>
+        </ul>
+        <ul class="list-group list-group-horizontal">
+          <li class="list-group-item time">12:00</li>
+          <li class="list-group-item event">Lunch</li>
+        </ul>
+        <ul class="list-group list-group-horizontal">
+          <li class="list-group-item time">2:00</li>
+          <li class="list-group-item event">Web Sys</li>
+        </ul>
+        <ul class="list-group list-group-horizontal">
+          <li class="list-group-item time">4:00</li>
+          <li class="list-group-item event">Workout</li>
+        </ul>
+        <ul class="list-group list-group-horizontal">
+          <li class="list-group-item time">6:00</li>
+          <li class="list-group-item event">Dinner</li>
+        </ul>
+        <ul class="list-group list-group-horizontal">
+          <li class="list-group-item time">8:00</li>
+          <li class="list-group-item event">Study</li>
+        </ul>
+        <ul class="list-group list-group-horizontal">
+          <li class="list-group-item time">11:00</li>
+          <li class="list-group-item event">Bedtime</li>
+        </ul>
       </fieldset>
 
       <div id="everything-else">
@@ -57,15 +81,42 @@
 
         <div id="health-section">
           <fieldset id="suggested-workout">
-            <legend>Suggested Workout</legend>
-            <p>Pull Day</p>
+            <legend>Workout</legend>
+            <h3>Push Day</h3>
+            <ul class="list-group" id="first">
+              <li class="list-group-item muscle" id="muscle1">Chest</li>
+              <li class="list-group-item muscle" id="muscle2">Shoulders</li>
+            </ul>
             <p>Estimated time: 60 minutes</p>
           </fieldset>
 
           <fieldset id="trackers">
             <legend>Your Trackers</legend>
-            <p>Water:</p>
-            <li>- 0 +</li>
+
+            <div class="tracker-full">
+              <h4>Water</h4>
+              <section class="tracker">
+                <button class="minus" onClick="">-</button>
+                <section>
+                  <h6>0</h6>
+                  <h6>Cups</h6>
+                </section>
+                <button class="plus" onClick="">+</button>
+              </section>
+            </div>
+
+            <div class="tracker-full">
+              <h4>Sleep</h4>
+              <section class="tracker">
+                <button class="minus" onClick="">-</button>
+                <section>
+                  <h6>9</h6>
+                  <h6>Hours</h6>
+                </section>
+                <button class="plus" onClick="">+</button>
+              </section>
+            </div>
+            <button id="add-tracker" onClick="">+</button>
           </fieldset>
         </div>
       </div>
