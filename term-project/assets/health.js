@@ -19,3 +19,133 @@ function toggleGroup2() {
     x.style.display = "none";
   }
 }
+
+
+
+//water
+
+
+document.getElementById("increase-value-water").addEventListener("click", increaseWater);
+document.getElementById("decrease-value-water").addEventListener("click", decreaseWater);
+
+var counterWater = document.getElementById("counter-water");
+var water = 0;
+
+function increaseWater(){
+  water++;
+  counterWater.textContent = water;
+}
+
+function decreaseWater(){
+  water--;
+  counterWater.textContent = water;
+}
+
+//sleep 
+
+document.getElementById("increase-value-sleep").addEventListener("click", increaseSleep);
+document.getElementById("decrease-value-sleep").addEventListener("click", decreaseSleep);
+
+var counterSleep = document.getElementById("counter-sleep");
+var sleep = 8;
+
+function increaseSleep(){
+  sleep++;
+  counterSleep.textContent = sleep;
+}
+
+function decreaseSleep(){
+  sleep--;
+  counterSleep.textContent = sleep;
+}
+
+//study
+document.getElementById("increase-value-study").addEventListener("click", increaseStudy);
+document.getElementById("decrease-value-study").addEventListener("click", decreaseStudy);
+
+var counterStudy = document.getElementById("counter-study");
+var study = 2;
+
+function increaseStudy(){
+  study++;
+  counterStudy.textContent = study;
+}
+
+function decreaseStudy(){
+  study--;
+  counterStudy.textContent = study;
+}
+
+//fruits
+
+document.getElementById("increase-value-fruits").addEventListener("click", increaseFruits);
+document.getElementById("decrease-value-fruits").addEventListener("click", decreaseFruits);
+
+var counterFruits = document.getElementById("counter-fruits");
+var fruit = 9;
+
+function increaseFruits(){
+  fruit++;
+  counterFruits.textContent = fruit;
+}
+
+function decreaseFruits(){
+  fruit--;
+  counterFruits.textContent = fruit;
+}
+
+
+//grains
+document.getElementById("increase-value-grains").addEventListener("click", increaseGrains);
+document.getElementById("decrease-value-grains").addEventListener("click", decreaseGrains);
+
+var counterGrains = document.getElementById("counter-grains");
+var grain = 9;
+
+function increaseGrains(){
+  grain++;
+  counterGrains.textContent = grain;
+}
+
+function decreaseGrains(){
+  grain--;
+  counterGrains.textContent = grain;
+}
+
+//protein
+document.getElementById("increase-value-protein").addEventListener("click", increaseProtein);
+document.getElementById("decrease-value-protein").addEventListener("click", decreaseProtein);
+
+var counterProtein = document.getElementById("counter-protein");
+var protein = 9;
+
+function increaseProtein(){
+  protein++;
+  counterProtein.textContent = protein;
+}
+
+function decreaseProtein(){
+  protein--;
+  counterProtein.textContent = protein;
+}
+
+//vegtables
+
+document.getElementById("increase-value-vegetables").addEventListener("click", increaseVegetables);
+document.getElementById("decrease-value-vegetables").addEventListener("click", decreaseVegetables);
+
+var counterVegetables = document.getElementById("counter-vegetables");
+var veg = 9;
+
+function increaseVegetables(){
+  veg++;
+  counterVegetables.textContent = veg;
+}
+
+function decreaseVegetables(){
+  veg--;
+  counterVegetables.textContent = veg;
+}
+
+
+
