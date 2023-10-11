@@ -1,74 +1,73 @@
-/* GENERAL STYLESHEET */
-
 :root {
-    --lightGray: rgb(62,62,62);
-    --darkGray: rgb(42,42,42);
-    --offWhite: #F5E8E4;
-    --orange: #E57124;
+  --lightGray: rgb(62, 62, 62);
+  --darkGray: rgb(42, 42, 42);
+  --offWhite: #f5e8e4;
+  --orange: #e57124;
 }
 
 body {
-    margin: 0;
-    padding: 0;
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: var(--darkGray)
+  margin: 0;
+  padding: 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  background-color: var(--darkGray);
 }
 
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: var(--lightGray);
-    color: var(--offWhite);
-    padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--lightGray);
+  color: var(--offWhite);
+  padding: 10px 20px;
 }
 
 .logo {
-    font-size: 24px;
+  font-size: 24px;
 }
 
 .nav-links {
-    list-style: none;
-    display: flex;
-    margin: 0;
-    padding: 0;
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
 }
 
 .nav-links li {
-    margin-right: 20px;
+  margin-right: 20px;
 }
 
 .nav-links li:last-child {
-    margin-right: 0;
+  margin-right: 0;
 }
 
 .nav-links a {
-    text-decoration: none;
-    color: var(--offWhite);
+  text-decoration: none;
+  color: var(--offWhite);
 }
 
 .header {
-    margin-top: 30px;
-    text-align: center;
-    color: var(--offWhite);
+  margin-top: 30px;
+  text-align: center;
+  color: var(--offWhite);
 }
 
-.header h1, h2 {
-    margin-top: 0;
-    margin-bottom: 5px;
+.header h1,
+h2 {
+  margin-top: 0;
+  margin-bottom: 5px;
 }
 
 .header h1 {
-    text-shadow: var(--orange) 3px 2px 6px;
+  text-shadow: var(--orange) 3px 2px 6px;
 }
 
 footer {
-    background-color: var(--lightGray);
-    text-align: center;
-    color: var(--offWhite);
-    margin-top: 20px;
+  background-color: var(--lightGray);
+  text-align: center;
+  color: var(--offWhite);
+  margin-top: 20px;
 }
 
 footer p {
-    padding: 8px;
+  padding: 8px;
 }
