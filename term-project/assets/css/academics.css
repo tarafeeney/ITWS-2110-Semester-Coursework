@@ -95,3 +95,12 @@ fieldset legend {
 .best {
   margin-top: 20px;
 }
+
+.completed {
+  text-decoration: line-through;
+}
+
+/* Optionally, change the color of completed tasks */
+.completed .task {
+  color: gray;
+}
