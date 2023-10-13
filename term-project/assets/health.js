@@ -47,7 +47,7 @@ document.getElementById("increase-value-sleep").addEventListener("click", increa
 document.getElementById("decrease-value-sleep").addEventListener("click", decreaseSleep);
 
 var counterSleep = document.getElementById("counter-sleep");
-var sleep = 8;
+var sleep = 0;
 
 function increaseSleep(){
   sleep++;
@@ -64,7 +64,7 @@ document.getElementById("increase-value-study").addEventListener("click", increa
 document.getElementById("decrease-value-study").addEventListener("click", decreaseStudy);
 
 var counterStudy = document.getElementById("counter-study");
-var study = 2;
+var study = 0;
 
 function increaseStudy(){
   study++;
@@ -82,7 +82,7 @@ document.getElementById("increase-value-fruits").addEventListener("click", incre
 document.getElementById("decrease-value-fruits").addEventListener("click", decreaseFruits);
 
 var counterFruits = document.getElementById("counter-fruits");
-var fruit = 9;
+var fruit = 0;
 
 function increaseFruits(){
   fruit++;
@@ -100,7 +100,7 @@ document.getElementById("increase-value-grains").addEventListener("click", incre
 document.getElementById("decrease-value-grains").addEventListener("click", decreaseGrains);
 
 var counterGrains = document.getElementById("counter-grains");
-var grain = 9;
+var grain = 0;
 
 function increaseGrains(){
   grain++;
@@ -117,7 +117,7 @@ document.getElementById("increase-value-protein").addEventListener("click", incr
 document.getElementById("decrease-value-protein").addEventListener("click", decreaseProtein);
 
 var counterProtein = document.getElementById("counter-protein");
-var protein = 9;
+var protein = 0;
 
 function increaseProtein(){
   protein++;
@@ -135,7 +135,7 @@ document.getElementById("increase-value-vegetables").addEventListener("click", i
 document.getElementById("decrease-value-vegetables").addEventListener("click", decreaseVegetables);
 
 var counterVegetables = document.getElementById("counter-vegetables");
-var veg = 9;
+var veg = 0;
 
 function increaseVegetables(){
   veg++;
