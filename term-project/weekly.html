@@ -15,6 +15,8 @@
       integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
       crossorigin="anonymous"
     ></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./assets/weekly.js"></script>
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/weekly.css" />
   </head>
@@ -45,178 +47,278 @@
         <div class="col">Saturday</div>
         <div class="col">Sunday</div>
       </div>
+      <div class="row" id="am6">
+        <div class="col time">6:00am</div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+      </div>
+      <div class="row" id="am7">
+        <div class="col time">7:00am</div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+      </div>
       <div class="row" id="am8">
         <div class="col time">8:00am</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="am9">
         <div class="col time">9:00am</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="am10">
         <div class="col time">10:00am</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="am11">
         <div class="col time">11:00am</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm12">
         <div class="col time">12:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm1">
         <div class="col time">1:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm2">
         <div class="col time">2:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm3">
         <div class="col time">3:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm4">
         <div class="col time">4:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm5">
         <div class="col time">5:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm6">
         <div class="col time">6:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm7">
         <div class="col time">7:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm8">
         <div class="col time">8:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm9">
         <div class="col time">9:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm10">
         <div class="col time">10:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="pm11">
         <div class="col time">11:00pm</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
       <div class="row" id="am12">
         <div class="col time">12:00am</div>
-        <div class="col mon"></div>
-        <div class="col tues"></div>
-        <div class="col wed"></div>
-        <div class="col thurs"></div>
-        <div class="col fri"></div>
-        <div class="col sat"></div>
-        <div class="col sun"></div>
+        <div class="col mon" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col tues" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col wed" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col thurs" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col fri" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sat" data-bs-toggle="modal" data-bs-target="#addTime"></div>
+        <div class="col sun" data-bs-toggle="modal" data-bs-target="#addTime"></div>
       </div>
     </div>
 
+
+    <div class="modal fade" id="addTime" tabindex="-1" aria-labelledby="addTimeLable" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="addTimeLable">Add Commitment</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <!--inputs:
+            name
+            time range
+            day range
+            check if flexible?
+            dropdown: class, exercise, extracurricular
+            -->
+            <div class="input-group mb-3">
+              <input type="text" class="form-control" placeholder="Name" aria-label="Name">
+            </div>  
+            <div class="dropdown inline-button">
+              <button class="btn btn-secondary dropdown-toggle time-select" id="start-time" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Start Time
+              </button>
+              <ul class="dropdown-menu scrollable">
+                <li><a class="dropdown-item start-item" href="#">6:00am</a></li>
+                <li><a class="dropdown-item start-item" href="#">7:00am</a></li>
+                <li><a class="dropdown-item start-item" href="#">8:00am</a></li>
+                <li><a class="dropdown-item start-item" href="#">9:00am</a></li>
+                <li><a class="dropdown-item start-item" href="#">10:00am</a></li>
+                <li><a class="dropdown-item start-item" href="#">11:00am</a></li>
+                <li><a class="dropdown-item start-item" href="#">12:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">1:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">2:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">3:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">4:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">5:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">6:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">7:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">8:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">9:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">10:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">11:00pm</a></li>
+                <li><a class="dropdown-item start-item" href="#">12:00am</a></li>
+              </ul>
+            </div>  
+            <div class="dropdown inline-button">
+              <button class="btn btn-secondary dropdown-toggle time-select end-time" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                End Time
+              </button>
+              <ul class="dropdown-menu scrollable">
+                <li><a class="dropdown-item end-item" href="#">6:00am</a></li>
+                <li><a class="dropdown-item end-item" href="#">7:00am</a></li>
+                <li><a class="dropdown-item end-item" href="#">8:00am</a></li>
+                <li><a class="dropdown-item end-item" href="#">9:00am</a></li>
+                <li><a class="dropdown-item end-item" href="#">10:00am</a></li>
+                <li><a class="dropdown-item end-item" href="#">11:00am</a></li>
+                <li><a class="dropdown-item end-item" href="#">12:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">1:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">2:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">3:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">4:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">5:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">6:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">7:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">8:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">9:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">10:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">11:00pm</a></li>
+                <li><a class="dropdown-item end-item" href="#">12:00am</a></li>
+              </ul>
+            </div>     
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
     <footer>
       <p>
         Morgan Myers | Emily Goldman | Giulianna Faring | Tara Feeney |
