@@ -39,5 +39,14 @@
 }
 
 .general-schedule{
-  background-color: var(--orange);
+  background-color: blueviolet;
+}
+
+.sleep{
+  background-color: lavender;
+  color: var(--orange);
+}
+
+.eat{
+  background-color: green;
 }
