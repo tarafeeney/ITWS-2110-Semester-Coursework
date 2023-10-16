@@ -37,3 +37,7 @@
 .inline-button{
   display: inline;
 }
+
+.general-schedule{
+  background-color: var(--orange);
+}
