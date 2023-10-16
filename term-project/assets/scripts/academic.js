@@ -1,27 +1,16 @@
-document.addEventListener('DOMContentLoaded', function() {
-  const addButton = document.getElementById('button-addon2');
-  const assignmentInput = document.getElementById('new-assignment');
-  const assignmentList = document.getElementById('assignment-list');
 
-  addButton.addEventListener('click', function() {
-      const assignmentText = assignmentInput.value.trim();
-      
-      if (assignmentText) {
-          const assignmentItem = document.createElement('li');
-          assignmentItem.textContent = assignmentText;
-          
-          assignmentList.appendChild(assignmentItem);
-          
-          // Clear the input field
-          assignmentInput.value = '';
-      }
-  });
+document.getElementById("button-addon2").addEventListener("click", addAssignment);
 
-  // Optionally, you can add code to remove assignments when clicked
-  assignmentList.addEventListener('click', function(event) {
-      const assignmentItem = event.target;
-      if (assignmentItem.tagName === 'LI') {
-          assignmentItem.remove();
-      }
-  });
-});
+function addAssignment() {
+  var name = document.getElementById("new-assignment").value;
+  console.log(name);
+  var newAssignment = document.createElement('div');
+  newAssignment.setAttribute('class', 'row assignment');
+  newAssignment.innerHTML = `
+  <div class="col-sm-10 task">` + name + `</div>
+  <div class="col-sm-2 done">
+    <input type="checkbox" />
+  </div>
+  `;
+  document.getElementById('todo-container').appendChild(newAssignment);
+}
