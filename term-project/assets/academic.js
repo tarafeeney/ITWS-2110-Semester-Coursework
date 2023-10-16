@@ -1,28 +1,33 @@
-document.addEventListener('DOMContentLoaded', function() {
-    // Get references to HTML elements
-    const addButton = document.getElementById('button-addon2');
-    const assignmentInput = document.getElementById('new-assignment');
-    const assignmentList = document.getElementById('tasks');
-    const emptyMessage = document.getElementById('empty-message');
+document.getElementById("button-addon2").addEventListener("click", addAssignment);
 
-    // Handle the click event for the "Add" button
-    addButton.addEventListener('click', function() {
-        // Get the value entered in the assignment input field
-        const assignmentText = assignmentInput.value.trim();
+function addAssignment() {
+  var name = document.getElementById("new-assignment").value;
+  console.log(name);
+  var newAssignment = document.createElement('div');
+  newAssignment.setAttribute('class', 'row assignment');
+  newAssignment.style.margin = '5'; // Set the margin to 0
+  newAssignment.style.padding = '0'; // Set the padding to 0
 
-        if (assignmentText) {
-            // Create a new list item for the assignment
-            const assignmentItem = document.createElement('li');
-            assignmentItem.textContent = assignmentText;
+  // Create the task column
+  var taskColumn = document.createElement('div');
+  taskColumn.setAttribute('class', 'col-sm-10 task');
+  taskColumn.textContent = name;
 
-            // Append the new assignment item to the assignment list
-            assignmentList.appendChild(assignmentItem);
+  // Create the done column with the checkbox
+  var doneColumn = document.createElement('div');
+  doneColumn.setAttribute('class', 'col-sm-2 done');
+  var checkbox = document.createElement('input');
+  checkbox.type = 'checkbox';
 
-            // Clear the input field
-            assignmentInput.value = '';
+  
+  doneColumn.appendChild(checkbox);
 
-            // Hide the empty message if assignments exist
-            emptyMessage.style.display = 'none';
-        }
-    });
-});
+  
+  // Append both columns to the new assignment
+  newAssignment.appendChild(taskColumn);
+  newAssignment.appendChild(doneColumn);
+
+  
+
+  document.getElementById('assignments').appendChild(newAssignment);
+}
