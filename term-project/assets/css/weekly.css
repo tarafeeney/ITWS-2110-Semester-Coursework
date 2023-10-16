@@ -29,3 +29,24 @@
   border-width: 1px;
   padding: 10px;
 }
+
+.scrollable{
+  max-height: 30vh;
+  overflow-y: auto;
+}
+.inline-button{
+  display: inline;
+}
+
+.general-schedule{
+  background-color: blueviolet;
+}
+
+.sleep{
+  background-color: lavender;
+  color: var(--orange);
+}
+
+.eat{
+  background-color: green;
+}
