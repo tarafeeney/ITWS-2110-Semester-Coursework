@@ -110,33 +110,26 @@
           <fieldset id="trackers">
             <legend>Your Trackers</legend>
 
-            <div class="tracker-full">
-              <h4>Water</h4>
-              <section class="tracker">
-                <button class="minus" onClick="">-</button>
-                <section>
-                  <h6>0</h6>
-                  <h6>Cups</h6>
-                </section>
-                <button class="plus" onClick="">+</button>
-              </section>
-            </div>
+          <section class="tracker" id="water">
+          <h5>Water</h5>
+          <div class="count">
+            <button class="change-value" id="decrease-value-water">-</button>
+            <h6><span id="counter-water">0</span></h6>
+            <button class="change-value" id="increase-value-water">+</button>
+          </div>
+          <p id="water-goal">Goal: 8 cups</p>
+        </section>
 
-            <div class="tracker-full">
-              <h4>Sleep</h4>
-              <section class="tracker">
-                <button class="minus" onClick="">-</button>
-                <section>
-                  <h6>9</h6>
-                  <h6>Hours</h6>
-                </section>
-                <button class="plus" onClick="">+</button>
-              </section>
-            </div>
-            <button id="add-tracker" onClick="">+</button>
-          </fieldset>
-        </div>
-      </div>
+        <section class="tracker" id="sleep">
+          <h5>Sleep</h5>
+          <div class="count">
+            <button class="change-value" id="decrease-value-sleep">-</button>
+            <h6><span id="counter-sleep">0</span></h6>
+            <button class="change-value" id="increase-value-sleep">+</button>
+          </div>
+          <p id="sleep-goal">Goal: 8 hours</p>
+        </section>
+        <button id="add-tracker" onClick="">+</button>
     </div>
 
     <script src="./assets/scripts/dashboard.js"></script>
