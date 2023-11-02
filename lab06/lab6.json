@@ -1,0 +1,86 @@
+{
+    "courses": [
+        {
+            "course_name": "Web_Sys",
+            "lectures": [
+                "lecture1" [
+                    "lecture_title": "Introductions",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture2": [
+                    "lecture_title": "UNIX/Apache/MySQL/PHP Stack",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture3": [
+                    "lecture_title": "HTTP Architecture/Markup Languages",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture4": [
+                    "lecture_title": "Markup Languages (continued)",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture5" [
+                    "lecture_title": "Javascript/jQuery",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture6": [
+                    "lecture_title": "AJAX/JSON",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture7": [
+                    "lecture_title": "Generative AI",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture8": [
+                    "lecture_title": "UI/UX, Security",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ],
+                "lecture9": [
+                    "lecture_title": "PHP",
+                    "lecture_description": "",
+                    "slideshow_link": ""
+                ]
+            ],
+            "labs": [
+                "lab1": [
+                    "lab_title": "Setting Up VMs",
+                    "lab_description": "",
+                    "instructions_link": ""
+                ],
+                "lab2": [
+                    "lab_title": "Constitution Day",
+                    "lab_description": "",
+                    "instructions_link": ""
+                ],
+                "lab3": [
+                    "lab_title": "APIs",
+                    "lab_description": "",
+                    "instructions_link": ""
+                ],
+                "lab4": [
+                    "lab_title": "Generative AI",
+                    "lab_description": "",
+                    "instructions_link": ""
+                ],
+                "lab5": [
+                    "lab_title": "Frontend Optimization",
+                    "lab_description": "",
+                    "instructions_link": ""
+                ],
+                "lab6": [
+                    "lab_title": "PHP",
+                    "lab_description": "",
+                    "instructions_link": ""
+                ]
+            ]
+        }
+    ]
+}
