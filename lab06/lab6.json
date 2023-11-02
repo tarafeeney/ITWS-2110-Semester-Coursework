@@ -10,7 +10,7 @@
                 ],
                 "lecture2": [
                     "lecture_title": "HTTP Architecture/Markup Languages",
-                    "lecture_description": "Overviewed basic HTML semantics, how HTTP pages are ",
+                    "lecture_description": "Overviewed basic HTML semantics, how HTTP pages are.",
                     "slideshow_link": "https://drive.google.com/file/d/1R3rh_VvkP7LpuCp4T17P8wZEoETcXOLh/view"
                 ],
                 "lecture3": [
@@ -20,32 +20,32 @@
                 ],
                 "lecture4" [
                     "lecture_title": "Javascript/jQuery",
-                    "lecture_description": "",
+                    "lecture_description": "Learned how JS adds interactivity to website, and the various dynamic aspects it has.",
                     "slideshow_link": "https://docs.google.com/presentation/d/1tKj67JL_ex72SwJdO7IaWOeJiVjKjwDRTQ2HGNSxbIo/edit?usp=sharing"
                 ],
                 "lecture5" [
                     "lecture_title": "APIs",
-                    "lecture_description": "",
+                    "lecture_description": "Learned what APIs are and the imporance of them, and how it is used to get information from other sites to display on our own.",
                     "slideshow_link": "https://docs.google.com/presentation/d/13zQaEmzgy7yJ5tInYNZmxt04m9FOT1PxS1YZqZsW7tE/edit?usp=sharing"
                 ],
                 "lecture6": [
                     "lecture_title": "AJAX/JSON",
-                    "lecture_description": "",
+                    "lecture_description": "Learned how JSON represnts JS data and how to use it. AJAX teaches how to request data from a server through requests.",
                     "slideshow_link": "https://docs.google.com/presentation/d/15RDN4Vpp8mSGlp-XS22-RsMf33Xdv9vHJ9JGS0arpLI/edit?usp=sharing"
                 ],
                 "lecture7": [
                     "lecture_title": "Security",
-                    "lecture_description": "",
+                    "lecture_description": "Explained why security measures on websites are necessary, with an interactive lecture using the Gruyere application to show its importance.",
                     "slideshow_link": "https://google-gruyere.appspot.com/"
                 ],
                 "lecture8": [
                     "lecture_title": "Generative AI",
-                    "lecture_description": "",
+                    "lecture_description": "Showed the limitations of Generative AI, particularly in WebDev and its lack of creativity.",
                     "slideshow_link": "https://lms.rpi.edu/bbcswebdav/pid-651803-dt-content-rid-11214016_1/xid-11214016_1"
                 ],
                 "lecture9": [
                     "lecture_title": "UX/UI",
-                    "lecture_description": "",
+                    "lecture_description": "Why we need front end optimization and how to improve the structure of websites.",
                     "slideshow_link": "https://docs.google.com/presentation/d/1e6rstQNTcUzl04qNhBUkLpRFqZMQ1Ife5EXRb9GN_sI/edit?usp=sharing"
                 ]
             ],
