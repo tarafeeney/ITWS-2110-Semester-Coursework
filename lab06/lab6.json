@@ -9,24 +9,24 @@
                     "slideshow_link": "https://docs.google.com/presentation/d/108X6S-Xjn_RWOtriaLqWZhVgV6sYk4KXIpAobzW2HbI/edit"
                 ],
                 "lecture2": [
-                    "lecture_title": "UNIX/Apache/MySQL/PHP Stack",
-                    "lecture_description": "",
-                    "slideshow_link": "https://lms.rpi.edu/ultra/courses/_16392_1/cl/outline?legacyUrl=~2Fwebapps~2Fgradebook~2Fdo~2Fstudent~2FviewGrades%3Fcourse_id%3D_16392_1%26callback%3Dcourse"
-                ],
-                "lecture3": [
                     "lecture_title": "HTTP Architecture/Markup Languages",
-                    "lecture_description": "",
+                    "lecture_description": "Overviewed basic HTML semantics, how HTTP pages are ",
                     "slideshow_link": "https://drive.google.com/file/d/1R3rh_VvkP7LpuCp4T17P8wZEoETcXOLh/view"
                 ],
-                "lecture4": [
+                "lecture3": [
                     "lecture_title": "CSS",
-                    "lecture_description": "learned about CSS selectors, rules, and best practices.",
+                    "lecture_description": "Learned about CSS selectors, rules, and best practices.",
                     "slideshow_link": "https://docs.google.com/presentation/d/13l9w_KRL1IEO2GLHJj4P4IJ6PY7_lB2q/edit?usp=sharing&ouid=101431771635793895949&rtpof=true&sd=true"
                 ],
-                "lecture5" [
+                "lecture4" [
                     "lecture_title": "Javascript/jQuery",
                     "lecture_description": "",
                     "slideshow_link": "https://docs.google.com/presentation/d/1tKj67JL_ex72SwJdO7IaWOeJiVjKjwDRTQ2HGNSxbIo/edit?usp=sharing"
+                ],
+                "lecture5" [
+                    "lecture_title": "APIs",
+                    "lecture_description": "",
+                    "slideshow_link": "https://docs.google.com/presentation/d/13zQaEmzgy7yJ5tInYNZmxt04m9FOT1PxS1YZqZsW7tE/edit?usp=sharing"
                 ],
                 "lecture6": [
                     "lecture_title": "AJAX/JSON",
