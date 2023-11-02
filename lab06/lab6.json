@@ -5,80 +5,80 @@
             "lectures": [
                 "lecture1" [
                     "lecture_title": "Introductions",
-                    "lecture_description": "",
-                    "slideshow_link": ""
+                    "lecture_description": "Got to know eachother, went over syllabus, and assigned groups.",
+                    "slideshow_link": "https://docs.google.com/presentation/d/108X6S-Xjn_RWOtriaLqWZhVgV6sYk4KXIpAobzW2HbI/edit"
                 ],
                 "lecture2": [
                     "lecture_title": "UNIX/Apache/MySQL/PHP Stack",
                     "lecture_description": "",
-                    "slideshow_link": ""
+                    "slideshow_link": "https://lms.rpi.edu/ultra/courses/_16392_1/cl/outline?legacyUrl=~2Fwebapps~2Fgradebook~2Fdo~2Fstudent~2FviewGrades%3Fcourse_id%3D_16392_1%26callback%3Dcourse"
                 ],
                 "lecture3": [
                     "lecture_title": "HTTP Architecture/Markup Languages",
                     "lecture_description": "",
-                    "slideshow_link": ""
+                    "slideshow_link": "https://drive.google.com/file/d/1R3rh_VvkP7LpuCp4T17P8wZEoETcXOLh/view"
                 ],
                 "lecture4": [
-                    "lecture_title": "Markup Languages (continued)",
-                    "lecture_description": "",
-                    "slideshow_link": ""
+                    "lecture_title": "CSS",
+                    "lecture_description": "learned about CSS selectors, rules, and best practices.",
+                    "slideshow_link": "https://docs.google.com/presentation/d/13l9w_KRL1IEO2GLHJj4P4IJ6PY7_lB2q/edit?usp=sharing&ouid=101431771635793895949&rtpof=true&sd=true"
                 ],
                 "lecture5" [
                     "lecture_title": "Javascript/jQuery",
                     "lecture_description": "",
-                    "slideshow_link": ""
+                    "slideshow_link": "https://docs.google.com/presentation/d/1tKj67JL_ex72SwJdO7IaWOeJiVjKjwDRTQ2HGNSxbIo/edit?usp=sharing"
                 ],
                 "lecture6": [
                     "lecture_title": "AJAX/JSON",
                     "lecture_description": "",
-                    "slideshow_link": ""
+                    "slideshow_link": "https://docs.google.com/presentation/d/15RDN4Vpp8mSGlp-XS22-RsMf33Xdv9vHJ9JGS0arpLI/edit?usp=sharing"
                 ],
                 "lecture7": [
-                    "lecture_title": "Generative AI",
+                    "lecture_title": "Security",
                     "lecture_description": "",
-                    "slideshow_link": ""
+                    "slideshow_link": "https://google-gruyere.appspot.com/"
                 ],
                 "lecture8": [
-                    "lecture_title": "UI/UX, Security",
+                    "lecture_title": "Generative AI",
                     "lecture_description": "",
-                    "slideshow_link": ""
+                    "slideshow_link": "https://lms.rpi.edu/bbcswebdav/pid-651803-dt-content-rid-11214016_1/xid-11214016_1"
                 ],
                 "lecture9": [
-                    "lecture_title": "PHP",
+                    "lecture_title": "UX/UI",
                     "lecture_description": "",
-                    "slideshow_link": ""
+                    "slideshow_link": "https://docs.google.com/presentation/d/1e6rstQNTcUzl04qNhBUkLpRFqZMQ1Ife5EXRb9GN_sI/edit?usp=sharing"
                 ]
             ],
             "labs": [
                 "lab1": [
                     "lab_title": "Setting Up VMs",
-                    "lab_description": "",
-                    "instructions_link": ""
+                    "lab_description": "Followed instructions to set up Azure VMs, with security measures included.",
+                    "instructions_link": "https://docs.google.com/document/d/1TVsVEJKSUBs4KEwSUe6QFsp-t_a8h4s1toh9jjKjHfw/edit"
                 ],
                 "lab2": [
                     "lab_title": "Constitution Day",
-                    "lab_description": "",
-                    "instructions_link": ""
+                    "lab_description": "Developed a visual representation of the constitution's amendments and articles, including annotations for each as well.",
+                    "instructions_link": "https://docs.google.com/document/d/1A3B7FTbxIw71oOCAiBsfEHdHcXeef1gjrXsG-VI6e-U/edit"
                 ],
                 "lab3": [
                     "lab_title": "APIs",
-                    "lab_description": "",
-                    "instructions_link": ""
+                    "lab_description": "Used OpenWeatherMap's free API along with another of our choice to develop a weather app with a twist.",
+                    "instructions_link": "https://docs.google.com/document/d/1-D4VYKxBo2OnHR4Pyg9kPkoQajd3vsBgHUzRvdlo6Xw/edit?usp=sharing"
                 ],
                 "lab4": [
                     "lab_title": "Generative AI",
-                    "lab_description": "",
-                    "instructions_link": ""
+                    "lab_description": "Used ChatGPT or another generative AI to redevelop the ITWS website.",
+                    "instructions_link": "https://docs.google.com/document/d/1SoU_8JJEjfdOLIclXF4TeXEFFYbXKTH9IWUG2gHSazY/edit?usp=sharing"
                 ],
                 "lab5": [
                     "lab_title": "Frontend Optimization",
-                    "lab_description": "",
-                    "instructions_link": ""
+                    "lab_description": "Reworked code for FreeBee, a NYT Spelling Bee offshoot.",
+                    "instructions_link": "https://docs.google.com/document/d/1u3gqViUz15LTJ-6F0aucM_EP9gzus1L09BgqOMy8nvA/edit?usp=sharing"
                 ],
                 "lab6": [
                     "lab_title": "PHP",
-                    "lab_description": "",
-                    "instructions_link": ""
+                    "lab_description": "Developed an LMS clone, using a basic PHP backend.",
+                    "instructions_link": "https://docs.google.com/document/d/1oC6BOAmPbR0p6j_DWXWK_FInNgT8JaiUAwMWEnQf4Vw/edit?usp=sharing"
                 ]
             ]
         }
