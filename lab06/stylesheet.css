@@ -1,13 +1,11 @@
-#data{
-    background-color: lightpink;
-    width: 20%;
-    position: absolute;
-    left: 80%;
-    padding:10px;
+#container {
+  display: flex;
 }
-#data h2{
-    font-size:15px;
-}
-#data p, a{
-    font-size:12px;
+
+#titles {
+  background-color: lightpink;
+  width: 20%;
+  position: absolute;
+  padding: 10px;
+  font-size: 12px;
 }
