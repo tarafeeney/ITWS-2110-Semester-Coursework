@@ -9,13 +9,13 @@ document.addEventListener("DOMContentLoaded", function () {
     .then((data) => {
       for (let i = 0; i < 6; i++) {
         dataElement.innerHTML += `
-        <button>Lecture ${i + 1}: ${
+        <button id="lecture${i}">Lecture ${i + 1}: ${
           data.courses[0].lectures[i].lecture_title
         }</button>`;
       }
       dataElement.innerHTML += `<h1>LABS<H1>`;
       for (let i = 0; i < 6; i++) {
-        dataElement.innerHTML += `<button>Lab ${i + 1}: ${
+        dataElement.innerHTML += `<button id="lab${i}">Lab ${i + 1}: ${
           data.courses[0].labs[i].lab_title
         }</button>`;
       }
