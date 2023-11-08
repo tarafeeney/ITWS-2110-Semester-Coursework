@@ -1,7 +1,7 @@
 
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-color: rgb(215, 217, 255);
+  background-color: white;
 }
 
 #container {
@@ -9,10 +9,27 @@ body {
 }
 
 #titles {
-  background-color: rgb(182, 186, 255);
+  background-color: #d6001c;
   width: 20%;
   position: absolute;
   padding: 20px;
   font-size: 12px;
+  margin: 15px;
+  text-align: center;
+  
 }
 
+h1{
+  margin:10px 15px;
+  color: #54585a;
+  -webkit-text-stroke: 1px white;
+
+}
+
+h2{
+  margin:20px 15px;
+  color:#d6001c;
+  -webkit-text-stroke: 1.25px black;
+}
+
+* {cursor: url(https://cur.cursors-4u.net/holidays/hol-3/hol241.ani), url(https://cur.cursors-4u.net/holidays/hol-3/hol241.png), auto !important;} 
