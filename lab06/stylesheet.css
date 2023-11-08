@@ -1,11 +1,18 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: rgb(215, 217, 255);
+}
+
 #container {
   display: flex;
 }
 
 #titles {
-  background-color: lightpink;
+  background-color: rgb(182, 186, 255);
   width: 20%;
   position: absolute;
-  padding: 10px;
+  padding: 20px;
   font-size: 12px;
 }
+
