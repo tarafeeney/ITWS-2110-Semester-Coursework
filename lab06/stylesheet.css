@@ -9,12 +9,15 @@ body {
 
 #titles {
   background-color: #d6001c;
+  height: 75vh;
   width: 20%;
   position: absolute;
   padding: 20px;
   font-size: 12px;
   margin: 15px 15px 0 0;
   text-align: center;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
 h1 {
