@@ -90,3 +90,11 @@ h2 {
   font-weight: 500;
   box-shadow: 2px 2px black;
 }
+
+#refresh {
+  background-color: #d6001c;
+  box-shadow: 2px 2px black;
+  color: white;
+  border: none;
+  padding: 0px 20px;
+}

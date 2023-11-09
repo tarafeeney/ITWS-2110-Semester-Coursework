@@ -1,14 +1,12 @@
 let data; // Declare data as a global variable
 
-document.addEventListener("DOMContentLoaded", function () {
+// function to reread json file and display information
+function refreshNav() {
   const dataElement = document.getElementById("titles");
-  const displayTitle = document.getElementById("title");
-  const displayDesc = document.getElementById("description");
-  const displayLink = document.getElementById("link");
-
   fetch("lab6.json")
     .then((response) => response.json())
     .then((jsonData) => {
+      console.log(data);
       data = jsonData;
       for (let i = 0; i < 9; i++) {
         dataElement.innerHTML += `
@@ -23,6 +21,16 @@ document.addEventListener("DOMContentLoaded", function () {
         }: ${data.courses[0].labs[i].lab_title}</button>`;
       }
     });
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  // originally populate json file
+  refreshNav();
+
+  const dataElement = document.getElementById("titles");
+  const displayTitle = document.getElementById("title");
+  const displayDesc = document.getElementById("description");
+  const displayLink = document.getElementById("link");
 
   $("#titles").on("click", "button", function () {
     const dataType = this.getAttribute("data-type");
