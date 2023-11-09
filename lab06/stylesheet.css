@@ -36,4 +36,24 @@ h2{
   margin-left: 450px;
 }
 
+
+.lecture-button {
+  display: block;
+  max-width: 300px;
+  margin: auto;
+  margin-bottom: 10px;
+  padding: 5px;
+  box-shadow: 2px 2px black;
+}
+
+.lab-button{
+  display: block;
+  max-width: 300px;
+  margin: auto;
+  margin-bottom: 10px;
+  padding: 5px;
+  box-shadow: 2px 2px black;
+}
+
+
 * {cursor: url(https://cur.cursors-4u.net/holidays/hol-3/hol241.ani), url(https://cur.cursors-4u.net/holidays/hol-3/hol241.png), auto !important;} 
