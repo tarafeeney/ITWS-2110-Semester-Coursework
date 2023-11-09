@@ -8,8 +8,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   fetch("lab6.json")
     .then((response) => response.json())
-    .then((jsonData) => { // Rename jsonData to avoid conflict with the global data variable
-      data = jsonData; // Assign jsonData to the global data variable
+    .then((jsonData) => { 
+      data = jsonData; 
       for (let i = 0; i < 6; i++) {
         dataElement.innerHTML += `
         <button class="lecture-button" data-type="lecture" data-index="${i}">Lecture ${i + 1}: ${
