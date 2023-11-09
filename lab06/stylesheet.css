@@ -1,13 +1,59 @@
-#data{
-    background-color: lightpink;
-    width: 20%;
-    position: absolute;
-    left: 80%;
-    padding:10px;
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
 }
-#data h2{
-    font-size:15px;
+
+#container {
+  display: flex;
 }
-#data p, a{
-    font-size:12px;
+
+#titles {
+  background-color: #d6001c;
+  width: 20%;
+  position: absolute;
+  padding: 20px;
+  font-size: 12px;
+  margin: 15px;
+  text-align: center;
+  
 }
+
+h1{
+  margin:10px 15px;
+  color: #54585a;
+  -webkit-text-stroke: 1px white;
+
+}
+
+h2{
+  margin:20px 15px;
+  color:#d6001c;
+  -webkit-text-stroke: 1.25px black;
+}
+
+#display{
+  margin-left: 450px;
+}
+
+
+.lecture-button {
+  display: block;
+  max-width: 300px;
+  margin: auto;
+  margin-bottom: 10px;
+  padding: 5px;
+  box-shadow: 2px 2px black;
+}
+
+.lab-button{
+  display: block;
+  max-width: 300px;
+  margin: auto;
+  margin-bottom: 10px;
+  padding: 5px;
+  box-shadow: 2px 2px black;
+}
+
+
+* {cursor: url(https://cur.cursors-4u.net/holidays/hol-3/hol241.ani), url(https://cur.cursors-4u.net/holidays/hol-3/hol241.png), auto !important;} 
