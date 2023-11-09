@@ -1,6 +1,5 @@
-
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background-color: white;
 }
 
@@ -14,28 +13,26 @@ body {
   position: absolute;
   padding: 20px;
   font-size: 12px;
-  margin: 15px;
+  margin: 15px 15px 0 0;
   text-align: center;
-  
 }
 
-h1{
-  margin:10px 15px;
+h1 {
+  margin: 10px 15px;
   color: #54585a;
   -webkit-text-stroke: 1px white;
-
 }
 
-h2{
-  margin:20px 15px;
-  color:#d6001c;
+h2 {
+  margin: 20px 15px;
+  color: #d6001c;
   -webkit-text-stroke: 1.25px black;
 }
 
-#display{
-  margin-left: 450px;
+#display {
+  margin-left: 310px;
+  padding: 0 75px 0 0;
 }
-
 
 .lecture-button {
   display: block;
@@ -46,7 +43,7 @@ h2{
   box-shadow: 2px 2px black;
 }
 
-.lab-button{
+.lab-button {
   display: block;
   max-width: 300px;
   margin: auto;
@@ -55,5 +52,41 @@ h2{
   box-shadow: 2px 2px black;
 }
 
+* {
+  cursor: url(https://cur.cursors-4u.net/holidays/hol-3/hol241.ani),
+    url(https://cur.cursors-4u.net/holidays/hol-3/hol241.png), auto !important;
+}
 
-* {cursor: url(https://cur.cursors-4u.net/holidays/hol-3/hol241.ani), url(https://cur.cursors-4u.net/holidays/hol-3/hol241.png), auto !important;} 
+#nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: #d8d8d8;
+}
+
+#title {
+  margin-top: 50px;
+  margin-left: 50px;
+  color: #d6001c;
+  -webkit-text-stroke: 1.25px black;
+  font-size: xx-large;
+}
+
+#description {
+  margin-left: 50px;
+  width: 500px;
+}
+
+#link {
+  margin-left: 100px;
+  margin-top: 40px;
+}
+
+#link a {
+  background-color: #d6001c;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: 2px 2px black;
+}
