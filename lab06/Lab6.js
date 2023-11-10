@@ -3,6 +3,10 @@ let data; // Declare data as a global variable
 // function to reread json file and display information
 function refreshNav() {
   const dataElement = document.getElementById("titles");
+  
+  // Clear existing content
+  dataElement.innerHTML = "";
+  
   fetch("lab6.json")
     .then((response) => response.json())
     .then((jsonData) => {
@@ -41,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
       displayTitle.innerText = `${lecture.lecture_title}`;
       displayDesc.innerText = `${lecture.lecture_description}`;
       displayLink.innerHTML = `<a href="${lecture.slideshow_link}" target="_blank">Click here to view the slide deck!</a>`;
-    } else if (dataType === "lab") {
+    } else if (dataType === "lab") { // Fixed the typo here
       const lab = data.courses[0].labs[dataIndex];
       displayTitle.innerText = `${lab.lab_title}`;
       displayDesc.innerText = `${lab.lab_description}`;
