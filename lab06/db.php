@@ -21,13 +21,14 @@ if ($conn->query($sql) === TRUE) {
   echo "Error creating database: " . $conn->error;
 }
 
+// add columns
 $added = mysql_query("ALTER TABLE web_sys ADD crn INT(7) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
 $added = mysql_query("ALTER TABLE web_sys ADD event_type VARCHAR(8) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
 $added = mysql_query("ALTER TABLE web_sys ADD title VARCHAR(100) NOT NULL");
 $added = mysql_query("ALTER TABLE web_sys ADD description VARCHAR(500) NOT NULL");
 $added = mysql_query("ALTER TABLE web_sys ADD link VARCHAR(50) NOT NULL");
 
-// Create database
+// Create database for archive
 $sql = "CREATE DATABASE web_sys_archived";
 if ($conn->query($sql) === TRUE) {
   echo "Database created successfully";
@@ -35,13 +36,12 @@ if ($conn->query($sql) === TRUE) {
   echo "Error creating database: " . $conn->error;
 }
 
+// add columns to archive
 $added = mysql_query("ALTER TABLE web_sys_archived ADD crn INT(7) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
 $added = mysql_query("ALTER TABLE web_sys_archived ADD event_type VARCHAR(8) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
 $added = mysql_query("ALTER TABLE web_sys_archived ADD title VARCHAR(100) NOT NULL");
 $added = mysql_query("ALTER TABLE web_sys_archived ADD description VARCHAR(500) NOT NULL");
 $added = mysql_query("ALTER TABLE web_sys_archived ADD link VARCHAR(50) NOT NULL");
-
-
 
 $conn->close();
 ?>
