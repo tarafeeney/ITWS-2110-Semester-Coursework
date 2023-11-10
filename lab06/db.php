@@ -1,7 +1,9 @@
+<!-- file to create the database with correct columns -->
+
 <?php
 $servername = "localhost";
-$username = "username";
-$password = "password";
+$username = "phpmyadmin";
+$password = "J)f%'aL~gBR&qz9xYh8Kv^";
 
 // Create connection
 $conn = new mysqli($servername, $username, $password);
@@ -19,32 +21,26 @@ if ($conn->query($sql) === TRUE) {
 }
 
 $added = mysql_query("ALTER TABLE web_sys ADD crn INT(7) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
-if($added !== FALSE) {
-    echo "columnn added";
-} else {
-    echo "column not added";
-}
-
+$added = mysql_query("ALTER TABLE web_sys ADD event_type VARCHAR(8) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
 $added = mysql_query("ALTER TABLE web_sys ADD title VARCHAR(100) NOT NULL");
-if($added !== FALSE) {
-    echo "columnn added";
-} else {
-    echo "column not added";
-}
-
 $added = mysql_query("ALTER TABLE web_sys ADD description VARCHAR(500) NOT NULL");
-if($added !== FALSE) {
-    echo "columnn added";
+$added = mysql_query("ALTER TABLE web_sys ADD link VARCHAR(50) NOT NULL");
+
+// Create database
+$sql = "CREATE DATABASE web_sys_archived";
+if ($conn->query($sql) === TRUE) {
+  echo "Database created successfully";
 } else {
-    echo "column not added";
+  echo "Error creating database: " . $conn->error;
 }
 
-$added = mysql_query("ALTER TABLE web_sys ADD link VARCHAR(50) NOT NULL");
-if($added !== FALSE) {
-    echo "columnn added";
-} else {
-    echo "column not added";
-}
+$added = mysql_query("ALTER TABLE web_sys_archived ADD crn INT(7) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
+$added = mysql_query("ALTER TABLE web_sys_archived ADD event_type VARCHAR(8) NOT NULL AUTO INCREMENT PRIMARY KEY FIRST");
+$added = mysql_query("ALTER TABLE web_sys_archived ADD title VARCHAR(100) NOT NULL");
+$added = mysql_query("ALTER TABLE web_sys_archived ADD description VARCHAR(500) NOT NULL");
+$added = mysql_query("ALTER TABLE web_sys_archived ADD link VARCHAR(50) NOT NULL");
+
+
 
 $conn->close();
 ?>
