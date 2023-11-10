@@ -1,4 +1,5 @@
 <!-- file to create the database with correct columns -->
+<!-- do I need this at all? maybe just connect it in the archive file? -->
 
 <?php
 $servername = "localhost";
