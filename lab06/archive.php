@@ -48,4 +48,4 @@ function endsWith($haystack, $needle=".json") {
     return substr($haystack, -$length) === $needle;
 }
 
->
+?>
