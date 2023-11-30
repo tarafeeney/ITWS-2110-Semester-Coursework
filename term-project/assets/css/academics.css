@@ -97,3 +97,15 @@ fieldset legend {
   margin-top: 20px;
 }
 
+#widget{
+  width: 94%;
+  margin-left: 50px;
+  display: flex;
+
+}
+
+.widgets-container {
+  display: flex;
+  justify-content: space-between; /* Adjust as needed */
+  gap: 490px; /* Adjust the gap between widgets */
+}
