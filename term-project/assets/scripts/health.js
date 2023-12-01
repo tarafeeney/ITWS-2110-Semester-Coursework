@@ -24,7 +24,7 @@ function toggleGroup2() {
 
 //water
 
-
+/*
 document.getElementById("increase-value-water").addEventListener("click", increaseWater);
 document.getElementById("decrease-value-water").addEventListener("click", decreaseWater);
 
@@ -146,6 +146,8 @@ function decreaseVegetables(){
   veg--;
   counterVegetables.textContent = veg;
 }
+
+*/
 
 
 
