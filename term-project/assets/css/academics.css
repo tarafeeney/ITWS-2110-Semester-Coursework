@@ -57,6 +57,30 @@ fieldset legend {
   border-radius: 9px 0 0 8px;
 }
 
+.task1 {
+  padding: 8px 8px 8px 15px;
+  background-color: rgba(201, 5, 5, 0.511);
+  border-radius: 9px 0 0 8px;
+}
+
+.task2 {
+  padding: 8px 8px 8px 15px;
+  background-color: rgba(5, 118, 189, 0.511);
+  border-radius: 9px 0 0 8px;
+}
+
+.task3 {
+  padding: 8px 8px 8px 15px;
+  background-color: rgba(201, 5, 5, 0.511);
+  border-radius: 9px 0 0 8px;
+}
+
+.task4 {
+  padding: 8px 8px 8px 15px;
+  background-color: rgba(65, 8, 81, 0.511);
+  border-radius: 9px 0 0 8px;
+}
+
 .done {
   padding: 8px 8px 8px 20px;
   background-color: rgb(72, 72, 72);
@@ -91,6 +115,38 @@ fieldset legend {
 #classes {
   text-align: center;
   width: 25%;
+}
+
+.colClass1{
+  background-color: rgba(20, 109, 4, 0.511);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 5px;
+  margin-bottom: 2px;
+}
+
+.colClass2{
+  background-color: rgba(65, 8, 81, 0.511);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 5px;
+  margin-bottom: 2px;
+}
+
+.colClass3{
+  background-color: rgba(5, 118, 189, 0.511);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 5px;
+  margin-bottom: 2px;
+}
+
+.colClass4{
+  background-color: rgba(201, 5, 5, 0.511);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 5px;
+  margin-bottom: 2px;
 }
 
 .best {
