@@ -158,14 +158,18 @@ fieldset legend {
 }
 
 #widget{
-  width: 94%;
+  width: 45%;
   margin-left: 50px;
   display: flex;
-
+  flex-wrap: wrap;
 }
 
-.widgets-container {
-  display: flex;
-  justify-content: space-between; /* Adjust as needed */
-  gap: 490px; /* Adjust the gap between widgets */
+.widget1 {
+  margin: 8px;
 }
+
+.widget2 {
+  margin: 8px;
+}
+
+
