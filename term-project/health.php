@@ -10,14 +10,6 @@ if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
 
-$checkIfExistsQuery = "SHOW COLUMNS FROM health LIKE 'name'";
-$result = $conn->query($checkIfExistsQuery);
-
-if ($result->num_rows == 0) {
-    $addColumnQuery = "ALTER TABLE health ADD COLUMN name VARCHAR(255)";
-    $conn->query($addColumnQuery);
-}
-
 $names = ['water', 'sleep', 'study', 'fruit', 'grain', 'vegetable','protein'];
 
 $waterValue = 0;  
@@ -27,10 +19,6 @@ $fruitValue = 0;
 $grainValue = 0;  
 $vegValue = 0;  
 $proteinValue=0;
-
-foreach ($names as $name) {
-    $updateQuery = "UPDATE health SET $name = 0 WHERE name = '$name'";
-}
 
 $conn->close();
 ?>
@@ -74,27 +62,24 @@ $conn->close();
             xhr.open("POST", "update.php", true);
             xhr.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
 
-            var parameter = "item=" + item + "&add=" + add;
-            xhr.send(parameter);
-
-            var counter = document.getElementById("counter-" + item);
-            counter.innerHTML = parseInt(counterElement.innerHTML) + add;
+            var counterElement = document.getElementById("counter-" + item);
+            counterElement.innerHTML = parseInt(counterElement.innerHTML) + add;
         }
 
         function decrease(item, minus) {
             var xhr = new XMLHttpRequest();
             xhr.open("POST", "update.php", true);
             xhr.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
-
-            var params = "item=" + item + "&minus=" + minus;
-            xhr.send(params);
-
-            var counter = document.getElementById("counter-" + item);
-            counter.innerHTML = parseInt(counter.innerHTML) - minus;
+            
+            var counterElement = document.getElementById("counter-" + item);
+            counterElement.innerHTML = parseInt(counterElement.innerHTML) - minus;
         }
 
     </script>
 
+
+
+</script>
   <body>
     <nav class="navbar">
       <div class="logo">Stealth</div>
