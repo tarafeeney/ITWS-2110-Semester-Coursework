@@ -1,0 +1,20 @@
+:root {
+  --lightGray: rgb(62, 62, 62);
+  --darkGray: rgb(42, 42, 42);
+  --offWhite: #f5e8e4;
+  --orange: #e57124;
+}
+
+h2 {
+  color: var(--orange);
+}
+
+div .login-reg {
+  width: 50%;
+  background-color: var(--lightGray);
+  border-radius: 15px;
+  margin-top: 25vh;
+  margin-left: 25vw;
+  padding: 40px;
+  color: white;
+}
