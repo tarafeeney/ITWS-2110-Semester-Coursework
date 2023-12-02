@@ -16,17 +16,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["tracker_type"]) && iss
     $changeValue = (int)$_POST["change_value"];
 
     // Update tracker in the database
-    $sql = "UPDATE health SET " . "$trackerType" . " = " . " $trackerType " . " + " . $changeValue . " WHERE user = " . $user . ";";
-    $stmt = $conn->prepare($sql);
-    $stmt->bind_param("i", $changeValue);
     
-    if ($stmt->execute()) {
-        echo "Tracker updated successfully!";
-    } else {
-        echo "Error updating tracker: " . $stmt->error;
-    }
+    $sql = "UPDATE `health` SET `" . $trackerType . "` = `" . $trackerType . "` + " . $changeValue . " WHERE `user` = '" . $user . "';";
+    $conn->query($sql);
 
-    $stmt->close();
 }
 
 $conn->close();

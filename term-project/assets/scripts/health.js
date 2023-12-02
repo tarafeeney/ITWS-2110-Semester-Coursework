@@ -33,6 +33,7 @@ function changeValue(trackerType, change) {
       change_value: change,
     },
     success: function (response) {
+      console.log(response);
       // Update the displayed value
       if (trackerType === "water") {
         $("#counter-water").text(response);
