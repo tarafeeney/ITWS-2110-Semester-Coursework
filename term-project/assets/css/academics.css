@@ -57,29 +57,6 @@ fieldset legend {
   border-radius: 9px 0 0 8px;
 }
 
-.task1 {
-  padding: 8px 8px 8px 15px;
-  background-color: rgba(201, 5, 5, 0.511);
-  border-radius: 9px 0 0 8px;
-}
-
-.task2 {
-  padding: 8px 8px 8px 15px;
-  background-color: rgba(5, 118, 189, 0.511);
-  border-radius: 9px 0 0 8px;
-}
-
-.task3 {
-  padding: 8px 8px 8px 15px;
-  background-color: rgba(201, 5, 5, 0.511);
-  border-radius: 9px 0 0 8px;
-}
-
-.task4 {
-  padding: 8px 8px 8px 15px;
-  background-color: rgba(65, 8, 81, 0.511);
-  border-radius: 9px 0 0 8px;
-}
 
 .done {
   padding: 8px 8px 8px 20px;
@@ -117,59 +94,37 @@ fieldset legend {
   width: 25%;
 }
 
-.colClass1{
-  background-color: rgba(20, 109, 4, 0.511);
-  border-radius: 8px;
-  padding: 20px;
-  margin: 5px;
-  margin-bottom: 2px;
-  padding-bottom: 10px;
-}
-
-.colClass2{
-  background-color: rgba(65, 8, 81, 0.511);
-  border-radius: 8px;
-  padding: 20px;
-  margin: 5px;
-  margin-bottom: 2px;
-  padding-bottom: 10px;
-}
-
-.colClass3{
-  background-color: rgba(5, 118, 189, 0.511);
-  border-radius: 8px;
-  padding: 20px;
-  margin: 5px;
-  margin-bottom: 2px;
-  padding-bottom: 10px;
-}
-
-.colClass4{
-  background-color: rgba(201, 5, 5, 0.511);
-  border-radius: 8px;
-  padding: 20px;
-  margin: 5px;
-  margin-bottom: 2px;
-  padding-bottom: 10px;
-}
-
 .best {
   margin-top: 20px;
 }
 
-#widget{
-  width: 45%;
+#widget {
+  width: flex;
   margin-left: 50px;
+  margin-right: 50px;
   display: flex;
-  flex-wrap: wrap;
 }
 
-.widget1 {
-  margin: 8px;
+.widgets-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 460px; /* Adjust the gap between widgets */
+  margin-left: 50px;
+  margin-right: 50px;
 }
 
+.widget1,
 .widget2 {
-  margin: 8px;
+  width: calc(50% - 20px); /* Adjust the width and margin as needed */
+  padding: 20px;
+  border-radius: 8px;
+  /* background-color: #f0f0f0; */ /* Remove the background color */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Box shadow for a subtle effect */
+  transition: transform 0.3s ease-in-out;
 }
 
-
+/* Hover effect */
+.widget1:hover,
+.widget2:hover {
+  transform: translateY(-5px);
+}
