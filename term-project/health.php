@@ -27,9 +27,9 @@
     <nav class="navbar">
       <div class="logo">Stealth</div>
       <ul class="nav-links">
-        <li><a href="dashboard.html">Home</a></li>
+        <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.html">Academics</a></li>
-        <li><a href="health.html">Health</a></li>
+        <li><a href="health.php">Health</a></li>
         <li><a href="weekly.html">Calendar</a></li>
       </ul>
     </nav>
