@@ -1,5 +1,13 @@
 <?php
   require('updatetracker.php');
+  $waterval = 0;
+  $sleepval = 0;
+  $studyval = 0;
+  $exerciseval = 0;
+  $grainval = 0;
+  $fruitval = 0;
+  $vegval = 0;
+  $proteinval = 0;
 ?>
 
 <!DOCTYPE html>
