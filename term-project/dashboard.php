@@ -22,7 +22,7 @@
   </head>
   <body>
     <nav class="navbar">
-      <div class="logo"><img src="/term-project/assets/Stealth.png" alt="Stealth Logo" width="150px"></div>
+      <div class="logo"><img src="/assets/Stealth.png" alt="Stealth Logo" width="150px"></div>
       <ul class="nav-links">
         <li><a href="dashboard.html">Home</a></li>
         <li><a href="academics.html">Academics</a></li>
