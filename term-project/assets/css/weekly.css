@@ -30,41 +30,41 @@
   padding: 10px;
 }
 
-.scrollable{
+.scrollable {
   max-height: 30vh;
   overflow-y: auto;
 }
-.inline-button{
+.inline-button {
   display: inline;
 }
 
-.general-schedule{
+.general-schedule {
   background-color: blueviolet;
 }
 
-.sleep{
+.sleep {
   background-color: lavender;
   color: var(--orange);
 }
 
-.eat{
+.eat {
   background-color: green;
 }
 
-.class{
+.class {
   background-color: orangered;
 }
 
-.extracurricular{
+.extracurricular {
   color: black;
   background-color: mediumspringgreen;
 }
 
-.exercise{
+.exercise {
   background-color: red;
 }
 
-.studying{
+.studying {
   color: black;
   background-color: yellow;
 }
