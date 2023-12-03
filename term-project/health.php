@@ -96,10 +96,10 @@
     <fieldset id="suggested-workout">
         <legend>Today's Workout</legend>
         <section id="muscle-groups">
-            <h4 id="dayofWeek"></h4>
+            <h4 id="dayofWeek" class="muscle-group"></h4>
             <ul id="workout"></ul>
         <h5>Estimated time:</h5>
-        <p>45 minutes, 4:00-4:45pm</p>
+        <p>45 minutes</p>
         <a id="see-schedule" href="./weekly.html"> See on schedule </a>
       </fieldset>
       </section>
@@ -125,6 +125,7 @@
 
             workouts = day.workout.split(', ').map(data => {
                 workout = document.createElement('li');
+                workout.classList.add("mystyle");
                 workout.textContent = data;
                 return workout;
             });
