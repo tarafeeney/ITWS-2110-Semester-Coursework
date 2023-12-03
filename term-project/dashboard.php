@@ -136,11 +136,11 @@
     </div>
 
     <script src="./assets/scripts/dashboard.js"></script>
-    <footer>
+  </body>
+  <footer>
       <p>
         Morgan Myers | Emily Goldman | Giulianna Farina | Tara Feeney |
         Elizabeth Rice
       </p>
     </footer>
-  </body>
 </html>
