@@ -39,30 +39,29 @@
 }
 
 .general-schedule {
-  background-color: blueviolet;
+  background-color: #023C36;
 }
 
 .sleep {
-  background-color: lavender;
+  background-color: #3E3E3E;
 }
 
 .eat {
-  background-color: green;
+  background-color: #6F3580;
 }
 
 .class {
-  background-color: orangered;
+  background-color: #C7421A;
 }
 
 .extracurricular {
-  color: black;
-  background-color: mediumspringgreen;
+  background-color: #4C7194;
 }
 
 .exercise {
-  background-color: red;
+  background-color: #B83D89;
 }
 
 .studying {
-  background-color: yellow;
+  background-color: #750D37;
 }
