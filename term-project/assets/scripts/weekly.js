@@ -77,7 +77,84 @@ $(document).on("click", ".time-select", function(){
         }
     }
 });
-$(document).on("click", "#save", function(){
+$(document).on("click", "#add-health", function(){
+    //Looping for sleep
+    var duration = 7;
+    var i = 0;
+    time_begun = false;
+    $(".row").each(function(d, day){
+        if(!$(day).hasClass("head")){
+            $(".day").each(function(w, week){
+                if(!$(week).hasClass("time")){
+                    if(i==duration){
+                        $(".temp-schedule").addClass("sleep").removeClass("temp-schedule");
+                        return false;
+                    }
+                    else{
+                        if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat")){
+                            if(i==0){
+                                $(week).text("Sleep");
+                                time_begun = true;
+                                $(week).addClass("temp-schedule");
+                                i++;
+                            } else if(time_begun && i<duration){
+                                $(week).addClass("temp-schedule");
+                                i++;
+                            }
+                        } else{
+                            $(".temp-schedule").text("");
+                            $(".temp-schedule").removeClass("temp-schedule");
+                            i=0;
+                        }
+                    }
+                }
+            });
+            if(i==0){
+                alert("You don't have enough time to sleep! Is there any changes that you can make to your schedule?");
+            }
+            //Looping to eat
+            duration = 2;
+            var num_scheduled = 0; //Let's try to schedule.
+            while(num_scheduled < 3){
+                i = 0;
+                time_begun = false;
+                $(".day").each(function(w, week){
+                    if(!$(day).hasClass("time")){
+                        console.log("Found day" + num_scheduled);
+                        if(i==duration){
+                            $(".temp-schedule").addClass("eat").removeClass("temp-schedule");
+                            return false;
+                        }
+                        else{
+                            if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat")){
+                                if(i==0){
+                                    console.log("Found start" + num_scheduled);
+                                    $(week).text("Eat");
+                                    time_begun = true;
+                                    $(week).addClass("temp-schedule");
+                                    i++;
+                                } else if(time_begun && i<duration){
+                                    $(week).addClass("temp-schedule");
+                                    i++;
+                                }
+                            } else{
+                                $(".temp-schedule").text("");
+                                $(".temp-schedule").removeClass("temp-schedule");
+                                i=0;
+                            }
+                        }
+                    }
+                });
+                if(i==0){
+                    alert("You don't have enough time to eat! Are there any changes that you can make to your schedule?");
+                }
+                num_scheduled++;
+            }
+        } 
+    });
+    
+});
+$(document).off("click","#save").on("click", "#save", function(){
     var name = $("#name").val();
     var day = $("#day").text();
     var starting_time = $("#start-time").text();
@@ -87,27 +164,23 @@ $(document).on("click", "#save", function(){
 
     var time_begun = false;
     if(!flexible){
-        /*
-        TODO: Loop through all of col time for a matching starting time, then use the parent to find the matching day col.
-        color in div and place name as a label
-        Color in divs until ending time is found, do not color in ending time.
-        If the div is already colored, INSTEAD send an alert that there is a time conflict
-        */
        if(day=="Day"){
         alert("No day given on rigid event " + name + ".");
        }
        $(".day").each(function(w, week){
-            if($(week).hasClass(day.substring(0,3).toLowerCase())){
+            if($(week).hasClass(day.substring(0,3).toLowerCase())){  
                 if($(week).parent().children(".time").text() == ending_time){
-                    $(".temp-schedule").addClass("general-schedule").removeClass("temp-schedule");
+                    console.log("ending time found");
+                    if(special!="Special Category"){
+                        $(".temp-schedule").addClass(special.toLowerCase()).removeClass("temp-schedule");
+                        //Special classes: Class, Extracurricular, Exercise, Studying
+                    } else{
+                        $(".temp-schedule").addClass("general-schedule").removeClass("temp-schedule");
+                    }
                     return false;
-                }
-                else{
+                } else{
                     if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat")){
                         if($(week).parent().children(".time").text() == starting_time){
-                            /*
-                            We'll default to just one color for now.
-                            */
                            $(week).text(name);
                            time_begun = true;
                            $(week).addClass("temp-schedule");
@@ -152,7 +225,12 @@ $(document).on("click", "#save", function(){
             $(".day").each(function(w, week){
                 if($(week).hasClass(day.substring(0,3).toLowerCase())){
                     if(i==duration){
-                        $(".temp-schedule").addClass("general-schedule").removeClass("temp-schedule");
+                        if(special!="Special Category"){
+                            $(".temp-schedule").addClass(special.toLowerCase()).removeClass("temp-schedule");
+                            //Special classes: Class, Extracurricular, Exercise, Studying
+                        } else{
+                            $(".temp-schedule").addClass("general-schedule").removeClass("temp-schedule");
+                        }
                         return false;
                     }
                     else{
@@ -182,80 +260,6 @@ $(document).on("click", "#save", function(){
            }
         } else{
             alert("No day given on rigid event " + name + ".");
-        }
-    }
-   //Looping for sleep
-    var duration = 7;
-    var i = 0;
-    time_begun = false;
-    if(day!="Day"){
-        $(".day").each(function(w, week){
-            if($(week).hasClass(day.substring(0,3).toLowerCase())){
-                if(i==duration){
-                    $(".temp-schedule").addClass("sleep").removeClass("temp-schedule");
-                    return false;
-                }
-                else{
-                    if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat")){
-                        if(i==0){
-                            $(week).text("Sleep");
-                            time_begun = true;
-                            $(week).addClass("temp-schedule");
-                            i++;
-                        } else if(time_begun && i<duration){
-                            $(week).addClass("temp-schedule");
-                            i++;
-                        }
-                    } else{
-                        $(".temp-schedule").text("");
-                        $(".temp-schedule").removeClass("temp-schedule");
-                        i=0;
-                    }
-                }
-            }
-        });
-        if(i==0){
-        alert("You don't have enough time to sleep! Is there any changes that you can make to your schedule?");
-        }
-
-        //Looping to eat
-        duration = 2;
-        var num_scheduled = 0; //Let's try to schedule.
-        while(num_scheduled < 3){
-            i = 0;
-            time_begun = false;
-            $(".day").each(function(w, week){
-                if($(week).hasClass(day.substring(0,3).toLowerCase())){
-                    console.log("Found day" + num_scheduled);
-                    if(i==duration){
-                        $(".temp-schedule").addClass("eat").removeClass("temp-schedule");
-                        return false;
-                    }
-                    else{
-                        if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat")){
-                            if(i==0){
-                                 console.log("Found start" + num_scheduled);
-
-                                $(week).text("Eat");
-                                time_begun = true;
-                                $(week).addClass("temp-schedule");
-                                i++;
-                            } else if(time_begun && i<duration){
-                                $(week).addClass("temp-schedule");
-                                i++;
-                            }
-                        } else{
-                            $(".temp-schedule").text("");
-                            $(".temp-schedule").removeClass("temp-schedule");
-                            i=0;
-                        }
-                    }
-                }
-            });
-            if(i==0){
-            alert("You don't have enough time to eat! Are there any changes that you can make to your schedule?");
-            }
-            num_scheduled++;
         }
     }
 });
