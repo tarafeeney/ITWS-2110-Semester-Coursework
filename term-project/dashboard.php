@@ -7,6 +7,9 @@
       exit();
   }
   $username = $_SESSION['username'];
+
+  $sleepval = 0;
+  $waterval = 0;
 ?>
 
 <!DOCTYPE html>
@@ -22,7 +25,7 @@
   </head>
   <body>
     <nav class="navbar">
-      <div class="logo"><img src="/assets/images/Stealth.png" alt="Stealth Logo" width="150px"></div>
+      <div class="logo">Stealth</div>
       <ul class="nav-links">
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.html">Academics</a></li>
@@ -79,23 +82,17 @@
           <legend>Upcoming Assignments</legend>
           <section class="assignment">
             <h5>Web Sys Midterm</h5>
-            <h6>Due: 10/17</h6>
-            <input type="checkbox" class="finished" />
-            <label>Done?</label>
+            <h6>10/17</h6>
           </section>
 
           <section class="assignment">
             <h5>FOCS HW #3</h5>
-            <h6>Due: 10/19</h6>
-            <input type="checkbox" class="finished" />
-            <label>Done?</label>
+            <h6>10/19</h6>
           </section>
 
           <section class="assignment">
             <h5>Web Sys Quiz #1</h5>
-            <h6>Due: 10/20</h6>
-            <input type="checkbox" class="finished" />
-            <label>Done?</label>
+            <h6>10/20</h6>
           </section>
         </fieldset>
 
@@ -116,9 +113,9 @@
           <section class="tracker" id="water">
           <h5>Water</h5>
           <div class="count">
-            <button class="change-value" id="decrease-value-water">-</button>
-            <h6><span id="counter-water">0</span></h6>
-            <button class="change-value" id="increase-value-water">+</button>
+            <button class="change-value" onclick="changeValue('water', -1)">-</button>
+            <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
+            <button class="change-value" onclick="changeValue('water', 1)">+</button>  
           </div>
           <p id="water-goal">Goal: 8 cups</p>
         </section>
@@ -126,13 +123,13 @@
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class="count">
-            <button class="change-value" id="decrease-value-sleep">-</button>
-            <h6><span id="counter-sleep">0</span></h6>
-            <button class="change-value" id="increase-value-sleep">+</button>
+            <button class="change-value" onclick="changeValue('sleep', -1)">-</button>
+            <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
+            <button class="change-value" onclick="changeValue('sleep', 1)">+</button>  
           </div>
           <p id="sleep-goal">Goal: 8 hours</p>
         </section>
-        <button id="add-tracker" onClick="">+</button>
+        <button id="add-tracker" href="health.php">See More</button>
     </div>
 
     <script src="./assets/scripts/dashboard.js"></script>
