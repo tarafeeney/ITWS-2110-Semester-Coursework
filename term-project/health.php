@@ -93,35 +93,54 @@
 
       </fieldset>
 
-      <fieldset id="suggested-workout">
+    <fieldset id="suggested-workout">
         <legend>Today's Workout</legend>
-        <h4>Push Day</h4>
         <section id="muscle-groups">
-          <div class="muscle">
-            <h4 id="muscle-group1">Chest</h4>
-            <div id="exercise-info1" class="exercises">
-              <ol>
-                <li>3 x 8 bench press</li>
-                <li>2 x 8 incline bench</li>
-                <li>3 x 10 chest fly</li>
-              </ol>
-            </div>
-          </div>
-          <div class="muscle">
-            <h4 id="muscle-group2">Shoulders</h4>
-            <div id="exercise-info2" class="exercises">
-              <ol>
-                <li>3 x 8 shoulder press</li>
-                <li>2 x 10 lateral raises</li>
-                <li>3 x 8 rear delt fly</li>
-              </ol>
-            </div>
-          </div>
-        </section>
+            <h4 id="dayofWeek"></h4>
+            <ul id="workout"></ul>
         <h5>Estimated time:</h5>
         <p>45 minutes, 4:00-4:45pm</p>
         <a id="see-schedule" href="./weekly.html"> See on schedule </a>
       </fieldset>
+      </section>
+
+    <script>
+        function printWorkout() {
+            const schedule = [
+                {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
+                {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
+                {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
+                {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
+                {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
+                {day: 'Sunday', exercise: 'Rest Day',workout: 'No workouts today!'}
+            ];
+
+            const today = new Date().toLocaleString('en-US', {weekday: 'long'});
+            const dayofWeek = document.getElementById('dayofWeek');
+            const workoutList = document.getElementById('workout');
+
+            const day = schedule.find((thisDay) => thisDay.day === today);
+
+            dayofWeek.textContent = `${today}: ${day.exercise}`;
+
+            workouts = day.workout.split(', ').map(data => {
+                workout = document.createElement('li');
+                workout.textContent = data;
+                return workout;
+            });
+            workouts.forEach(data => workoutList.appendChild(data));
+
+        }
+
+        function toggleWorkout() {
+            const workoutList = document.getElementById('workout');
+            workoutList.style.display = (workoutList.style.display === 'none') ? 'block' : 'none';
+        }
+
+        document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
+        printWorkout();
+    </script>
+
 
       <fieldset id="meals">
         <legend>Nutrition</legend>
