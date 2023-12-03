@@ -88,11 +88,6 @@ $(document).on("click", ".time-select", function () {
   }
 });
 $(document).off("click", "#add-health").on("click", "#add-health", function () {
-  //Looping for sleep
-  var duration = 7;
-  var i = 0;
-  time_begun = false;
-
   var days = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
   for (var d = 0; d < days.length; d++) {
     schedule_health(days[d], "sleep", 1, 4);
@@ -113,7 +108,7 @@ function schedule_health(day, activity, maxOccurrence, duration){
                     $(".temp-schedule").addClass(activity).removeClass("temp_schedule")
                     return false;
                 } else{
-                    if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat")){
+                    if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat") && !$(week).hasClass("class") && !$(week).hasClass("studying") && !$(week).hasClass("exercise") && !$(week).hasClass("extracurricular")){
                         if(time_taken==0){
                             $(week).text(activity.charAt(0).toUpperCase() + activity.slice(1));
                             time_begun = true;
@@ -169,7 +164,7 @@ $(document)
             if (
               !$(week).hasClass("general-schedule") &&
               !$(week).hasClass("sleep") &&
-              !$(week).hasClass("eat")
+              !$(week).hasClass("eat") && !$(week).hasClass("class") && !$(week).hasClass("studying") && !$(week).hasClass("exercise") && !$(week).hasClass("extracurricular")
             ) {
               if ($(week).parent().children(".time").text() == starting_time) {
                 $(week).text(name);
@@ -233,7 +228,7 @@ $(document)
               if (
                 !$(week).hasClass("general-schedule") &&
                 !$(week).hasClass("sleep") &&
-                !$(week).hasClass("eat")
+                !$(week).hasClass("eat") && !$(week).hasClass("class") && !$(week).hasClass("studying") && !$(week).hasClass("exercise") && !$(week).hasClass("extracurricular")
               ) {
                 if (i == 0) {
                   /*
