@@ -87,48 +87,6 @@ $(document).on("click", ".time-select", function () {
     }
   }
 });
-$(document).off("click", "#add-health").on("click", "#add-health", function () {
-  var days = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
-  for (var d = 0; d < days.length; d++) {
-    schedule_health(days[d], "sleep", 1, 4);
-    schedule_health(days[d], "eat", 3, 1);
-    schedule_health(days[d], "sleep", 1, 4);
-  }
-});
-
-function schedule_health(day, activity, maxOccurrence, duration){
-    var occurrence = 0;
-    for(occurrence; occurrence < maxOccurrence; occurrence++){
-        var time_begun = false;
-        var time_taken = 0;
-        $(".temp-schedule").removeClass("temp-schedule");
-        $(".day").each(function(w, week){
-            if($(week).hasClass(day)){
-                if(time_taken == duration){
-                    $(".temp-schedule").addClass(activity).removeClass("temp_schedule")
-                    return false;
-                } else{
-                    if(!$(week).hasClass("general-schedule") && !$(week).hasClass("sleep") && !$(week).hasClass("eat") && !$(week).hasClass("class") && !$(week).hasClass("studying") && !$(week).hasClass("exercise") && !$(week).hasClass("extracurricular")){
-                        if(time_taken==0){
-                            $(week).text(activity.charAt(0).toUpperCase() + activity.slice(1));
-                            time_begun = true;
-                            $(week).addClass("temp-schedule");
-                            time_taken++;
-                        } else if(time_begun && time_taken < duration){
-                            $(week).addClass("temp-schedule");
-                            time_taken++;
-                        }
-                    } else{
-                        $(".temp-schedule").text("");
-                        $(".temp-schedule").removeClass("temp-schedule");
-                        alert("You don't have enough time to " + activity + "! Are there any changes you can make to your schedule?");
-                        time_taken = 0;
-                    }
-                }
-            }
-        });
-    }
-}
 
 $(document)
   .off("click", "#save")
@@ -153,7 +111,7 @@ $(document)
               $(".temp-schedule")
                 .addClass(special.toLowerCase())
                 .removeClass("temp-schedule");
-              //Special classes: Class, Extracurricular, Exercise, Studying
+              //Special classes: Class, Extracurricular, Exercise, Studying, Eating, Sleeping
             } else {
               $(".temp-schedule")
                 .addClass("general-schedule")
@@ -231,9 +189,6 @@ $(document)
                 !$(week).hasClass("eat") && !$(week).hasClass("class") && !$(week).hasClass("studying") && !$(week).hasClass("exercise") && !$(week).hasClass("extracurricular")
               ) {
                 if (i == 0) {
-                  /*
-                                We'll default to just one color for now.
-                                */
                   $(week).text(name);
                   time_begun = true;
                   $(week).addClass("temp-schedule");

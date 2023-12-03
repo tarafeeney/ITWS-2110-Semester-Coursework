@@ -44,7 +44,6 @@
 
 .sleep {
   background-color: lavender;
-  color: var(--orange);
 }
 
 .eat {
@@ -65,6 +64,5 @@
 }
 
 .studying {
-  color: black;
   background-color: yellow;
 }
