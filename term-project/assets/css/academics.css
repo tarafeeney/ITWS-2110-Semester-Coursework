@@ -49,7 +49,7 @@ fieldset legend {
 }
 
 .assignment {
-  background-color: var(--lightGray);
+  background-color: rgb(82, 82, 82);
   margin: 5px;
 }
 
@@ -86,7 +86,9 @@ fieldset legend {
 .done {
   background-color: rgb(72, 72, 72);
   border-radius: 0 8px 8px 0;
-  font-size: 11px;
+  font-size: 12px;
+  text-align: center;
+  padding: 5px;
 }
 
 .class {
