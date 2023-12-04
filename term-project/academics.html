@@ -20,6 +20,7 @@
   </head>
   <body>
     <nav class="navbar">
+      <div class="logo"><img src="./assets/Stealth.png" alt="Stealth Logo" width="150px"></div>
       <div class="logo">
         <img
           src="/term-project/assets/Stealth.png"
@@ -32,7 +33,12 @@
         <li><a href="academics.html">Academics</a></li>
         <li><a href="health.php">Health</a></li>
         <li><a href="weekly.html">Calendar</a></li>
+
+        <li><a href="login.html">Logout</a></li>
+        
+
         <li id="logout"><a href="logout.php">Logout</a></li>
+
       </ul>
     </nav>
 
@@ -61,25 +67,25 @@
         </div>
 
         <div class="row assignment">
-          <div class="col-sm-10 task1">Web Sys Midterm</div>
+          <div class="col-sm-10 task">Web Sys Midterm</div>
           <div class="col-sm-2 done">
             <input type="checkbox" />
           </div>
         </div>
         <div class="row assignment">
-          <div class="col-sm-10 task2">FOCS HW #2</div>
+          <div class="col-sm-10 task">FOCS HW #2</div>
           <div class="col-sm-2 done">
             <input type="checkbox" />
           </div>
         </div>
         <div class="row assignment">
-          <div class="col-sm-10 task3">Web Sys Quiz #1</div>
+          <div class="col-sm-10 task">Web Sys Quiz #1</div>
           <div class="col-sm-2 done">
             <input type="checkbox" />
           </div>
         </div>
         <div class="row assignment">
-          <div class="col-sm-10 task4">Comp Org HW #2</div>
+          <div class="col-sm-10 task">Comp Org HW #2</div>
           <div class="col-sm-2 done">
             <input type="checkbox" />
           </div>
@@ -91,19 +97,19 @@
 
       <fieldset id="classes">
         <legend>Classes</legend>
-        <div class="colClass1">
+        <div class="col class">
           <h6>Intro to Biology</h6>
           <p>M/Th 2:00-3:50</p>
         </div>
-        <div class="colClass2">
+        <div class="col class">
           <h6>Comp Organization</h6>
           <p>T/F 8:00-9:50</p>
         </div>
-        <div class="colClass3">
+        <div class="col class">
           <h6>Foundations of CS</h6>
           <p>T/F 10:00-11:50</p>
         </div>
-        <div class="colClass4">
+        <div class="col class">
           <h6>Web Sys Development</h6>
           <p>T/F 2:00-3:50</p>
         </div>
@@ -132,12 +138,19 @@
           </ul>
         </div>
       </fieldset>
+
     </div>
 
     <div>
-      <fieldset id="widget">
+
+      <fieldset id="widget1"> <!-- New fieldset for Widget 1 -->
         <legend>Study Music Suggestions</legend>
         <div class="widgets-container">
+
+            <div class="widget1">
+                <!-- Widget 1 content -->
+                <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8NTLI2TtZa6?utm_source=generator" width="200%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
           <div class="widget1">
             <iframe
               style="border-radius: 12px"
@@ -163,7 +176,17 @@
             ></iframe>
           </div>
         </div>
-      </fieldset>
+    </fieldset>
+
+    <fieldset id="widget2"> <!-- New fieldset for Widget 2 -->
+        <legend>Study Music Suggestions</legend>
+        <div class="widgets-container">
+            <div class="widget2">
+                <!-- Widget 2 content -->
+                <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX2XFkp2ZtYHj?utm_source=generator" width="200%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>        
+            </div>
+        </div>
+    </fieldset>
     </div>
 
     <footer>
