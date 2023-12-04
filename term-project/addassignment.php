@@ -12,6 +12,8 @@
         $sql = "INSERT INTO `academics`(`user`, `assignmentName`, `assignmentDate`) VALUES ('" . $user . "', '" . $name . "', '" . $date . "');";
         $result = $conn->query($sql);
 
+        header('Location: academics.php');
+
         $conn->close();
     }
 ?>
