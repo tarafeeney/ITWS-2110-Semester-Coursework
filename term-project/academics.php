@@ -123,58 +123,30 @@
       </fieldset>
 
       <fieldset id="study">
-        <legend>Study Times</legend>
+        <legend>Clock</legend>
         <div class="col class">
-          <h5>Comp Org Test #1</h5>
-          <p>Suggested time: 4 hrs</p>
-          <p class="best">Best times:</p>
-          <ul>
-            <li>Thurs: 5-7pm</li>
-            <li>Fri: 8-10pm</li>
-            <li>Sat: 12-2pm</li>
-          </ul>
-        </div>
-        <div class="col class">
-          <h5>FOCS HW #3</h5>
-          <p>Suggested time: 2 hrs</p>
-          <p class="best">Best times:</p>
-          <ul>
-            <li>Mon: 12-2pm</li>
-            <li>Tues: 12-1pm</li>
-            <li>Wed: 10-11am</li>
-          </ul>
+          <iframe class="clock" src="https://free.timeanddate.com/clock/i952nvgk/n12/szw310/szh310/hoc292929/hbw3/hfce57124/cf100/hgr0/fas14/fac292929/fdi70/mqcfff/mql10/mqw2/mqd96/mhcfff/mhl15/mhw2/mhd96/mmcfff/mml8/hhcbbb/hmcddd/hsceee" frameborder="0" width="310" height="310"></iframe>
         </div>
       </fieldset>
+
     </div>
 
     <div>
-      <fieldset id="widget">
+
+      <fieldset id="widget1"> <!-- New fieldset for Widget 1 -->
         <legend>Study Music Suggestions</legend>
         <div class="widgets-container">
-          <div class="widget1">
-            <iframe
-              style="border-radius: 12px"
-              src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8NTLI2TtZa6?utm_source=generator"
-              width="250%"
-              height="400"
-              frameborder="0"
-              allowfullscreen=""
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"
-            ></iframe>
-          </div>
-          <div class="widget2">
-            <iframe
-              style="border-radius: 12px"
-              src="https://open.spotify.com/embed/playlist/37i9dQZF1DX2XFkp2ZtYHj?utm_source=generator"
-              width="250%"
-              height="400"
-              frameborder="0"
-              allowfullscreen=""
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"
-            ></iframe>
-          </div>
+            <div class="widget1">
+                <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8NTLI2TtZa6?utm_source=generator" width="100%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+        </div>
+      </fieldset>
+      <fieldset id="widget2"> <!-- New fieldset for Widget 2 -->
+        <legend>Study Music Suggestions</legend>
+        <div class="widgets-container">
+            <div class="widget2">
+                <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX2XFkp2ZtYHj?utm_source=generator" width="100%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>        
+            </div>
         </div>
       </fieldset>
     </div>
