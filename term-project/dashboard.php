@@ -80,6 +80,7 @@
       <div id="everything-else">
         <fieldset id="upcoming-assignments">
           <legend>Upcoming Assignments</legend>
+
           <?php
           require('config.php');
           $sql = "SELECT * FROM `academics` WHERE user = '" . $user . "';";
@@ -87,23 +88,23 @@
           
           // Check if there are rows returned
           if ($result->num_rows > 0) {
-            if($result->num_rows > 3) {
-              $counter = 0;
-              while($counter < 3) {
-                $row = $result->fetch_assoc()
-                echo '<section class="assignment">
-                <h5>' . $row["assignmentName"] . '</h5>
-                <h6>' . $row["assignmentDate"] . '</h6>
-              </section>';
-              }
-              $counter = $counter + 1;
-            } else {
+            // if($result->num_rows > 3) {
+            //   $counter = 0;
+            //   while($counter < 3) {
+            //     $row = $result->fetch_assoc()
+            //     echo '<section class="assignment">
+            //     <h5>' . $row["assignmentName"] . '</h5>
+            //     <h6>' . $row["assignmentDate"] . '</h6>
+            //   </section>';
+            //   }
+            //   $counter = $counter + 1;
+            // } else {
               while($row = $result->fetch_assoc()) {
                 echo '<section class="assignment">
                 <h5>' . $row["assignmentName"] . '</h5>
                 <h6>' . $row["assignmentDate"] . '</h6>
               </section>';
-              }
+            //   }
             }
           } else {
               echo "No assignments!";
