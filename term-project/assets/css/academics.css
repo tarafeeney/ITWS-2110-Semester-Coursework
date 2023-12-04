@@ -31,16 +31,6 @@ fieldset legend {
   border-radius: 15px;
 }
 
-.add-btn {
-  background-color: var(--orange);
-  border-radius: 8px;
-  padding: 5px 10px;
-  border: none;
-  color: var(--offWhite);
-  margin-top: 10px;
-  margin-left: 25%;
-  margin-bottom: 20px;
-}
 
 .input {
   color: var(--darkGray);
@@ -108,3 +98,10 @@ fieldset legend {
   margin-left: 50px;
   margin-right: 50px;
 }
+
+.btn{
+  color:white;
+  background-color: #e57124;
+  border:darkgrey;
+}
+
