@@ -30,23 +30,38 @@
   padding: 10px;
 }
 
-.scrollable{
+.scrollable {
   max-height: 30vh;
   overflow-y: auto;
 }
-.inline-button{
+.inline-button {
   display: inline;
 }
 
-.general-schedule{
-  background-color: blueviolet;
+.general-schedule {
+  background-color: #023C36;
 }
 
-.sleep{
-  background-color: lavender;
-  color: var(--orange);
+.sleep {
+  background-color: #3E3E3E;
 }
 
-.eat{
-  background-color: green;
+.eat {
+  background-color: #6F3580;
+}
+
+.class {
+  background-color: #C7421A;
+}
+
+.extracurricular {
+  background-color: #4C7194;
+}
+
+.exercise {
+  background-color: #B83D89;
+}
+
+.studying {
+  background-color: #750D37;
 }

@@ -1,5 +1,9 @@
-document.getElementById("muscle-group1").addEventListener("click", toggleGroup1);
-document.getElementById("muscle-group2").addEventListener("click", toggleGroup2);
+document
+  .getElementById("muscle-group1")
+  .addEventListener("click", toggleGroup1);
+document
+  .getElementById("muscle-group2")
+  .addEventListener("click", toggleGroup2);
 
 function toggleGroup1() {
   console.log("clicked group1");
@@ -20,7 +24,37 @@ function toggleGroup2() {
   }
 }
 
-
+function changeValue(trackerType, change) {
+  $.ajax({
+    type: "POST",
+    url: "updatetracker.php",
+    data: {
+      tracker_type: trackerType,
+      change_value: change,
+    },
+    success: function (response) {
+      console.log(response);
+      // Update the displayed value
+      if (tracker_type === "water") {
+        $("#counter-water").text(response);
+      } else if (tracker_type === "sleep") {
+        $("#counter-sleep").text(response);
+      } else if (tracker_type === "study") {
+        $("#counter-study").text(response);
+      } else if (tracker_type === "exercise") {
+        $("#counter-exercise").text(response);
+      } else if (tracker_type === "fruit") {
+        $("#counter-fruit").text(response);
+      } else if (tracker_type === "vegetable") {
+        $("#counter-vegetable").text(response);
+      } else if (tracker_type === "grain") {
+        $("#counter-grain").text(response);
+      } else if (tracker_type === "protein") {
+        $("#counter-protein").text(response);
+      }
+    },
+  });
+}
 
 //water
 
@@ -148,6 +182,3 @@ function decreaseVegetables(){
 }
 
 */
-
-
-

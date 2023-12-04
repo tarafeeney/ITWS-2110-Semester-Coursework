@@ -145,8 +145,6 @@ fieldset legend {
 
 
 
-
-
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -205,4 +203,7 @@ footer {
 
 footer p {
   padding: 8px;
+ul #workout {
+  list-style: none;
+  text-align: center;
 }

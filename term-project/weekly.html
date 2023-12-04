@@ -20,19 +20,32 @@
       integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
       crossorigin="anonymous"
     ></script>
-    <script src="./assets/weekly.js"></script>
+    <script src="./assets/scripts/weekly.js"></script>
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/weekly.css" />
   </head>
   <body>
     <nav class="navbar">
+
       <div class="logo"><img src="./assets/Stealth.png" alt="Stealth Logo" width="150px"></div>
+
+      <div class="logo">
+        <img
+          src="/term-project/assets/Stealth.png"
+          alt="Stealth Logo"
+          width="150px"
+        />
+      </div>
+
       <ul class="nav-links">
-        <li><a href="dashboard.html">Home</a></li>
+        <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.html">Academics</a></li>
-        <li><a href="health.html">Health</a></li>
+        <li><a href="health.php">Health</a></li>
         <li><a href="weekly.html">Calendar</a></li>
+
         <li><a href="login.html">Logout</a></li>
+
+        <li id="logout"><a href="logout.php">Logout</a></li>
       </ul>
     </nav>
 
@@ -775,7 +788,6 @@
         ></div>
       </div>
     </div>
-
     <div
       class="modal fade"
       id="addTime"
@@ -944,6 +956,12 @@
                 </li>
                 <li>
                   <a class="dropdown-item special-item" href="#">Studying</a>
+                </li>
+                <li>
+                  <a class="dropdown-item special-item" href="#">Eat</a>
+                </li>
+                <li>
+                  <a class="dropdown-item special-item" href="#">Sleep</a>
                 </li>
               </ul>
             </div>
