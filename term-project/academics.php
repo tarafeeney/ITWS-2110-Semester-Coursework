@@ -54,7 +54,7 @@
     <div id="page-content">
       <fieldset id="assignments">
         <legend>Upcoming Assignments</legend>
-        <form method="post" action="add-assignment.php">
+        <form method="post" action="addassignment.php">
           <div class="row">
             <div class="col-8">
               <input
@@ -78,6 +78,7 @@
         </form>
 
         <?php
+          require('config.php');
           $sql = "SELECT * FROM `academics` WHERE user = '" . $user . "';";
           $result = $conn->query($sql);
           
@@ -97,7 +98,7 @@
           }
           // Close the database connection
           $conn->close();
-          ?>
+        ?>
       </fieldset>
 
       <fieldset id="classes">
