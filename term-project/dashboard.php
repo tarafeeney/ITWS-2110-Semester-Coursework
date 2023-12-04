@@ -80,20 +80,37 @@
       <div id="everything-else">
         <fieldset id="upcoming-assignments">
           <legend>Upcoming Assignments</legend>
-          <section class="assignment">
-            <h5>Web Sys Midterm</h5>
-            <h6>10/17</h6>
-          </section>
-
-          <section class="assignment">
-            <h5>FOCS HW #3</h5>
-            <h6>10/19</h6>
-          </section>
-
-          <section class="assignment">
-            <h5>Web Sys Quiz #1</h5>
-            <h6>10/20</h6>
-          </section>
+          <?php
+          require('config.php');
+          $sql = "SELECT * FROM `academics` WHERE user = '" . $user . "';";
+          $result = $conn->query($sql);
+          
+          // Check if there are rows returned
+          if ($result->num_rows > 0) {
+            if($result->num_rows > 3) {
+              $counter = 0;
+              while($counter < 3) {
+                $row = $result->fetch_assoc()
+                echo '<section class="assignment">
+                <h5>' . $row["assignmentName"] . '</h5>
+                <h6>' . $row["assignmentDate"] . '</h6>
+              </section>';
+              }
+              $counter = $counter + 1;
+            } else {
+              while($row = $result->fetch_assoc()) {
+                echo '<section class="assignment">
+                <h5>' . $row["assignmentName"] . '</h5>
+                <h6>' . $row["assignmentDate"] . '</h6>
+              </section>';
+              }
+            }
+          } else {
+              echo "No assignments!";
+          }
+          // Close the database connection
+          $conn->close();
+        ?>
         </fieldset>
 
         <div id="health-section">
