@@ -1,6 +1,6 @@
 :root {
   --lightGray: rgb(62, 62, 62);
-  --darkGray: rgb(42, 42, 42);
+  --darkGray: #292929;
   --offWhite: #f5e8e4;
   --orange: #e57124;
 }
@@ -31,16 +31,6 @@ fieldset legend {
   border-radius: 15px;
 }
 
-.add-btn {
-  background-color: var(--orange);
-  border-radius: 8px;
-  padding: 5px 10px;
-  border: none;
-  color: var(--offWhite);
-  margin-top: 10px;
-  margin-left: 25%;
-  margin-bottom: 20px;
-}
 
 .input {
   color: var(--darkGray);
@@ -80,8 +70,12 @@ fieldset legend {
   margin-bottom: 0px;
 }
 
+.clock{
+  margin-left: 100px;
+}
+
 #study {
-  width: 45%;
+  width: 40%;
   display: flex;
   flex-wrap: wrap;
 }
@@ -108,3 +102,10 @@ fieldset legend {
   margin-left: 50px;
   margin-right: 50px;
 }
+
+.btn{
+  color:white;
+  background-color: #e57124;
+  border:darkgrey;
+}
+
