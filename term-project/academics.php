@@ -43,6 +43,7 @@
         <li><a href="academics.php">Academics</a></li>
         <li><a href="health.php">Health</a></li>
         <li><a href="weekly.html">Calendar</a></li>
+        <li id="logout"><a href="logout.php">Logout</a></li>
       </ul>
     </nav>
 

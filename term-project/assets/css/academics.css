@@ -54,8 +54,9 @@ fieldset legend {
   border-radius: 10px;
 }
 
-.assignment h3 {
+.assignment p {
   padding: 5px;
+  padding-top: 10px;
 }
 
 .done {
