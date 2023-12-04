@@ -1,6 +1,6 @@
 :root {
   --lightGray: rgb(62, 62, 62);
-  --darkGray: rgb(42, 42, 42);
+  --darkGray: #292929;
   --offWhite: #f5e8e4;
   --orange: #e57124;
 }
@@ -70,8 +70,12 @@ fieldset legend {
   margin-bottom: 0px;
 }
 
+.clock{
+  margin-left: 100px;
+}
+
 #study {
-  width: 45%;
+  width: 40%;
   display: flex;
   flex-wrap: wrap;
 }
