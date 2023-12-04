@@ -87,7 +87,7 @@
               // Output data of each row
               while($row = $result->fetch_assoc()) {
                 echo '<div class="row assignment">
-                <div class="col-sm-8">' . $row["assignmentName"] . '</div>
+                <div class="col-sm-8"> <h3>' . $row["assignmentName"] . '</h3></div>
                 <div class="col-sm-4 done">
                   <p>' . $row["assignmentDate"] . '</p>
                 </div>
