@@ -27,7 +27,7 @@ function toggleGroup2() {
 function changeValue(trackerType, change) {
   $.ajax({
     type: "POST",
-    url: "update_tracker.php",
+    url: "updatetracker.php",
     data: {
       tracker_type: trackerType,
       change_value: change,
@@ -35,21 +35,21 @@ function changeValue(trackerType, change) {
     success: function (response) {
       console.log(response);
       // Update the displayed value
-      if (trackerType === "water") {
+      if (tracker_type === "water") {
         $("#counter-water").text(response);
-      } else if (trackerType === "sleep") {
+      } else if (tracker_type === "sleep") {
         $("#counter-sleep").text(response);
-      } else if (trackerType === "study") {
+      } else if (tracker_type === "study") {
         $("#counter-study").text(response);
-      } else if (trackerType === "exercise") {
+      } else if (tracker_type === "exercise") {
         $("#counter-exercise").text(response);
-      } else if (trackerType === "fruit") {
+      } else if (tracker_type === "fruit") {
         $("#counter-fruit").text(response);
-      } else if (trackerType === "vegetable") {
+      } else if (tracker_type === "vegetable") {
         $("#counter-vegetable").text(response);
-      } else if (trackerType === "grain") {
+      } else if (tracker_type === "grain") {
         $("#counter-grain").text(response);
-      } else if (trackerType === "protein") {
+      } else if (tracker_type === "protein") {
         $("#counter-protein").text(response);
       }
     },
