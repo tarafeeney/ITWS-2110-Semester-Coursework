@@ -94,7 +94,7 @@
               while($row = $result->fetch_assoc() and $counter < 3) {
                 echo '<section class="assignment">
                 <h5>' . $row["assignmentName"] . '</h5>
-                <h6>' . $row["assignmentDate"] . '</h6>
+                <h6>Due: ' . $row["assignmentDate"] . '</h6>
               </section>';
               $counter++;
             }
