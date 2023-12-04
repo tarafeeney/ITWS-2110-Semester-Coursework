@@ -85,6 +85,7 @@
           require('config.php');
           $sql = "SELECT * FROM `academics` WHERE user = '" . $username . "';";
           $result = $conn->query($sql);
+          console.log($result);
           
           // Check if there are rows returned
           if ($result->num_rows > 0) {
