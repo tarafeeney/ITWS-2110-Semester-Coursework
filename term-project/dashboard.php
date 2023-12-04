@@ -83,7 +83,9 @@
 
           <?php
           require('config.php');
-          $sql = "SELECT * FROM `academics` WHERE user = '" . $username . "';";
+          $user = $_SESSION['username'];
+
+          $sql = "SELECT * FROM `academics` WHERE user = '" . $user . "';";
           $result = $conn->query($sql);
           
           // Check if there are rows returned
