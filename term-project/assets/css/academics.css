@@ -99,3 +99,12 @@ fieldset legend {
   margin-top: 20px;
 }
 
+#widget1{
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+#widget2{
+  margin-left: 50px;
+  margin-right: 50px;
+}
