@@ -91,7 +91,7 @@
           // Check if there are rows returned
           if ($result->num_rows > 0) {
             $counter = 0;
-              while($row = $result->fetch_assoc() or $counter < 3) {
+              while($row = $result->fetch_assoc() and $counter < 3) {
                 echo '<section class="assignment">
                 <h5>' . $row["assignmentName"] . '</h5>
                 <h6>' . $row["assignmentDate"] . '</h6>
