@@ -28,7 +28,7 @@
       <div class="logo">Stealth</div>
       <ul class="nav-links">
         <li><a href="dashboard.php">Home</a></li>
-        <li><a href="academics.html">Academics</a></li>
+        <li><a href="academics.php">Academics</a></li>
         <li><a href="health.php">Health</a></li>
         <li><a href="weekly.html">Calendar</a></li>
         <li id="logout"><a href="logout.php">Logout</a></li>
@@ -80,20 +80,30 @@
       <div id="everything-else">
         <fieldset id="upcoming-assignments">
           <legend>Upcoming Assignments</legend>
-          <section class="assignment">
-            <h5>Web Sys Midterm</h5>
-            <h6>10/17</h6>
-          </section>
 
-          <section class="assignment">
-            <h5>FOCS HW #3</h5>
-            <h6>10/19</h6>
-          </section>
+          <?php
+          require('config.php');
+          $user = $_SESSION['username'];
 
-          <section class="assignment">
-            <h5>Web Sys Quiz #1</h5>
-            <h6>10/20</h6>
-          </section>
+          $sql = "SELECT * FROM `academics` WHERE user = '" . $user . "';";
+          $result = $conn->query($sql);
+          
+          // Check if there are rows returned
+          if ($result->num_rows > 0) {
+            $counter = 0;
+              while($row = $result->fetch_assoc() and $counter < 3) {
+                echo '<section class="assignment">
+                <h5>' . $row["assignmentName"] . '</h5>
+                <h6>Due: ' . $row["assignmentDate"] . '</h6>
+              </section>';
+              $counter++;
+            }
+          } else {
+              echo "No assignments!";
+          }
+          // Close the database connection
+          $conn->close();
+        ?>
         </fieldset>
 
           <div id="health-section">

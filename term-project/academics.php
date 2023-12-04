@@ -40,9 +40,10 @@
       </div>
       <ul class="nav-links">
         <li><a href="dashboard.php">Home</a></li>
-        <li><a href="academics.html">Academics</a></li>
+        <li><a href="academics.php">Academics</a></li>
         <li><a href="health.php">Health</a></li>
         <li><a href="weekly.html">Calendar</a></li>
+        <li id="logout"><a href="logout.php">Logout</a></li>
       </ul>
     </nav>
 
@@ -87,7 +88,7 @@
               // Output data of each row
               while($row = $result->fetch_assoc()) {
                 echo '<div class="row assignment">
-                <div class="col-sm-8 task1">' . $row["assignmentName"] . '</div>
+                <div class="col-sm-8"> <p>' . $row["assignmentName"] . '</p></div>
                 <div class="col-sm-4 done">
                   <p>' . $row["assignmentDate"] . '</p>
                 </div>

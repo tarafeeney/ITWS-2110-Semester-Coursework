@@ -39,20 +39,25 @@ fieldset legend {
 }
 
 .assignment {
+  background-color: rgb(82, 82, 82);
   margin: 5px;
+  border-radius: 10px;
 }
 
-.task {
-  padding: 8px 8px 8px 15px;
-  background-color: rgb(82, 82, 82);
+.assignment p {
+  padding: 5px;
+  padding-top: 10px;
+}
   border-radius: 9px 0 0 8px;
 }
 
 
 .done {
-  padding: 8px 8px 8px 20px;
   background-color: rgb(72, 72, 72);
   border-radius: 0 8px 8px 0;
+  font-size: 12px;
+  text-align: center;
+  padding: 5px;
 }
 
 .class {
