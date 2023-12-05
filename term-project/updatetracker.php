@@ -1,5 +1,6 @@
 <?php
 require('config.php');
+session_start();
 $user = $_SESSION("username");
 
 // Process form data
