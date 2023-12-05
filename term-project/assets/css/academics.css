@@ -31,7 +31,6 @@ fieldset legend {
   border-radius: 15px;
 }
 
-
 .input {
   color: var(--darkGray);
   background-color: rgb(92, 92, 92);
@@ -47,10 +46,8 @@ fieldset legend {
 .assignment p {
   padding: 5px;
   padding-top: 10px;
-}
   border-radius: 9px 0 0 8px;
 }
-
 
 .done {
   background-color: rgb(72, 72, 72);
@@ -75,7 +72,7 @@ fieldset legend {
   margin-bottom: 0px;
 }
 
-.clock{
+.clock {
   margin-left: 100px;
 }
 
@@ -98,19 +95,25 @@ fieldset legend {
   margin-top: 20px;
 }
 
-#widget1{
+#widget1 {
   margin-left: 50px;
   margin-right: 50px;
 }
 
-#widget2{
+#widget2 {
   margin-left: 50px;
   margin-right: 50px;
 }
 
-.btn{
-  color:white;
+.btn {
+  color: white;
   background-color: #e57124;
-  border:darkgrey;
+  border: darkgrey;
 }
 
+#logout {
+  background-color: var(--orange);
+  color: var(--offWhite);
+  border-radius: 10px;
+  padding: 5px 10px;
+}
