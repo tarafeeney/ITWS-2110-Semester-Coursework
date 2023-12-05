@@ -144,7 +144,7 @@
           <p id="study-goal">Goal: 8 hours</p>
         </section>
 
-        <!-- <section class="tracker" id="study"> 
+        <section class="tracker" id="study"> 
           <h5>Study</h5>
           <div class='count'>
             <form method="POST" action="updatetracker.php">
@@ -159,6 +159,8 @@
           </div>
           <p id="study-goal">Goal: 2 hours</p>
         </section>
+
+        <!--
 
         <section class="tracker" id="exercise">
           <h5>Exercise</h5>
