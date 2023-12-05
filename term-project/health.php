@@ -119,7 +119,7 @@
               <input type="hidden" name="tracker_type" value="water">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
-            <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
+            <h6><span id="counter-water"><?php echo $waterval; ?></span></h6>
             <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="water">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
@@ -135,13 +135,13 @@
               <input type="hidden" name="tracker_type" value="sleep">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
-            <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
+            <h6><span id="counter-sleep"><?php echo $sleepval; ?></span></h6>
             <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="sleep">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
           </div>
-          <p id="study-goal">Goal: 8 hours</p>
+          <p id="sleep-goal">Goal: 8 hours</p>
         </section>
 
         <section class="tracker" id="study"> 
