@@ -128,7 +128,7 @@
           <p id="water-goal">Goal: 8 cups</p>
         </section>
 
-        <section class="tracker" id="sleep">
+        <!-- <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class='count'>
             <form method="POST" action="updatetracker.php">
@@ -174,7 +174,7 @@
             <form>
           </div>
           <p id="exercise-goal">Goal: 1 hour</p>
-        </section>
+        </section> -->
 
       </fieldset>
 
@@ -231,7 +231,7 @@
       <fieldset id="meals">
         <legend>Nutrition</legend>
 
-        <section class="tracker" id="fruit">
+        <!-- <section class="tracker" id="fruit">
           <h5>Fruit</h5>
           <div class='count'>
             <form method="POST" action="updatetracker.php">
@@ -293,7 +293,7 @@
             <form>
           </div>
           <p id="protein-goal">Goal: 6 ounces</p>
-        </section>
+        </section> -->
 
       </fieldset>
     </div>
