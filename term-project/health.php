@@ -3,22 +3,69 @@
           session_start();
           $user = $_SESSION['username'];
 
-          $sql = "SELECT `water` FROM `health` WHERE user = '" . $user . "';";
-          $waterval = $conn->query($sql);
-          $sql = "SELECT `sleep` FROM `health` WHERE user = '" . $user . "';";
-          $sleepval = $conn->query($sql);
-          $sql = "SELECT `study` FROM `health` WHERE user = '" . $user . "';";
-          $studyval = $conn->query($sql);
-          $sql = "SELECT `exercise` FROM `health` WHERE user = '" . $user . "';";
-          $exerciseval = $conn->query($sql);
-          $sql = "SELECT `fruit` FROM `health` WHERE user = '" . $user . "';";
-          $fruitval = $conn->query($sql);
-          $sql = "SELECT `vegetables` FROM `health` WHERE user = '" . $user . "';";
-          $vegval = $conn->query($sql);
-          $sql = "SELECT `grain` FROM `health` WHERE user = '" . $user . "';";
-          $grainval = $conn->query($sql);
-          $sql = "SELECT `protein` FROM `health` WHERE user = '" . $user . "';";
-          $proteinval = $conn->query($sql);
+          $sql = "SELECT `water` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $waterval = $row["water"];
+          } 
+
+          $sql = "SELECT `sleep` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $sleepval = $row["sleep"];
+          } 
+
+          $sql = "SELECT `study` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $studyval = $row["study"];
+          } 
+
+          $sql = "SELECT `exercise` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $exerciseval = $row["exercise"];
+          } 
+
+          $sql = "SELECT `fruit` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $fruitval = $row["fruit"];
+          } 
+
+          $sql = "SELECT `vegetables` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $vegval = $row["vegetables"];
+          } 
+
+          $sql = "SELECT `grain` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $grainval = $row["grain"];
+          } 
+
+          $sql = "SELECT `protein` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $proteinval = $row["protein"];
+          } 
 
           // Close the database connection
           $conn->close();
