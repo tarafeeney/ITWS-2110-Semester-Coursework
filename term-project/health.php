@@ -67,7 +67,6 @@
               $proteinval = $row["protein"];
           } 
 
-          // Close the database connection
           $conn->close();
         ?>
 

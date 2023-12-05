@@ -90,6 +90,7 @@ fieldset legend {
 }
 
 .count {
+  flex-direction: row;
   margin-left: 15%;
   display: flex;
 }
@@ -142,8 +143,6 @@ fieldset legend {
 .exercises {
   display: none;
 }
-
-
 
 .navbar {
   display: flex;
