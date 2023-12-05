@@ -41,7 +41,7 @@
             </form>
 
             <div class="register-link">
-                <p>Don't have an account? <a href="register.html" style="color: white;">Create an Account</a></p>
+                <p>Don't have an account? <a href="register.html" style="color: white;"><br>Create an Account</a></p>
             </div>
         </div>
     </body>
