@@ -117,12 +117,12 @@
           <div class='count'>
             <form method="post" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="water">
-              <button class="change-value" type="submit" name="change_value" value="-">-</button>
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
             <form method="post" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="water">
-              <button class="change-value" type="submit" name="change_value" value="+">-</button>
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
           </div>
           <p id="water-goal">Goal: 8 cups</p>
