@@ -1,6 +1,7 @@
 <?php
+          session_start();
           require('config.php');
-          $user = $_SESSION("username");
+          $user = $_SESSION["username"];
 
           $sql = "SELECT `water` FROM `trackers` WHERE user = '" . $user . "';";
           $waterval = $conn->query($sql);
