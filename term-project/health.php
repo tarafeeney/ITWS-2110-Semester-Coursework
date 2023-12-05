@@ -1,23 +1,23 @@
 <?php
-          session_start();
           require('config.php');
-          $user = $_SESSION["username"];
+          session_start();
+          $user = $_SESSION['username'];
 
-          $sql = "SELECT `water` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `water` FROM `health` WHERE user = '" . $user . "';";
           $waterval = $conn->query($sql);
-          $sql = "SELECT `sleep` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `sleep` FROM `health` WHERE user = '" . $user . "';";
           $sleepval = $conn->query($sql);
-          $sql = "SELECT `study` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `study` FROM `health` WHERE user = '" . $user . "';";
           $studyval = $conn->query($sql);
-          $sql = "SELECT `exercise` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `exercise` FROM `health` WHERE user = '" . $user . "';";
           $exerciseval = $conn->query($sql);
-          $sql = "SELECT `fruit` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `fruit` FROM `health` WHERE user = '" . $user . "';";
           $fruitval = $conn->query($sql);
-          $sql = "SELECT `vegetables` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `vegetables` FROM `health` WHERE user = '" . $user . "';";
           $vegval = $conn->query($sql);
-          $sql = "SELECT `grain` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `grain` FROM `health` WHERE user = '" . $user . "';";
           $grainval = $conn->query($sql);
-          $sql = "SELECT `protein` FROM `trackers` WHERE user = '" . $user . "';";
+          $sql = "SELECT `protein` FROM `health` WHERE user = '" . $user . "';";
           $proteinval = $conn->query($sql);
 
           // Close the database connection
