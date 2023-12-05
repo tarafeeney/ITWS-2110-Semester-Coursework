@@ -4,44 +4,21 @@
           $user = $_SESSION['username'];
 
           $sql = "SELECT `water` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $waterval = $row["water"];
-
+          $waterval = $conn->query($sql);
           $sql = "SELECT `sleep` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $sleepval = $row["sleep"];
-
+          $sleepval = $conn->query($sql);
           $sql = "SELECT `study` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $studyval = $row["study"]
-
+          $studyval = $conn->query($sql);
           $sql = "SELECT `exercise` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $exerciseval = $row["exercise"]
-
+          $exerciseval = $conn->query($sql);
           $sql = "SELECT `fruit` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $fruitval = $row["fruit"]
-
+          $fruitval = $conn->query($sql);
           $sql = "SELECT `vegetables` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $vegval = $row["vegetables"]
-
+          $vegval = $conn->query($sql);
           $sql = "SELECT `grain` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $grainval = $row["grain"]
-
+          $grainval = $conn->query($sql);
           $sql = "SELECT `protein` FROM `health` WHERE user = '" . $user . "';";
-          $result = $conn->query($sql);
-          $row = $result->fetch_assoc();
-          $proteinval = $row["protein"]
+          $proteinval = $conn->query($sql);
 
           // Close the database connection
           $conn->close();
