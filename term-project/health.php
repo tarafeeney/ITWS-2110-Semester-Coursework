@@ -115,12 +115,12 @@
         <section class="tracker" id="water">
           <h5>Water</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="water">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="water">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
@@ -131,12 +131,12 @@
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="sleep">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="sleep">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
@@ -147,12 +147,12 @@
         <section class="tracker" id="study">
           <h5>Study</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="study">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $studyval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="study">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
@@ -163,12 +163,12 @@
         <section class="tracker" id="exercise">
           <h5>Exercise</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="exercise">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $exerciseval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="exercise">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
@@ -234,12 +234,12 @@
         <section class="tracker" id="fruit">
           <h5>Fruit</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="fruit">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $fruitval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="fruit">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
@@ -250,12 +250,12 @@
         <section class="tracker" id="grain">
           <h5>Grain</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="grain">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $grainval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="grain">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
@@ -266,12 +266,12 @@
         <section class="tracker" id="vegetables">
           <h5>Vegetables</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="vegetables">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $vegval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="vegetables">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
@@ -282,12 +282,12 @@
         <section class="tracker" id="protein">
           <h5>Protein</h5>
           <div class='count'>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="protein">
               <button class="change-value" type="submit" name="change_value" value="-1">-</button>
             <form>
             <h6><span id="counter-study"><?php echo $proteinval; ?></span></h6>
-            <form method="post" action="updatetracker.php">
+            <form method="POST" action="updatetracker.php">
               <input type="hidden" name="tracker_type" value="protein">
               <button class="change-value" type="submit" name="change_value" value="1">-</button>
             <form>
