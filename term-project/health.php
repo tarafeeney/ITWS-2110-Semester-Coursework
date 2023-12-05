@@ -128,7 +128,7 @@
           <p id="water-goal">Goal: 8 cups</p>
         </section>
 
-        <!-- <section class="tracker" id="sleep">
+        <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class='count'>
             <form method="POST" action="updatetracker.php">
@@ -144,7 +144,7 @@
           <p id="study-goal">Goal: 8 hours</p>
         </section>
 
-        <section class="tracker" id="study">
+        <!-- <section class="tracker" id="study"> 
           <h5>Study</h5>
           <div class='count'>
             <form method="POST" action="updatetracker.php">
