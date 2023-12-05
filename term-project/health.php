@@ -33,7 +33,7 @@
 
   <body>
     <nav class="navbar">
-      <div class="logo">Stealth</div>
+    <div class="logo"><img src="./assets/images/Stealth.png" alt="Stealth Logo" width="150px"></div>
       <ul class="nav-links">
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.php">Academics</a></li>
