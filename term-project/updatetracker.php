@@ -1,5 +1,6 @@
 <?php
 require('config.php');
+$user = $_SESSION("username");
 
 // Process form data
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["tracker_type"]) && isset($_POST["change_value"])) {
@@ -10,6 +11,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["tracker_type"]) && iss
     
     $sql = "UPDATE `health` SET `" . $trackerType . "` = `" . $trackerType . "` + " . $changeValue . " WHERE `user` = '" . $user . "';";
     $conn->query($sql);
+
+    header("Location: health.php");
 
 }
 

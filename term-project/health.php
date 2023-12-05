@@ -1,14 +1,27 @@
 <?php
-  require('updatetracker.php');
-  $waterval = 0;
-  $sleepval = 0;
-  $studyval = 0;
-  $exerciseval = 0;
-  $grainval = 0;
-  $fruitval = 0;
-  $vegval = 0;
-  $proteinval = 0;
-?>
+          require('config.php');
+          $user = $_SESSION("username");
+
+          $sql = "SELECT `water` FROM `trackers` WHERE user = '" . $user . "';";
+          $waterval = $conn->query($sql);
+          $sql = "SELECT `sleep` FROM `trackers` WHERE user = '" . $user . "';";
+          $sleepval = $conn->query($sql);
+          $sql = "SELECT `study` FROM `trackers` WHERE user = '" . $user . "';";
+          $studyval = $conn->query($sql);
+          $sql = "SELECT `exercise` FROM `trackers` WHERE user = '" . $user . "';";
+          $exerciseval = $conn->query($sql);
+          $sql = "SELECT `fruit` FROM `trackers` WHERE user = '" . $user . "';";
+          $fruitval = $conn->query($sql);
+          $sql = "SELECT `vegetables` FROM `trackers` WHERE user = '" . $user . "';";
+          $vegval = $conn->query($sql);
+          $sql = "SELECT `grain` FROM `trackers` WHERE user = '" . $user . "';";
+          $grainval = $conn->query($sql);
+          $sql = "SELECT `protein` FROM `trackers` WHERE user = '" . $user . "';";
+          $proteinval = $conn->query($sql);
+
+          // Close the database connection
+          $conn->close();
+        ?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -100,8 +113,8 @@
             <h4 id="dayofWeek" class="muscle-group"></h4>
             <ul id="workout"></ul>
         <h5>Estimated time:</h5>
-        <p>45 minutes</p>
-        <a id="see-schedule" href="./weekly.html"> See on schedule </a>
+        <p>1 hour</p>
+        <a id="see-schedule" href="./weekly.html"> Put on schedule </a>
       </fieldset>
       </section>
 
