@@ -130,32 +130,50 @@
 
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('sleep', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('sleep', 1)">+</button>   
+          <div class='count'>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="sleep">
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
+            <form>
+            <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="sleep">
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
+            <form>
           </div>
-          <p id="sleep-goal">Goal: 8 hours</p>
+          <p id="study-goal">Goal: 8 hours</p>
         </section>
 
         <section class="tracker" id="study">
           <h5>Study</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('study', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $studyval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('study', 1)">+</button>      
+          <div class='count'>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="study">
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
+            <form>
+            <h6><span id="counter-study"><?php echo $studyval; ?></span></h6>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="study">
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
+            <form>
           </div>
           <p id="study-goal">Goal: 2 hours</p>
         </section>
 
         <section class="tracker" id="exercise">
           <h5>Exercise</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('exercise', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $exerciseval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('exercise', 1)">+</button>    
+          <div class='count'>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="exercise">
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
+            <form>
+            <h6><span id="counter-study"><?php echo $exerciseval; ?></span></h6>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="exercise">
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
+            <form>
           </div>
-          <p id="exercise-goal">Goal: 1 hours</p>
+          <p id="exercise-goal">Goal: 1 hour</p>
         </section>
 
       </fieldset>
@@ -215,40 +233,64 @@
 
         <section class="tracker" id="fruit">
           <h5>Fruit</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('fruit', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $fruitval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('fruit', 1)">+</button>      
+          <div class='count'>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="fruit">
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
+            <form>
+            <h6><span id="counter-study"><?php echo $fruitval; ?></span></h6>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="fruit">
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
+            <form>
           </div>
           <p id="fruit-goal">Goal: 2 cups</p>
         </section>
 
         <section class="tracker" id="grain">
           <h5>Grain</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('grain', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $grainval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('grain', 1)">+</button>    
+          <div class='count'>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="grain">
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
+            <form>
+            <h6><span id="counter-study"><?php echo $grainval; ?></span></h6>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="grain">
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
+            <form>
           </div>
           <p id="grain-goal">Goal: 6 ounces</p>
         </section>
 
         <section class="tracker" id="vegetables">
           <h5>Vegetables</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('vegetables', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $vegval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('vegetables', 1)">+</button>     
+          <div class='count'>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="vegetables">
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
+            <form>
+            <h6><span id="counter-study"><?php echo $vegval; ?></span></h6>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="vegetables">
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
+            <form>
           </div>
-          <p id="vegetables-goal">Goal: 2.5 cups</p>
+          <p id="veg-goal">Goal: 2.5 cups</p>
         </section>
 
         <section class="tracker" id="protein">
           <h5>Protein</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('protein', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $proteinval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('protein', 1)">+</button>  
+          <div class='count'>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="protein">
+              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
+            <form>
+            <h6><span id="counter-study"><?php echo $proteinval; ?></span></h6>
+            <form method="post" action="updatetracker.php">
+              <input type="hidden" name="tracker_type" value="protein">
+              <button class="change-value" type="submit" name="change_value" value="1">-</button>
+            <form>
           </div>
           <p id="protein-goal">Goal: 6 ounces</p>
         </section>
