@@ -1,10 +1,10 @@
 <?php
 require('config.php');
 session_start();
+$user = $_SESSION['username'];
 
 // Process form data
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["tracker_type"]) && isset($_POST["change_value"])) {
-    $user = $_SESSION[]'username'];
     $trackerType = $_POST["tracker_type"];
     $changeValue = (int)$_POST["change_value"];
 
