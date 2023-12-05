@@ -112,7 +112,7 @@
       <fieldset id="trackers">
         <legend>Your Trackers</legend>
 
-        <!-- <section class="tracker" id="water">
+        <section class="tracker" id="water">
           <h5>Water</h5>
           <div class='count'>
             <form method="POST" action="updatetracker.php">
@@ -126,8 +126,8 @@
             <form>
           </div>
           <p id="water-goal">Goal: 8 cups</p>
-        </section> -->
-
+        </section>
+<!-- 
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class='count'>
@@ -158,7 +158,7 @@
             <form>
           </div>
           <p id="study-goal">Goal: 2 hours</p>
-        </section>
+        </section> -->
 
         <!--
 
