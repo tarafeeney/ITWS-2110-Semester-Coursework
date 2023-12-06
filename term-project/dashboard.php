@@ -149,11 +149,6 @@ require("config.php");
 
         }
 
-        function toggleWorkout() {
-            const workoutList = document.getElementById('workout');
-            workoutList.style.display = (workoutList.style.display === 'none') ? 'block' : 'none';
-        }
-
         document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
         printWorkout();
     </script>
