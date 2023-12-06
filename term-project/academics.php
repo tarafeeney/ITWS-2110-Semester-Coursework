@@ -96,15 +96,7 @@
         ?>
       </fieldset>
 
-      <fieldset id="study">
-        <legend>Clock</legend>
-        <div class="col class">
-          <iframe class="clock" src="https://free.timeanddate.com/clock/i952nvgk/n12/szw310/szh310/hoc292929/hbw3/hfce57124/cf100/hgr0/fas14/fac292929/fdi70/mqcfff/mql10/mqw2/mqd96/mhcfff/mhl15/mhw2/mhd96/mmcfff/mml8/hhcbbb/hmcddd/hsceee" frameborder="0" width="310" height="310"></iframe>
-        </div>
-      </fieldset>
-
-    </div>
-    <fieldset id="classes">
+      <fieldset id="classes">
         <legend>Classes</legend>
         <div class="colClass1">
           <h6>Intro to Biology</h6>
@@ -123,7 +115,13 @@
           <p>T/F 2:00-3:50</p>
         </div>
       </fieldset>
-    <div>
+
+      <fieldset id="study">
+        <legend>Clock</legend>
+        <div class="col class">
+          <iframe class="clock" src="https://free.timeanddate.com/clock/i952nvgk/n12/szw310/szh310/hoc292929/hbw3/hfce57124/cf100/hgr0/fas14/fac292929/fdi70/mqcfff/mql10/mqw2/mqd96/mhcfff/mhl15/mhw2/mhd96/mmcfff/mml8/hhcbbb/hmcddd/hsceee" frameborder="0" width="300" height="300"></iframe>
+        </div>
+      </fieldset>
 
       <fieldset id="widget1"> <!-- New fieldset for Widget 1 -->
         <legend>Study Music Suggestions</legend>
