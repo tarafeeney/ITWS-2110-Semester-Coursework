@@ -110,7 +110,6 @@
           <fieldset id="suggested-workout">
         <legend>Today's Workout</legend>
             <h4 id="dayofWeek" class="muscle-group"></h4>
-            <ul id="workout"></ul>
         <h5>Estimated time:</h5>
         <p>1 hour</p>
         <a id="see-schedule" href="./weekly.html"> See on schedule </a>
@@ -134,14 +133,6 @@
             const day = schedule.find((thisDay) => thisDay.day === today);
 
             dayofWeek.textContent = `${day.exercise}`;
-
-            workouts = day.workout.split(', ').map(data => {
-                workout = document.createElement('li');
-                workout.classList.add("exercise");
-                workout.textContent = data;
-                return workout;
-            });
-            workouts.forEach(data => workoutList.appendChild(data));
 
         }
 
@@ -176,7 +167,7 @@
             </div>
             <p id="sleep-goal">Goal: 8 hours</p>
           </section>
-          
+
           <button id="add-tracker" onclick="location.href = 'health.php;">See More</button>
     </div>
 

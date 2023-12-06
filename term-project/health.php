@@ -157,7 +157,8 @@
         <legend>Workout</legend>
         <section id="muscle-groups">
             <h4 id="dayofWeek" class="muscle-group"></h4>
-        <h6>Estimated time:</h6>
+            <ul id="workout"></ul>
+        <h5>Estimated time:</h5>
         <p>1 hour</p>
         <a id="see-schedule" href="./weekly.html"> Put on schedule </a>
       </fieldset>
@@ -176,6 +177,7 @@
 
             const today = new Date().toLocaleString('en-US', {weekday: 'long'});
             const dayofWeek = document.getElementById('dayofWeek');
+            const workoutList = document.getElementById('workout');
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
@@ -183,6 +185,13 @@
 
         }
 
+        function toggleWorkout() {
+            const workoutList = document.getElementById('workout');
+            workoutList.style.display = (workoutList.style.display === 'none') ? 'block' : 'none';
+        }
+
+        document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
+        printWorkout();
     </script>
 
 
