@@ -182,8 +182,8 @@ require("config.php");
           </section>
 
           <button id="add-tracker" onclick="location.href = 'health.php';">See More</button>
-    </div>
-      </div>
+          </fieldset>
+        </div>
       </div>
 
     <footer>
@@ -192,6 +192,7 @@ require("config.php");
         Elizabeth Rice
       </p>
     </footer>
+
     <script src="./assets/scripts/dashboard.js"></script>
   </body>
 </html>
