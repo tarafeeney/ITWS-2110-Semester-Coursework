@@ -801,13 +801,6 @@
             ></button>
           </div>
           <div class="modal-body">
-            inputs:
-            name
-            time range
-            day range
-            check if flexible?
-            dropdown: class, exercise, extracurricular, studying
-           
             <div class="input-group mb-3">
               <input
                 type="text"
