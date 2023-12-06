@@ -801,13 +801,13 @@
             ></button>
           </div>
           <div class="modal-body">
-            <!--inputs:
+            inputs:
             name
             time range
             day range
             check if flexible?
             dropdown: class, exercise, extracurricular, studying
-            -->
+           
             <div class="input-group mb-3">
               <input
                 type="text"
@@ -996,6 +996,6 @@
       </p>
     </footer>
 
-    <script src="./assets/scripts/weekly.js"></script>
+    <script src="./assets/scripts/weekly2.js"></script>
   </body>
 </html>
