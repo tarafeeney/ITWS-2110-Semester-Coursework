@@ -94,7 +94,7 @@
               while($row = $result->fetch_assoc() and $counter < 3) {
                 echo '<section class="assignment">
                 <h5>' . $row["assignmentName"] . '</h5>
-                <h6>Due: ' . $row["assignmentDate"] . '</h6>
+                <h6>Due: ' . substr($row["assignmentDate"]) . '</h6>
               </section>';
               $counter++;
             }
@@ -133,7 +133,7 @@
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
-            dayofWeek.textContent = `${today}: ${day.exercise}`;
+            dayofWeek.textContent = `${day.exercise}`;
 
             workouts = day.workout.split(', ').map(data => {
                 workout = document.createElement('li');
@@ -153,6 +153,7 @@
         document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
         printWorkout();
     </script>
+
           <fieldset id="trackers">
             <legend>Your Trackers</legend>
 
