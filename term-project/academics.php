@@ -69,7 +69,7 @@
               />
             </div>
           </div>
-          <input id="add-assignment" type="submit" value="Add Assignment" />
+          <button id="add-assignment" type="submit">Add Assignment</button>
         </form>
 
         <?php
@@ -84,7 +84,7 @@
                 echo '<div class="row assignment">
                 <div class="col-sm-7"> <p>' . $row["assignmentName"] . '</p></div>
                 <div class="col-sm-5 done">
-                  <p>' . $row["assignmentDate"] . '</p>
+                  <p>' . substr($row["assignmentDate"], 4) . '</p>
                 </div>
               </div>';
               }
