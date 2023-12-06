@@ -39,29 +39,36 @@
 }
 
 .general-schedule {
-  background-color: #023C36;
+  background-color: #023c36;
 }
 
 .sleep {
-  background-color: #3E3E3E;
+  background-color: rgb(19, 106, 75);
 }
 
 .eat {
-  background-color: #6F3580;
+  background-color: #6f3580;
 }
 
 .class {
-  background-color: #C7421A;
+  background-color: #c7421a;
 }
 
 .extracurricular {
-  background-color: #4C7194;
+  background-color: #4c7194;
 }
 
 .exercise {
-  background-color: #B83D89;
+  background-color: #b83d89;
 }
 
 .studying {
-  background-color: #750D37;
+  background-color: #750d37;
+}
+
+#logout {
+  background-color: var(--orange);
+  color: var(--offWhite);
+  border-radius: 10px;
+  padding: 5px 10px;
 }

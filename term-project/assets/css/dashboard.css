@@ -149,7 +149,7 @@ fieldset legend {
   margin-top: 5px;
   margin-bottom: 5px;
   margin-left: 5px;
-  margin-right:5px;
+  margin-right: 5px;
 }
 
 #add-tracker:hover {
@@ -174,20 +174,40 @@ fieldset legend {
   width: 25px;
 }
 
-
 .count {
   display: flex;
   margin-left: 22%;
-  margin-top:10px;
-  margin-bottom:5px;
-
+  margin-top: 10px;
+  margin-bottom: 5px;
 }
 
 .count h6 {
   margin: 10px 15px 10px 15px;
 }
 
-.tracker h5{
-
+.tracker h5 {
   margin-top: 30px;
+}
+#logout {
+  background-color: var(--orange);
+  color: var(--offWhite);
+  border-radius: 10px;
+  padding: 5px 10px;
+}
+
+.exercise {
+  list-style: none;
+  text-align: center;
+}
+
+#see-schedule {
+  background-color: #e57124;
+  color: #f5e8e4;
+  padding: 5px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+#see-schedule:hover {
+  background-color: #bd5915;
 }

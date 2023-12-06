@@ -1,14 +1,74 @@
 <?php
-  require('updatetracker.php');
-  $waterval = 0;
-  $sleepval = 0;
-  $studyval = 0;
-  $exerciseval = 0;
-  $grainval = 0;
-  $fruitval = 0;
-  $vegval = 0;
-  $proteinval = 0;
-?>
+          require('config.php');
+          session_start();
+          $user = $_SESSION['username'];
+
+          $sql = "SELECT `water` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $waterval = $row["water"];
+          } 
+
+          $sql = "SELECT `sleep` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $sleepval = $row["sleep"];
+          } 
+
+          $sql = "SELECT `study` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $studyval = $row["study"];
+          } 
+
+          $sql = "SELECT `exercise` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $exerciseval = $row["exercise"];
+          } 
+
+          $sql = "SELECT `fruit` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $fruitval = $row["fruit"];
+          } 
+
+          $sql = "SELECT `vegetables` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $vegval = $row["vegetables"];
+          } 
+
+          $sql = "SELECT `grain` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $grainval = $row["grain"];
+          } 
+
+          $sql = "SELECT `protein` FROM `health` WHERE `user` = '" . $user . "';";
+          $result = $conn->query($sql);
+          if ($result->num_rows > 0) {
+              // Output data of the first row
+              $row = $result->fetch_assoc();
+              $proteinval = $row["protein"];
+          } 
+
+          $conn->close();
+        ?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -33,7 +93,7 @@
 
   <body>
     <nav class="navbar">
-      <div class="logo">Stealth</div>
+    <div class="logo"><img src="./assets/images/Stealth.png" alt="Stealth Logo" width="150px"></div>
       <ul class="nav-links">
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.php">Academics</a></li>
@@ -54,44 +114,43 @@
 
         <section class="tracker" id="water">
           <h5>Water</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('water', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('water', 1)">+</button>  
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('water', -1)">-</button>
+            <h6><span id="counter-water"><?php echo $waterval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('water', 1)">+</button>
           </div>
           <p id="water-goal">Goal: 8 cups</p>
         </section>
 
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('sleep', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('sleep', 1)">+</button>   
+          <div class='count'>
+            <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('sleep', -1)">-</button>
+            <h6><span id="counter-sleep"><?php echo $sleepval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('sleep', 1)">+</button>
           </div>
           <p id="sleep-goal">Goal: 8 hours</p>
         </section>
 
         <section class="tracker" id="study">
           <h5>Study</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('study', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $studyval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('study', 1)">+</button>      
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('study', -1)">-</button>
+            <h6><span id="counter-study"><?php echo $studyval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('study', 1)">+</button>
           </div>
           <p id="study-goal">Goal: 2 hours</p>
         </section>
 
         <section class="tracker" id="exercise">
           <h5>Exercise</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('exercise', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $exerciseval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('exercise', 1)">+</button>    
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('exercise', -1)">-</button>
+            <h6><span id="counter-exercise"><?php echo $exerciseval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('exercise', 1)">+</button>
           </div>
-          <p id="exercise-goal">Goal: 1 hours</p>
+          <p id="exercise-goal">Goal: 1 hour</p>
         </section>
-
       </fieldset>
 
     <fieldset id="suggested-workout">
@@ -100,8 +159,8 @@
             <h4 id="dayofWeek" class="muscle-group"></h4>
             <ul id="workout"></ul>
         <h5>Estimated time:</h5>
-        <p>45 minutes</p>
-        <a id="see-schedule" href="./weekly.html"> See on schedule </a>
+        <p>1 hour</p>
+        <a id="see-schedule" href="./weekly.html"> Put on schedule </a>
       </fieldset>
       </section>
 
@@ -122,11 +181,11 @@
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
-            dayofWeek.textContent = `${today}: ${day.exercise}`;
+            dayofWeek.textContent = `${day.exercise}`;
 
             workouts = day.workout.split(', ').map(data => {
                 workout = document.createElement('li');
-                workout.classList.add("mystyle");
+                workout.classList.add("exercise");
                 workout.textContent = data;
                 return workout;
             });
@@ -146,47 +205,45 @@
 
       <fieldset id="meals">
         <legend>Nutrition</legend>
-
         <section class="tracker" id="fruit">
           <h5>Fruit</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('fruit', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $fruitval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('fruit', 1)">+</button>      
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('fruit', -1)">-</button>
+            <h6><span id="counter-fruit"><?php echo $fruitval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('fruit', 1)">+</button>
           </div>
           <p id="fruit-goal">Goal: 2 cups</p>
         </section>
 
-        <section class="tracker" id="grain">
-          <h5>Grain</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('grain', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $grainval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('grain', 1)">+</button>    
-          </div>
-          <p id="grain-goal">Goal: 6 ounces</p>
-        </section>
-
         <section class="tracker" id="vegetables">
           <h5>Vegetables</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('vegetables', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $vegval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('vegetables', 1)">+</button>     
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('vegetables', -1)">-</button>
+            <h6><span id="counter-vegetables"><?php echo $vegval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('vegetables', 1)">+</button>
           </div>
           <p id="vegetables-goal">Goal: 2.5 cups</p>
         </section>
 
+        <section class="tracker" id="grain">
+          <h5>Grains</h5>
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('grain', -1)">-</button>
+            <h6><span id="counter-grain"><?php echo $grainval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('grain', 1)">+</button>
+          </div>
+          <p id="grain-goal">Goal: 6 ounces</p>
+        </section>
+
         <section class="tracker" id="protein">
           <h5>Protein</h5>
-          <div class="count">
-          <button class="change-value" onclick="changeValue('protein', -1)">-</button>
-          <h6><span id="counter-study"><?php echo $proteinval; ?></span></h6>
-          <button class="change-value" onclick="changeValue('protein', 1)">+</button>  
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('protein', -1)">-</button>
+            <h6><span id="counter-protein"><?php echo $proteinval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('protein', 1)">+</button>
           </div>
           <p id="protein-goal">Goal: 6 ounces</p>
         </section>
-
       </fieldset>
     </div>
 

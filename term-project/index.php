@@ -20,35 +20,29 @@
         <title>Login or Register</title>
     </head>
     <body>
-        <div class="header">
-            <h1>Welcome to Stealth.</h1>
-            <h2>Login or register below to get started.</h2>
-        </div>
-        
-        <div class="login-reg" id="log">
-            <h2>Login</h2>
-            <form method="post" action="login.php">
-                <label for="login_username">Username:</label>
-                <input type="text" name="login_username" required>
-                <br>
-                <label for="login_password">Password:</label>
-                <input type="password" name="login_password" required>
-                <br>
-                <input type="submit" value="Login">
-            </form>
-        </div>
+        <div class="login-container">
+            <!-- Logo -->
+            <div class="logo">
+            <img src="./assets/images/Stealth.png" alt="Stealth Logo" width="150px">
+            </div>
 
-        <div class="login-reg" id="reg">
-            <h2>Register</h2>
-            <form method="post" action="register.php">
-                <label for="register_username">Username:</label>
-                <input type="text" name="register_username" required>
-                <br>
-                <label for="register_password">Password:</label>
-                <input type="password" name="register_password" required>
-                <br>
-                <input type="submit" value="Register">
+            <h2>Login</h2>
+            <!-- Login Form -->
+            <form id="login-form" method="post" action="login.php">
+            <div class="form-group">
+                <label for="login_username">Username:</label>
+                <input type="text" id="username" name="login_username" required>
+            </div>
+            <div class="form-group">
+                <label for="login_password">Password:</label>
+                <input type="password" id="password" name="login_password" required>
+            </div>
+            <button type="submit">Login</button>
             </form>
+
+            <div class="register-link">
+                <p>Don't have an account? <a href="register.html" style="color: white;"><br>Create an Account</a></p>
+            </div>
         </div>
     </body>
 </html>

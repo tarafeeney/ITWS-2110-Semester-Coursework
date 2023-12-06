@@ -14,10 +14,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     if ($conn->query($sql) === TRUE) {
         # inititilize trackers to 0 upon new user registration
-        $inithealth = "INSERT INTO `health`(`user`, `water`, `sleep`, `study`, `exercise`, `vegetables`, `protein`, `grain`, `fruit`) VALUES (" . $user . ", 0, 0, 0, 0, 0, 0, 0, 0)";
+        $inithealth = "INSERT INTO `health`(`user`, `water`, `sleep`, `study`, `exercise`, `vegetables`, `protein`, `grain`, `fruit`) VALUES ('" . $user . "', 0, 0, 0, 0, 0, 0, 0, 0)";
         $conn->query($inithealth);
-
-        echo "Registration successful! You can now log in.";
         $_SESSION['username'] = $user;
         header("Location: dashboard.php");
     } else {

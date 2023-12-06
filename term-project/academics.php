@@ -31,13 +31,7 @@
   </head>
   <body>
     <nav class="navbar">
-      <div class="logo">
-        <img
-          src="/term-project/assets/Stealth.png"
-          alt="Stealth Logo"
-          width="150px"
-        />
-      </div>
+    <div class="logo"><img src="./assets/images/Stealth.png" alt="Stealth Logo" width="150px"></div>
       <ul class="nav-links">
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.php">Academics</a></li>
@@ -75,7 +69,7 @@
               />
             </div>
           </div>
-          <input type="submit" value="Add Assignment" class="add-btn" />
+          <button id="add-assignment" type="submit">Add Assignment</button>
         </form>
 
         <?php
@@ -88,9 +82,9 @@
               // Output data of each row
               while($row = $result->fetch_assoc()) {
                 echo '<div class="row assignment">
-                <div class="col-sm-8"> <p>' . $row["assignmentName"] . '</p></div>
-                <div class="col-sm-4 done">
-                  <p>' . $row["assignmentDate"] . '</p>
+                <div class="col-sm-8 assignmentName"> <h6>' . $row["assignmentName"] . '</h6></div>
+                <div class="col-sm-4 assignmentDate">
+                  <p>' . substr($row["assignmentDate"], 5) . '</p>
                 </div>
               </div>';
               }
@@ -102,21 +96,22 @@
         ?>
       </fieldset>
 
+      <!-- PULL FROM CALENDAR TABLE -->
       <fieldset id="classes">
         <legend>Classes</legend>
-        <div class="colClass1">
+        <div class="colClass1 class">
           <h6>Intro to Biology</h6>
           <p>M/Th 2:00-3:50</p>
         </div>
-        <div class="colClass2">
+        <div class="colClass2 class">
           <h6>Comp Organization</h6>
           <p>T/F 8:00-9:50</p>
         </div>
-        <div class="colClass3">
+        <div class="colClass3 class">
           <h6>Foundations of CS</h6>
           <p>T/F 10:00-11:50</p>
         </div>
-        <div class="colClass4">
+        <div class="colClass4 class">
           <h6>Web Sys Development</h6>
           <p>T/F 2:00-3:50</p>
         </div>
@@ -125,23 +120,22 @@
       <fieldset id="study">
         <legend>Clock</legend>
         <div class="col class">
-          <iframe class="clock" src="https://free.timeanddate.com/clock/i952nvgk/n12/szw310/szh310/hoc292929/hbw3/hfce57124/cf100/hgr0/fas14/fac292929/fdi70/mqcfff/mql10/mqw2/mqd96/mhcfff/mhl15/mhw2/mhd96/mmcfff/mml8/hhcbbb/hmcddd/hsceee" frameborder="0" width="310" height="310"></iframe>
+          <iframe class="clock" src="https://free.timeanddate.com/clock/i952nvgk/n12/szw310/szh310/hoc292929/hbw3/hfce57124/cf100/hgr0/fas14/fac292929/fdi70/mqcfff/mql10/mqw2/mqd96/mhcfff/mhl15/mhw2/mhd96/mmcfff/mml8/hhcbbb/hmcddd/hsceee" frameborder="0" width="100%" height="310px"></iframe>
         </div>
       </fieldset>
 
-    </div>
+      </div>
 
-    <div>
-
-      <fieldset id="widget1"> <!-- New fieldset for Widget 1 -->
+      <!-- <fieldset id="widget1"> 
         <legend>Study Music Suggestions</legend>
         <div class="widgets-container">
             <div class="widget1">
                 <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8NTLI2TtZa6?utm_source=generator" width="100%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
             </div>
-        </div>
+        </div> -->
+        
       </fieldset>
-      <fieldset id="widget2"> <!-- New fieldset for Widget 2 -->
+      <fieldset id="widget2"> 
         <legend>Study Music Suggestions</legend>
         <div class="widgets-container">
             <div class="widget2">

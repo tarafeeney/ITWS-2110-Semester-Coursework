@@ -1,4 +1,5 @@
 <?php
+require("config.php");
   //php to start session for user after login
   session_start();
 
@@ -6,10 +7,22 @@
       header("Location: index.php");
       exit();
   }
-  $username = $_SESSION['username'];
+  $user = $_SESSION['username'];
 
-  $sleepval = 0;
-  $waterval = 0;
+  $sql = "SELECT `water` FROM `health` WHERE `user` = '" . $user . "';";
+  $result = $conn->query($sql);
+  if ($result->num_rows > 0) {
+    $row = $result->fetch_assoc();
+    $waterval = $row["water"];
+ } 
+
+  $sql = "SELECT `sleep` FROM `health` WHERE `user` = '" . $user . "';";
+  $result = $conn->query($sql);
+  if ($result->num_rows > 0) {
+  $row = $result->fetch_assoc();
+  $sleepval = $row["sleep"];
+} 
+
 ?>
 
 <!DOCTYPE html>
@@ -25,7 +38,7 @@
   </head>
   <body>
     <nav class="navbar">
-      <div class="logo">Stealth</div>
+    <div class="logo"><img src="./assets/images/Stealth.png" alt="Stealth Logo" width="150px"></div>
       <ul class="nav-links">
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.php">Academics</a></li>
@@ -94,7 +107,7 @@
               while($row = $result->fetch_assoc() and $counter < 3) {
                 echo '<section class="assignment">
                 <h5>' . $row["assignmentName"] . '</h5>
-                <h6>Due: ' . $row["assignmentDate"] . '</h6>
+                <h6>Due: ' . substr($row["assignmentDate"], 5) . '</h6>
               </section>';
               $counter++;
             }
@@ -108,11 +121,10 @@
 
           <div id="health-section">
           <fieldset id="suggested-workout">
-        <legend>Today's Workout</legend>
+        <legend>Workout</legend>
             <h4 id="dayofWeek" class="muscle-group"></h4>
-            <ul id="workout"></ul>
         <h5>Estimated time:</h5>
-        <p>45 minutes</p>
+        <p>1 hour</p>
         <a id="see-schedule" href="./weekly.html"> See on schedule </a>
       </fieldset>
 
@@ -133,15 +145,7 @@
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
-            dayofWeek.textContent = `${today}: ${day.exercise}`;
-
-            workouts = day.workout.split(', ').map(data => {
-                workout = document.createElement('li');
-                workout.classList.add("mystyle");
-                workout.textContent = data;
-                return workout;
-            });
-            workouts.forEach(data => workoutList.appendChild(data));
+            dayofWeek.textContent = `${day.exercise}`;
 
         }
 
@@ -153,37 +157,65 @@
         document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
         printWorkout();
     </script>
+
           <fieldset id="trackers">
             <legend>Your Trackers</legend>
 
-          <section class="tracker" id="water">
-          <h5>Water</h5>
-          <div class="count">
-            <button class="change-value" onclick="changeValue('water', -1)">-</button>
-            <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
-            <button class="change-value" onclick="changeValue('water', 1)">+</button>  
-          </div>
-          <p id="water-goal">Goal: 8 cups</p>
-        </section>
+            <section class="tracker" id="water">
+            <h5>Water</h5>
+            <div class="count">
+            <button class="change-value" type="submit" name="tracker-type" onclick="updateDashValue('water', -1)">-</button>
+            <h6><span id="dash-counter-water"><?php echo $waterval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateDashValue('water', 1)">+</button>
+            </div>
+            <p id="water-goal">Goal: 8 cups</p>
+          </section>
 
-        <section class="tracker" id="sleep">
-          <h5>Sleep</h5>
-          <div class="count">
-            <button class="change-value" onclick="changeValue('sleep', -1)">-</button>
-            <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
-            <button class="change-value" onclick="changeValue('sleep', 1)">+</button>  
-          </div>
-          <p id="sleep-goal">Goal: 8 hours</p>
-        </section>
-        <button id="add-tracker" href="health.php">See More</button>
-    </div>
+          <section class="tracker" id="sleep">
+            <h5>Sleep</h5>
+            <div class="count">
+            <button class="change-value" type="submit" name="tracker-type" onclick="updateDashValue('sleep', -1)">-</button>
+            <h6><span id="dash-counter-sleep"><?php echo $sleepval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateDashValue('sleep', 1)">+</button>
+            </div>
+            <p id="sleep-goal">Goal: 8 hours</p>
+          </section>
 
-    <script src="./assets/scripts/dashboard.js"></script>
-  </body>
-  <footer>
+          <button id="add-tracker" onclick="location.href = 'health.php';">See More</button>
+          </fieldset>
+
+          <script>
+            function updatePHP(trackerType, val) {
+              // Data to be sent as JSON
+              var xmlhttp = new XMLHttpRequest();
+              xmlhttp.open(
+                "GET",
+                "updatetracker.php?tracker_type=" + trackerType + "&change_value=" + val,
+                true
+              );
+              xmlhttp.send();
+            }
+
+            function updateDashValue(type, val) {
+              var tracker = document.getElementById("dash-counter-" + type);
+              var current = tracker.innerHTML;
+              var newval = parseInt(current) + val;
+              tracker.innerHTML = newval;
+
+              updatePHP(type, newval);
+            }
+
+          </script>
+          
+          </div>
+        </div>
+      </div>
+
+    <footer>
       <p>
         Morgan Myers | Emily Goldman | Giulianna Farina | Tara Feeney |
         Elizabeth Rice
       </p>
     </footer>
+  </body>
 </html>
