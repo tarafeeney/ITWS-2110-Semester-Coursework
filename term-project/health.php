@@ -121,6 +121,16 @@
           </div>
           <p id="water-goal">Goal: 8 cups</p>
         </section>
+
+        <section class="tracker" id="sleep">
+          <h5>Sleep</h5>
+          <div class='count'>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('sleep', -1)">-</button>
+            <h6><span id="counter-sleep"><?php echo $sleepval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('sleep', 1)">-</button>
+          </div>
+          <p id="sleep-goal">Goal: 8 hours</p>
+        </section>
 <!-- 
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
