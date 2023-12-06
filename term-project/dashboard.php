@@ -143,8 +143,7 @@ require("config.php");
             const dayofWeek = document.getElementById('dayofWeek');
 
             const day = schedule.find((thisDay) => thisDay.day === today);
-
-            dayofWeek.textContent = `${day.exercise}`;
+            dayofWeek.innerHTML = `${day.exercise}`;
 
         }
         printWorkout();
