@@ -171,12 +171,14 @@
           <button id="add-tracker" onclick="location.href = 'health.php;">See More</button>
     </div>
       </div>
-    <script src="./assets/scripts/dashboard.js"></script>
-  </body>
-  <footer>
+      </div>
+
+    <footer>
       <p>
         Morgan Myers | Emily Goldman | Giulianna Farina | Tara Feeney |
         Elizabeth Rice
       </p>
     </footer>
+    <script src="./assets/scripts/dashboard.js"></script>
+  </body>
 </html>
