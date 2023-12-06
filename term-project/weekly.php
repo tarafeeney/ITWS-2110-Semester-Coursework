@@ -842,6 +842,7 @@
               <button
                 class="btn btn-secondary dropdown-toggle time-select"
                 id="start-time"
+                name="start-time"
                 type="button"
                 data-bs-toggle="dropdown"
                 aria-expanded="false"
@@ -886,6 +887,7 @@
               <button
                 class="btn btn-secondary dropdown-toggle time-select"
                 id="end-time"
+                name="end-time"
                 type="button"
                 data-bs-toggle="dropdown"
                 aria-expanded="false"
