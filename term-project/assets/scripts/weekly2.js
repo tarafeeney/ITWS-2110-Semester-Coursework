@@ -1,92 +1,92 @@
 $(document).on("click", ".dropdown-item", function () {
   $(this).parents(".dropdown").find(".btn").html($(this).text());
 });
-$(document).on("click", ".time-select", function () {
-  console.log("selecting a time");
-  var ending_time = 0;
-  var starting_time = 0;
-  if ($(this).attr("id") === "end-time") {
-    console.log("selecting a starting time");
-    //Make it so you can't schedule an ending time before a starting time
-    if (!$("#start-time").html().includes("Start Time")) {
-      console.log(
-        "starting time has already been selected: " + $("#start-time").text()
-      );
-      if ($("#start-time").html().includes("pm")) {
-        starting_time = Number($("#start-time").text().replace(":00pm", ""));
-        starting_time += 12;
-      } else if ($("#start-time").html().includes("12:00am")) {
-        starting_time = Number($("#start-time").text().replace(":00am", ""));
-        starting_time += 12;
-      } else {
-        starting_time = Number($("#start-time").text().replace(":00am", ""));
-      }
-      $(".end-item").each(function (t, time) {
-        if (
-          $("#start-time").html().includes("pm") &&
-          ($(time).html().includes("am") || $(time).html().includes("12:00pm"))
-        ) {
-          $(time).hide();
-        } else {
-          $(time).show();
-          if ($(time).html().includes("pm")) {
-            ending_time = Number($(time).text().replace(":00pm", ""));
-            ending_time += 12;
-          } else if ($(time).html().includes("12:00am")) {
-            ending_time = Number($(time).text().replace(":00am", ""));
-            ending_time += 12;
-          } else {
-            ending_time = Number($(time).text().replace(":00am", ""));
-          }
-          if (ending_time <= starting_time) {
-            $(time).hide();
-          } else {
-            $(time).show();
-          }
-        }
-      });
-    }
-    //Make it so you can't schedule a starting time after an ending time
-    if (!$("#end-time").html().includes("End Time")) {
-      console.log(
-        "ending time has already been selected: " + $("#end-time").text()
-      );
-      if ($("#end-time").html().includes("pm")) {
-        ending_time = Number($("#end-time").text().replace(":00pm", ""));
-        ending_time += 12;
-      } else if ($("#end-time").html().includes("12:00am")) {
-        ending_time = Number($("#end-time").text().replace(":00am", ""));
-        ending_time += 12;
-      } else {
-        ending_time = Number($("#end-time").text().replace(":00am", ""));
-      }
-      $(".start-item").each(function (t, time) {
-        if (
-          $("#end-time").html().includes("am") &&
-          ($(time).html().includes("pm") || $(time).html().includes("12:00am"))
-        ) {
-          $(time).hide();
-        } else {
-          $(time).show();
-          if ($(time).html().includes("pm")) {
-            starting_time = Number($(time).text().replace(":00pm", ""));
-            starting_time += 12;
-          } else if ($(time).html().includes("12:00am")) {
-            starting_time = Number($(time).text().replace(":00am", ""));
-            starting_time += 12;
-          } else {
-            starting_time = Number($(time).text().replace(":00am", ""));
-          }
-          if (starting_time >= ending_time) {
-            $(time).hide();
-          } else {
-            $(time).show();
-          }
-        }
-      });
-    }
-  }
-});
+// $(document).on("click", ".time-select", function () {
+//   console.log("selecting a time");
+//   var ending_time = 0;
+//   var starting_time = 0;
+//   if ($(this).attr("id") === "end-time") {
+//     console.log("selecting a starting time");
+//     //Make it so you can't schedule an ending time before a starting time
+//     if (!$("#start-time").html().includes("Start Time")) {
+//       console.log(
+//         "starting time has already been selected: " + $("#start-time").text()
+//       );
+//       if ($("#start-time").html().includes("pm")) {
+//         starting_time = Number($("#start-time").text().replace(":00pm", ""));
+//         starting_time += 12;
+//       } else if ($("#start-time").html().includes("12:00am")) {
+//         starting_time = Number($("#start-time").text().replace(":00am", ""));
+//         starting_time += 12;
+//       } else {
+//         starting_time = Number($("#start-time").text().replace(":00am", ""));
+//       }
+//       $(".end-item").each(function (t, time) {
+//         if (
+//           $("#start-time").html().includes("pm") &&
+//           ($(time).html().includes("am") || $(time).html().includes("12:00pm"))
+//         ) {
+//           $(time).hide();
+//         } else {
+//           $(time).show();
+//           if ($(time).html().includes("pm")) {
+//             ending_time = Number($(time).text().replace(":00pm", ""));
+//             ending_time += 12;
+//           } else if ($(time).html().includes("12:00am")) {
+//             ending_time = Number($(time).text().replace(":00am", ""));
+//             ending_time += 12;
+//           } else {
+//             ending_time = Number($(time).text().replace(":00am", ""));
+//           }
+//           if (ending_time <= starting_time) {
+//             $(time).hide();
+//           } else {
+//             $(time).show();
+//           }
+//         }
+//       });
+//     }
+//     //Make it so you can't schedule a starting time after an ending time
+//     if (!$("#end-time").html().includes("End Time")) {
+//       console.log(
+//         "ending time has already been selected: " + $("#end-time").text()
+//       );
+//       if ($("#end-time").html().includes("pm")) {
+//         ending_time = Number($("#end-time").text().replace(":00pm", ""));
+//         ending_time += 12;
+//       } else if ($("#end-time").html().includes("12:00am")) {
+//         ending_time = Number($("#end-time").text().replace(":00am", ""));
+//         ending_time += 12;
+//       } else {
+//         ending_time = Number($("#end-time").text().replace(":00am", ""));
+//       }
+//       $(".start-item").each(function (t, time) {
+//         if (
+//           $("#end-time").html().includes("am") &&
+//           ($(time).html().includes("pm") || $(time).html().includes("12:00am"))
+//         ) {
+//           $(time).hide();
+//         } else {
+//           $(time).show();
+//           if ($(time).html().includes("pm")) {
+//             starting_time = Number($(time).text().replace(":00pm", ""));
+//             starting_time += 12;
+//           } else if ($(time).html().includes("12:00am")) {
+//             starting_time = Number($(time).text().replace(":00am", ""));
+//             starting_time += 12;
+//           } else {
+//             starting_time = Number($(time).text().replace(":00am", ""));
+//           }
+//           if (starting_time >= ending_time) {
+//             $(time).hide();
+//           } else {
+//             $(time).show();
+//           }
+//         }
+//       });
+//     }
+//   }
+// });
 
 $(document)
   .off("click", "#save")
