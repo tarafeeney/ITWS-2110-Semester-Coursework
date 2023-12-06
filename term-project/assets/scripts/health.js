@@ -1,20 +1,25 @@
 function updatePHP(trackerType, val) {
-  var xhr = new XMLHttpRequest();
-
-  // Replace 'connect.php' with the correct path to your server-side script
-  var url =
-    "updatetracker.php?tracker_type=" + trackerType + "&change_value=" + val;
-
-  xhr.open("POST", url, true);
-
-  xhr.onreadystatechange = function () {
-    if (xhr.readyState === 4 && xhr.status === 200) {
-      // Handle the response from the server (if needed)
-      console.log(xhr.responseText);
-    }
+  // Data to be sent as JSON
+  var data = {
+    trackerType: trackerType,
+    changeValue: val,
   };
 
-  xhr.send();
+  fetch("updatetracker.php", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(data),
+  })
+    .then((response) => response.json())
+    .then((data) => {
+      // Handle the response from the server
+      console.log(data);
+    })
+    .catch((error) => {
+      console.error("Error:", error);
+    });
 }
 
 function updateValue(type, val) {

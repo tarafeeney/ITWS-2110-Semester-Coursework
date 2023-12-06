@@ -3,12 +3,13 @@ require('config.php');
 session_start();
 $user = $_SESSION['username'];
 
-// Process form data
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $trackerType = $_POST["tracker_type"];
-    $changeValue = $_POST["change_value"];
+$data = json_decode(file_get_contents('php://input'), true);
 
-    // Update tracker in the database
+// Check if data is received
+if ($data) {
+    // Extract data
+    $trackerType = $data['trackerType'];
+    $changeValue = $data['changeValue'];
     
     $sql = "UPDATE `health` SET `" . $trackerType . "` = `" . $changeValue . " WHERE `user` = '" . $user . "';";
     $conn->query($sql);
