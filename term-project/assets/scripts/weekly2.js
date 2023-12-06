@@ -1,6 +1,6 @@
-$(document).on("click", ".dropdown-item", function () {
-  $(this).parents(".dropdown").find(".btn").html($(this).text());
-});
+// $(document).on("click", ".dropdown-item", function () {
+//   $(this).parents(".dropdown").find(".btn").html($(this).text());
+// });
 // $(document).on("click", ".time-select", function () {
 //   console.log("selecting a time");
 //   var ending_time = 0;
