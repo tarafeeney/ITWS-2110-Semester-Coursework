@@ -170,6 +170,7 @@
 
           <button id="add-tracker" onclick="location.href = 'health.php;">See More</button>
     </div>
+      </div>
 
     <footer>
       <p>
