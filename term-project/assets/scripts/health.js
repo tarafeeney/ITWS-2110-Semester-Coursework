@@ -2,7 +2,8 @@ function updatePHP(trackerType, val) {
   var xhr = new XMLHttpRequest();
 
   // Replace 'connect.php' with the correct path to your server-side script
-  var url = "connect.php?tracker_type=" + trackerType + "&change_value=" + val;
+  var url =
+    "updatetracker.php?tracker_type=" + trackerType + "&change_value=" + val;
 
   xhr.open("POST", url, true);
 
