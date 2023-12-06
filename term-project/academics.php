@@ -69,7 +69,7 @@
               />
             </div>
           </div>
-          <input id="add-assignment" type="submit" value="Add Assignment" class="add-btn" />
+          <input id="add-assignment" type="submit" value="Add Assignment" />
         </form>
 
         <?php
