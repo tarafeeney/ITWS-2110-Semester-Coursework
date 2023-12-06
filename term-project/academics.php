@@ -123,6 +123,8 @@
         </div>
       </fieldset>
 
+      </div>
+
       <fieldset id="widget1"> <!-- New fieldset for Widget 1 -->
         <legend>Study Music Suggestions</legend>
         <div class="widgets-container">
