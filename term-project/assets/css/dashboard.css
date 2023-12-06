@@ -199,3 +199,15 @@ fieldset legend {
   list-style: none;
   text-align: center;
 }
+
+#see-schedule {
+  background-color: #e57124;
+  color: #f5e8e4;
+  padding: 5px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+#see-schedule:hover {
+  background-color: #bd5915;
+}

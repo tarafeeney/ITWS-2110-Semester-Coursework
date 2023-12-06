@@ -157,26 +157,27 @@
           <fieldset id="trackers">
             <legend>Your Trackers</legend>
 
-          <section class="tracker" id="water">
-          <h5>Water</h5>
-          <div class="count">
-            <button class="change-value" onclick="updateValue('water', -1)">-</button>
-            <h6><span id="dash-counter-study"><?php echo $waterval; ?></span></h6>
-            <button class="change-value" onclick="updateValue('water', 1)">+</button>  
-          </div>
-          <p id="water-goal">Goal: 8 cups</p>
-        </section>
+            <section class="tracker" id="water">
+            <h5>Water</h5>
+            <div class="count">
+              <button class="change-value" onclick="updateValue('water', -1)">-</button>
+              <h6><span id="dash-counter-study"><?php echo $waterval; ?></span></h6>
+              <button class="change-value" onclick="updateValue('water', 1)">+</button>  
+            </div>
+            <p id="water-goal">Goal: 8 cups</p>
+          </section>
 
-        <section class="tracker" id="sleep">
-          <h5>Sleep</h5>
-          <div class="count">
-            <button class="change-value" onclick="updateValue('sleep', -1)">-</button>
-            <h6><span id="dash-counter-study"><?php echo $sleepval; ?></span></h6>
-            <button class="change-value" onclick="updateValue('sleep', 1)">+</button>  
-          </div>
-          <p id="sleep-goal">Goal: 8 hours</p>
-        </section>
-        <button id="add-tracker" href="health.php">See More</button>
+          <section class="tracker" id="sleep">
+            <h5>Sleep</h5>
+            <div class="count">
+              <button class="change-value" onclick="updateValue('sleep', -1)">-</button>
+              <h6><span id="dash-counter-study"><?php echo $sleepval; ?></span></h6>
+              <button class="change-value" onclick="updateValue('sleep', 1)">+</button>  
+            </div>
+            <p id="sleep-goal">Goal: 8 hours</p>
+          </section>
+          
+          <button id="add-tracker" onclick="location.href = 'health.php;">See More</button>
     </div>
 
     <script src="./assets/scripts/dashboard.js"></script>
