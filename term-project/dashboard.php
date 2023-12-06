@@ -164,9 +164,9 @@ require("config.php");
             <section class="tracker" id="water">
             <h5>Water</h5>
             <div class="count">
-              <button class="change-value" onclick="updateDashValue('water', -1)">-</button>
-              <h6><span id="dash-counter-study"><?php echo $waterval; ?></span></h6>
-              <button class="change-value" onclick="updateDashValue('water', 1)">+</button>  
+            <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('water', -1)">-</button>
+            <h6><span id="dash-counter-water"><?php echo $waterval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('water', 1)">+</button>
             </div>
             <p id="water-goal">Goal: 8 cups</p>
           </section>
@@ -174,9 +174,9 @@ require("config.php");
           <section class="tracker" id="sleep">
             <h5>Sleep</h5>
             <div class="count">
-              <button class="change-value" onclick="updateDashValue('sleep', -1)">-</button>
-              <h6><span id="dash-counter-study"><?php echo $sleepval; ?></span></h6>
-              <button class="change-value" onclick="updateDashValue('sleep', 1)">+</button>  
+            <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('sleep', -1)">-</button>
+            <h6><span id="dash-counter-sleep"><?php echo $sleepval; ?></span></h6>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('sleep', 1)">+</button>
             </div>
             <p id="sleep-goal">Goal: 8 hours</p>
           </section>
