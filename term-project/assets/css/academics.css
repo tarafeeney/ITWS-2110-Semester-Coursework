@@ -44,12 +44,11 @@ fieldset legend {
 }
 
 .assignmentName {
-  color: purple;
   padding: 5px;
   font-size: 14px;
 }
 
-.assignment p {
+.assignmentDate {
   background-color: rgb(82, 82, 82);
   border-radius: 0 8px 8px 0;
   font-size: 12px;

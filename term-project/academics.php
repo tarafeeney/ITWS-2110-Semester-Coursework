@@ -83,7 +83,7 @@
               while($row = $result->fetch_assoc()) {
                 echo '<div class="row assignment">
                 <div class="col-sm-8 assignmentName"> <h6>' . $row["assignmentName"] . '</h6></div>
-                <div class="col-sm-4 done">
+                <div class="col-sm-4 assignmentDate">
                   <p>' . substr($row["assignmentDate"], 5) . '</p>
                 </div>
               </div>';
@@ -98,19 +98,19 @@
 
       <fieldset id="classes">
         <legend>Classes</legend>
-        <div class="colClass1">
+        <div class="colClass1 class">
           <h6>Intro to Biology</h6>
           <p>M/Th 2:00-3:50</p>
         </div>
-        <div class="colClass2">
+        <div class="colClass2 class">
           <h6>Comp Organization</h6>
           <p>T/F 8:00-9:50</p>
         </div>
-        <div class="colClass3">
+        <div class="colClass3 class">
           <h6>Foundations of CS</h6>
           <p>T/F 10:00-11:50</p>
         </div>
-        <div class="colClass4">
+        <div class="colClass4 class">
           <h6>Web Sys Development</h6>
           <p>T/F 2:00-3:50</p>
         </div>
