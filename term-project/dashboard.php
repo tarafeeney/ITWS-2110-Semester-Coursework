@@ -8,8 +8,20 @@
   }
   $username = $_SESSION['username'];
 
-  $sleepval = 0;
-  $waterval = 0;
+  $sql = "SELECT `water` FROM `health` WHERE `user` = '" . $user . "';";
+  $result = $conn->query($sql);
+  if ($result->num_rows > 0) {
+    $row = $result->fetch_assoc();
+    $waterval = $row["water"];
+ } 
+
+$sql = "SELECT `sleep` FROM `health` WHERE `user` = '" . $user . "';";
+$result = $conn->query($sql);
+if ($result->num_rows > 0) {
+  $row = $result->fetch_assoc();
+  $sleepval = $row["sleep"];
+} 
+
 ?>
 
 <!DOCTYPE html>
@@ -108,7 +120,7 @@
 
           <div id="health-section">
           <fieldset id="suggested-workout">
-        <legend>Today's Workout</legend>
+        <legend>Workout</legend>
             <h4 id="dayofWeek" class="muscle-group"></h4>
         <h5>Estimated time:</h5>
         <p>1 hour</p>
