@@ -183,14 +183,6 @@
 
             dayofWeek.textContent = `${day.exercise}`;
 
-            workouts = day.workout.split(', ').map(data => {
-                workout = document.createElement('li');
-                workout.classList.add("exercise");
-                workout.textContent = data;
-                return workout;
-            });
-            workouts.forEach(data => workoutList.appendChild(data));
-
         }
 
         function toggleWorkout() {
