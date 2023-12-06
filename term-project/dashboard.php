@@ -7,7 +7,7 @@ require("config.php");
       header("Location: index.php");
       exit();
   }
-  $username = $_SESSION['username'];
+  $user = $_SESSION['username'];
 
   $sql = "SELECT `water` FROM `health` WHERE `user` = '" . $user . "';";
   $result = $conn->query($sql);
@@ -16,9 +16,9 @@ require("config.php");
     $waterval = $row["water"];
  } 
 
-$sql = "SELECT `sleep` FROM `health` WHERE `user` = '" . $user . "';";
-$result = $conn->query($sql);
-if ($result->num_rows > 0) {
+  $sql = "SELECT `sleep` FROM `health` WHERE `user` = '" . $user . "';";
+  $result = $conn->query($sql);
+  if ($result->num_rows > 0) {
   $row = $result->fetch_assoc();
   $sleepval = $row["sleep"];
 } 
@@ -181,7 +181,7 @@ if ($result->num_rows > 0) {
             <p id="sleep-goal">Goal: 8 hours</p>
           </section>
 
-          <button id="add-tracker" onclick="location.href = 'health.php;">See More</button>
+          <button id="add-tracker" onclick="location.href = 'health.php';">See More</button>
     </div>
       </div>
       </div>
