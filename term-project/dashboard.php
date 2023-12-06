@@ -117,39 +117,8 @@ require("config.php");
           // Close the database connection
           $conn->close();
         ?>
-        </fieldset>
 
-          <div id="health-section">
-          <fieldset id="suggested-workout">
-        <legend>Workout</legend>
-            <h4 id="dayofWeek" class="muscle-group"></h4>
-        <h5>Estimated time:</h5>
-        <p>1 hour</p>
-        <a id="see-schedule" href="./weekly.html"> See on schedule </a>
-      </fieldset>
-
-    <script>
-        function printWorkout() {
-            const schedule = [
-                {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
-                {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
-                {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
-                {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
-                {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
-                {day: 'Sunday', exercise: 'Rest Day',workout: 'No workouts today!'}
-            ];
-
-            const today = new Date().toLocaleString('en-US', {weekday: 'long'});
-            const dayofWeek = document.getElementById('dayofWeek');
-
-            const day = schedule.find((thisDay) => thisDay.day === today);
-            dayofWeek.innerHTML = `${day.exercise}`;
-
-        }
-        printWorkout();
-    </script>
-
-          <fieldset id="trackers">
+<fieldset id="trackers">
             <legend>Your Trackers</legend>
 
             <section class="tracker" id="water">
@@ -197,6 +166,48 @@ require("config.php");
             }
 
           </script>
+
+          
+        </fieldset>
+
+          <div id="health-section">
+          <fieldset id="suggested-workout">
+        <legend>Workout</legend>
+            <h4 id="dayofWeek" class="muscle-group"></h4>
+        <h5>Estimated time:</h5>
+        <p>1 hour</p>
+        <a id="see-schedule" href="./weekly.html"> See on schedule </a>
+      </fieldset>
+
+    <script>
+        function printWorkout() {
+            const schedule = [
+                {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
+                {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
+                {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
+                {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
+                {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
+                {day: 'Sunday', exercise: 'Rest Day',workout: 'No workouts today!'}
+            ];
+
+            const today = new Date().toLocaleString('en-US', {weekday: 'long'});
+            const dayofWeek = document.getElementById('dayofWeek');
+            const workoutList = document.getElementById('workout');
+
+            const day = schedule.find((thisDay) => thisDay.day === today);
+
+            dayofWeek.textContent = `${day.exercise}`;
+
+        }
+
+        function toggleWorkout() {
+            const workoutList = document.getElementById('workout');
+            workoutList.style.display = (workoutList.style.display === 'none') ? 'block' : 'none';
+        }
+
+        document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
+        printWorkout();
+    </script>
           
           </div>
         </div>
