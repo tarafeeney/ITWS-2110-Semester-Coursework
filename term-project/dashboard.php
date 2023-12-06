@@ -112,7 +112,7 @@
             <h4 id="dayofWeek" class="muscle-group"></h4>
             <ul id="workout"></ul>
         <h5>Estimated time:</h5>
-        <p>45 minutes</p>
+        <p>1 hour</p>
         <a id="see-schedule" href="./weekly.html"> See on schedule </a>
       </fieldset>
 
@@ -137,7 +137,7 @@
 
             workouts = day.workout.split(', ').map(data => {
                 workout = document.createElement('li');
-                workout.classList.add("mystyle");
+                workout.classList.add("exercise");
                 workout.textContent = data;
                 return workout;
             });
@@ -160,7 +160,7 @@
           <h5>Water</h5>
           <div class="count">
             <button class="change-value" onclick="updateValue('water', -1)">-</button>
-            <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
+            <h6><span id="dash-counter-study"><?php echo $waterval; ?></span></h6>
             <button class="change-value" onclick="updateValue('water', 1)">+</button>  
           </div>
           <p id="water-goal">Goal: 8 cups</p>
@@ -170,7 +170,7 @@
           <h5>Sleep</h5>
           <div class="count">
             <button class="change-value" onclick="updateValue('sleep', -1)">-</button>
-            <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
+            <h6><span id="dash-counter-study"><?php echo $sleepval; ?></span></h6>
             <button class="change-value" onclick="updateValue('sleep', 1)">+</button>  
           </div>
           <p id="sleep-goal">Goal: 8 hours</p>
