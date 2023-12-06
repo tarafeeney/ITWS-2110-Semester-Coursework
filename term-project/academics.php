@@ -82,8 +82,8 @@
               // Output data of each row
               while($row = $result->fetch_assoc()) {
                 echo '<div class="row assignment">
-                <div class="col-sm-7"> <p>' . $row["assignmentName"] . '</p></div>
-                <div class="col-sm-5 done">
+                <div class="col-sm-9"> <p>' . $row["assignmentName"] . '</p></div>
+                <div class="col-sm-3 done">
                   <p>' . substr($row["assignmentDate"], 5) . '</p>
                 </div>
               </div>';
