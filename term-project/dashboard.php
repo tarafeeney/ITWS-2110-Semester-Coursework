@@ -148,8 +148,6 @@ require("config.php");
             dayofWeek.textContent = `${day.exercise}`;
 
         }
-
-        document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
         printWorkout();
     </script>
 
