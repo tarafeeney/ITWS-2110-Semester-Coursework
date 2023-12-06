@@ -84,7 +84,7 @@
                 echo '<div class="row assignment">
                 <div class="col-sm-7"> <p>' . $row["assignmentName"] . '</p></div>
                 <div class="col-sm-5 done">
-                  <p>' . substr($row["assignmentDate"], 4) . '</p>
+                  <p>' . substr($row["assignmentDate"], 5) . '</p>
                 </div>
               </div>';
               }
