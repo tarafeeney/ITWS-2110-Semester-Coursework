@@ -1,12 +1,19 @@
 function updatePHP(trackerType, val) {
-  $.ajax({
-    type: "POST",
-    url: "updatetracker.php",
-    data: {
-      tracker_type: trackerType,
-      change_value: val,
-    },
-  });
+  var xhr = new XMLHttpRequest();
+
+  // Replace 'connect.php' with the correct path to your server-side script
+  var url = "connect.php?tracker_type=" + trackerType + "&change_value=" + val;
+
+  xhr.open("POST", url, true);
+
+  xhr.onreadystatechange = function () {
+    if (xhr.readyState === 4 && xhr.status === 200) {
+      // Handle the response from the server (if needed)
+      console.log(xhr.responseText);
+    }
+  };
+
+  xhr.send();
 }
 
 function updateValue(type, val) {

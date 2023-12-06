@@ -116,9 +116,9 @@
         <section class="tracker" id="water">
           <h5>Water</h5>
           <div class='count'>
-              <button class="change-value" type="submit" onclick="updateValue('water', -1)">-</button>
+              <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('water', -1)">-</button>
             <h6><span id="counter-water"><?php echo $waterval; ?></span></h6>
-            <button class="change-value" type="submit" onclick="updateValue('water', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('water', 1)">-</button>
           </div>
           <p id="water-goal">Goal: 8 cups</p>
         </section>
