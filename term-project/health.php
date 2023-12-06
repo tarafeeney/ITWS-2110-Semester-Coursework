@@ -154,11 +154,10 @@
       </fieldset>
 
     <fieldset id="suggested-workout">
-        <legend>Today's Workout</legend>
+        <legend>Workout</legend>
         <section id="muscle-groups">
             <h4 id="dayofWeek" class="muscle-group"></h4>
-            <ul id="workout"></ul>
-        <h5>Estimated time:</h5>
+        <h6>Estimated time:</h6>
         <p>1 hour</p>
         <a id="see-schedule" href="./weekly.html"> Put on schedule </a>
       </fieldset>
@@ -171,7 +170,7 @@
                 {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
                 {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
                 {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
-                {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
+                {day: 'Saturday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
                 {day: 'Sunday', exercise: 'Rest Day',workout: 'No workouts today!'}
             ];
 
