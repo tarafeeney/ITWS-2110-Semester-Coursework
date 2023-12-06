@@ -121,7 +121,7 @@
           </div>
           <p id="water-goal">Goal: 8 cups</p>
         </section>
-
+<!-- 
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class='count'>
@@ -136,7 +136,7 @@
             <form>
           </div>
           <p id="sleep-goal">Goal: 8 hours</p>
-        </section>
+        </section> -->
 <!--
         <section class="tracker" id="study"> 
           <h5>Study</h5>

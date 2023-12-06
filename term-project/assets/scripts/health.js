@@ -1,25 +1,12 @@
 function updatePHP(trackerType, val) {
   // Data to be sent as JSON
-  var data = {
-    trackerType: trackerType,
-    changeValue: val,
-  };
-
-  fetch("updatetracker.php", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(data),
-  })
-    .then((response) => response.json())
-    .then((data) => {
-      // Handle the response from the server
-      console.log(data);
-    })
-    .catch((error) => {
-      console.error("Error:", error);
-    });
+  var xmlhttp = new XMLHttpRequest();
+  xmlhttp.open(
+    "GET",
+    "updatetracker.php?tracker_type=" + trackerType + "&change_value=" + val,
+    true
+  );
+  xmlhttp.send();
 }
 
 function updateValue(type, val) {
