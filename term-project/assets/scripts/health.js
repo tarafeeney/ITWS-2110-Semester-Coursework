@@ -1,10 +1,10 @@
-function updatePHP(trackerType, change) {
+function updatePHP(trackerType, val) {
   $.ajax({
     type: "POST",
     url: "updatetracker.php",
     data: {
       tracker_type: trackerType,
-      change_value: change,
+      change_value: val,
     },
   });
 }
@@ -12,7 +12,8 @@ function updatePHP(trackerType, change) {
 function updateValue(type, val) {
   var tracker = document.getElementById("counter-" + type);
   var current = tracker.innerHTML;
-  tracker.innerHTML = parseInt(current) + 1;
+  var newval = parseInt(current) + val;
+  tracker.innerHTML = newval;
 
-  updatePHP(type, val);
+  updatePHP(type, newval);
 }

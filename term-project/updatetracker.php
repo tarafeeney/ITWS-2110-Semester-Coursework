@@ -10,7 +10,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["tracker_type"]) && iss
 
     // Update tracker in the database
     
-    $sql = "UPDATE `health` SET `" . $trackerType . "` = `" . $trackerType . "` + " . $changeValue . " WHERE `user` = '" . $user . "';";
+    $sql = "UPDATE `health` SET `" . $trackerType . "` = `" . $changeValue . " WHERE `user` = '" . $user . "';";
     $conn->query($sql);
 
     header("Location: health.php");
