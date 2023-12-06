@@ -12,7 +12,7 @@ function updatePHP(trackerType, change) {
 function updateValue(type, val) {
   var tracker = document.getElementById("counter-" + type);
   var current = tracker.innerHTML;
-  tracker.innerHTML = current + 1;
+  tracker.innerHTML = parseInt(current) + 1;
 
   updatePHP(type, val);
 }
