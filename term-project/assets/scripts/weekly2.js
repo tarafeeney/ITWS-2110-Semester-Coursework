@@ -263,13 +263,17 @@ function addToCalendar() {
 }
 
 function convertToJson() {
+  var dayval = $("#day").text().trim();
+  var categoryval = $("#special-marker").text().trim();
+  var startTimeval = $("#start-time").text().trim();
+  var endTimeval = $("#end-time").text().trim();
   // Get form data
   var formData = {
     eventName: document.getElementById("name").value,
-    day: document.getElementById("day"),
-    category: document.getElementById("special-marker").value,
-    startTime: document.getElementById("start-time").value,
-    endTime: document.getElementById("end-time").value,
+    day: dayval,
+    category: categoryval,
+    startTime: startTimeval,
+    endTime: endTimeval,
   };
 
   // Convert to JSON
