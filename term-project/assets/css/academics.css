@@ -43,13 +43,11 @@ fieldset legend {
   border-radius: 10px;
 }
 
-.assignment p {
-  padding: 5px;
-  padding-top: 10px;
-  border-radius: 9px 0 0 8px;
+.assignment h6 {
+  font-size: 13px;
 }
 
-.done {
+.assignment p {
   background-color: rgb(82, 82, 82);
   border-radius: 0 8px 8px 0;
   font-size: 12px;
