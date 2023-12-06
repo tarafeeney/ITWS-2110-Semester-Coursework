@@ -176,7 +176,6 @@
 
             const today = new Date().toLocaleString('en-US', {weekday: 'long'});
             const dayofWeek = document.getElementById('dayofWeek');
-            const workoutList = document.getElementById('workout');
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
@@ -184,13 +183,6 @@
 
         }
 
-        function toggleWorkout() {
-            const workoutList = document.getElementById('workout');
-            workoutList.style.display = (workoutList.style.display === 'none') ? 'block' : 'none';
-        }
-
-        document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
-        printWorkout();
     </script>
 
 
