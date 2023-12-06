@@ -164,9 +164,9 @@ require("config.php");
             <section class="tracker" id="water">
             <h5>Water</h5>
             <div class="count">
-              <button class="change-value" onclick="updateValue('water', -1)">-</button>
+              <button class="change-value" onclick="updateDashValue('water', -1)">-</button>
               <h6><span id="dash-counter-study"><?php echo $waterval; ?></span></h6>
-              <button class="change-value" onclick="updateValue('water', 1)">+</button>  
+              <button class="change-value" onclick="updateDashValue('water', 1)">+</button>  
             </div>
             <p id="water-goal">Goal: 8 cups</p>
           </section>
@@ -174,15 +174,38 @@ require("config.php");
           <section class="tracker" id="sleep">
             <h5>Sleep</h5>
             <div class="count">
-              <button class="change-value" onclick="updateValue('sleep', -1)">-</button>
+              <button class="change-value" onclick="updateDashValue('sleep', -1)">-</button>
               <h6><span id="dash-counter-study"><?php echo $sleepval; ?></span></h6>
-              <button class="change-value" onclick="updateValue('sleep', 1)">+</button>  
+              <button class="change-value" onclick="updateDashValue('sleep', 1)">+</button>  
             </div>
             <p id="sleep-goal">Goal: 8 hours</p>
           </section>
 
           <button id="add-tracker" onclick="location.href = 'health.php';">See More</button>
           </fieldset>
+
+          <script>
+            function updatePHP(trackerType, val) {
+              // Data to be sent as JSON
+              var xmlhttp = new XMLHttpRequest();
+              xmlhttp.open(
+                "GET",
+                "updatetracker.php?tracker_type=" + trackerType + "&change_value=" + val,
+                true
+              );
+              xmlhttp.send();
+            }
+
+            function updateDashValue(type, val) {
+              var tracker = document.getElementById("dash-counter-" + type);
+              var current = tracker.innerHTML;
+              var newval = parseInt(current) + val;
+              tracker.innerHTML = newval;
+
+              updatePHP(type, newval);
+            }
+
+          </script>
           
           </div>
         </div>
@@ -194,7 +217,5 @@ require("config.php");
         Elizabeth Rice
       </p>
     </footer>
-
-    <script src="./assets/scripts/dashboard.js"></script>
   </body>
 </html>

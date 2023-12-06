@@ -9,7 +9,7 @@ function updatePHP(trackerType, val) {
   xmlhttp.send();
 }
 
-function updateValue(type, val) {
+function updateDashValue(type, val) {
   var tracker = document.getElementById("dash-counter-" + type);
   var current = tracker.innerHTML;
   var newval = parseInt(current) + val;
