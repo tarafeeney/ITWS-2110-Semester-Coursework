@@ -2,7 +2,6 @@
   require("config.php");
   session_start();
   $user = $_SESSION["username"];
-  $sql = 
 ?>
 
 <!DOCTYPE html>
