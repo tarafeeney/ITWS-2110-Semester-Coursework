@@ -6,7 +6,7 @@ $user = $_SESSION['username'];
 // Process form data
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["tracker_type"]) && isset($_POST["change_value"])) {
     $trackerType = $_POST["tracker_type"];
-    $changeValue = $_POST["change_value"];
+    $changeValue = (int)$_POST["change_value"];
 
     // Update tracker in the database
     
@@ -18,5 +18,4 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["tracker_type"]) && iss
 }
 
 $conn->close();
-
 ?>

@@ -126,22 +126,23 @@
 
       </div>
 
-      <fieldset id="widget1"> <!-- New fieldset for Widget 1 -->
+      <!-- <fieldset id="widget1"> 
         <legend>Study Music Suggestions</legend>
         <div class="widgets-container">
             <div class="widget1">
                 <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8NTLI2TtZa6?utm_source=generator" width="100%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
             </div>
-        </div>
+        </div> -->
+        
       </fieldset>
-      <!-- <fieldset id="widget2"> 
+      <fieldset id="widget2"> 
         <legend>Study Music Suggestions</legend>
         <div class="widgets-container">
             <div class="widget2">
                 <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX2XFkp2ZtYHj?utm_source=generator" width="100%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>        
             </div>
         </div>
-      </fieldset> -->
+      </fieldset>
     </div>
 
     <footer>

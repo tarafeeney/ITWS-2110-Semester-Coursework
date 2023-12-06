@@ -106,7 +106,6 @@ $(document)
       $(".day").each(function (w, week) {
         if ($(week).hasClass(day.substring(0, 3).toLowerCase())) {
           if ($(week).parent().children(".time").text() == ending_time) {
-            console.log("ending time found");
             if (special != "Special Category") {
               $(".temp-schedule")
                 .addClass(special.toLowerCase())
@@ -119,25 +118,12 @@ $(document)
             }
             return false;
           } else {
-            if (
-              !$(week).hasClass("general-schedule") &&
-              !$(week).hasClass("sleep") &&
-              !$(week).hasClass("eat") && !$(week).hasClass("class") && !$(week).hasClass("studying") && !$(week).hasClass("exercise") && !$(week).hasClass("extracurricular")
-            ) {
-              if ($(week).parent().children(".time").text() == starting_time) {
-                $(week).text(name);
-                time_begun = true;
-                $(week).addClass("temp-schedule");
-              } else if (time_begun) {
-                $(week).addClass("temp-schedule");
-              }
-            } else {
-              alert(
-                "There is a schedule conflict. Cannot schedule " + name + "."
-              );
-              $(".temp-schedule").text("");
-              $(".temp-schedule").removeClass("temp-schedule");
-              return false;
+            if ($(week).parent().children(".time").text() == starting_time) {
+              $(week).text(name);
+              time_begun = true;
+              $(week).addClass("temp-schedule");
+            } else if (time_begun) {
+              $(week).addClass("temp-schedule");
             }
           }
         }
@@ -186,7 +172,11 @@ $(document)
               if (
                 !$(week).hasClass("general-schedule") &&
                 !$(week).hasClass("sleep") &&
-                !$(week).hasClass("eat") && !$(week).hasClass("class") && !$(week).hasClass("studying") && !$(week).hasClass("exercise") && !$(week).hasClass("extracurricular")
+                !$(week).hasClass("eat") &&
+                !$(week).hasClass("class") &&
+                !$(week).hasClass("studying") &&
+                !$(week).hasClass("exercise") &&
+                !$(week).hasClass("extracurricular")
               ) {
                 if (i == 0) {
                   $(week).text(name);
@@ -228,3 +218,37 @@ $(document).on("click", "#clear", function () {
   $(".sleep").text("");
   $(".sleep").removeClass("sleep");
 });
+
+function addEvent() {
+  // Get form data
+  var name = document.getElementById("name").value;
+  var day = document.getElementById("day").value;
+  var start = document.getElementById("start-time").value;
+  var end = document.getElementById("end-time").value;
+  var category = document.getElementById("special-marker").value;
+
+  // Create FormData object
+  var formData = new FormData();
+  formData.append("name", name);
+  formData.append("day", day);
+  formData.append("start-time", start);
+  formData.append("end-time", end);
+  formData.append("special-marker", category);
+
+  // Make AJAX request
+  var xhr = new XMLHttpRequest();
+  xhr.open("POST", "save-event.php", true);
+
+  // Set up callback function
+  xhr.onload = function () {
+    if (xhr.status == 200) {
+      // Handle the response from the server
+      alert(xhr.responseText);
+    } else {
+      alert("Error: " + xhr.status);
+    }
+  };
+
+  // Send the FormData
+  xhr.send(formData);
+}

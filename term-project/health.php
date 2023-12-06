@@ -115,19 +115,13 @@
         <section class="tracker" id="water">
           <h5>Water</h5>
           <div class='count'>
-            <form method="POST" action="updatetracker.php">
-              <input type="hidden" name="tracker_type" value="water">
-              <button class="change-value" type="submit" name="change_value" value="-1">-</button>
-            <form>
+              <button class="change-value" type="submit" onclick="updateValue('water', -1)">-</button>
             <h6><span id="counter-water"><?php echo $waterval; ?></span></h6>
-            <form method="POST" action="updatetracker.php">
-              <input type="hidden" name="tracker_type" value="water">
-              <button class="change-value" type="submit" name="change_value" value="1">+</button>
-            <form>
+            <button class="change-value" type="submit" onclick="updateValue('water', 1)">-</button>
           </div>
           <p id="water-goal">Goal: 8 cups</p>
-
         </section>
+
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class='count'>
