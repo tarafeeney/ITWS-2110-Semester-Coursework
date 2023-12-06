@@ -2,9 +2,8 @@
   require("config.php");
   session_start();
   $user = $_SESSION["username"];
+  $sql = 
 ?>
-
-
 
 <!DOCTYPE html>
 <html lang="en">
@@ -974,6 +973,7 @@
               class="btn btn-primary"
               id="save"
               data-bs-dismiss="modal"
+              onclick="convertToJson()"
             >
               Save changes
             </button>

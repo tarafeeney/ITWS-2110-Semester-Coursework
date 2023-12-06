@@ -1,93 +1,3 @@
-// $(document).on("click", ".dropdown-item", function () {
-//   $(this).parents(".dropdown").find(".btn").html($(this).text());
-// });
-// $(document).on("click", ".time-select", function () {
-//   console.log("selecting a time");
-//   var ending_time = 0;
-//   var starting_time = 0;
-//   if ($(this).attr("id") === "end-time") {
-//     console.log("selecting a starting time");
-//     //Make it so you can't schedule an ending time before a starting time
-//     if (!$("#start-time").html().includes("Start Time")) {
-//       console.log(
-//         "starting time has already been selected: " + $("#start-time").text()
-//       );
-//       if ($("#start-time").html().includes("pm")) {
-//         starting_time = Number($("#start-time").text().replace(":00pm", ""));
-//         starting_time += 12;
-//       } else if ($("#start-time").html().includes("12:00am")) {
-//         starting_time = Number($("#start-time").text().replace(":00am", ""));
-//         starting_time += 12;
-//       } else {
-//         starting_time = Number($("#start-time").text().replace(":00am", ""));
-//       }
-//       $(".end-item").each(function (t, time) {
-//         if (
-//           $("#start-time").html().includes("pm") &&
-//           ($(time).html().includes("am") || $(time).html().includes("12:00pm"))
-//         ) {
-//           $(time).hide();
-//         } else {
-//           $(time).show();
-//           if ($(time).html().includes("pm")) {
-//             ending_time = Number($(time).text().replace(":00pm", ""));
-//             ending_time += 12;
-//           } else if ($(time).html().includes("12:00am")) {
-//             ending_time = Number($(time).text().replace(":00am", ""));
-//             ending_time += 12;
-//           } else {
-//             ending_time = Number($(time).text().replace(":00am", ""));
-//           }
-//           if (ending_time <= starting_time) {
-//             $(time).hide();
-//           } else {
-//             $(time).show();
-//           }
-//         }
-//       });
-//     }
-//     //Make it so you can't schedule a starting time after an ending time
-//     if (!$("#end-time").html().includes("End Time")) {
-//       console.log(
-//         "ending time has already been selected: " + $("#end-time").text()
-//       );
-//       if ($("#end-time").html().includes("pm")) {
-//         ending_time = Number($("#end-time").text().replace(":00pm", ""));
-//         ending_time += 12;
-//       } else if ($("#end-time").html().includes("12:00am")) {
-//         ending_time = Number($("#end-time").text().replace(":00am", ""));
-//         ending_time += 12;
-//       } else {
-//         ending_time = Number($("#end-time").text().replace(":00am", ""));
-//       }
-//       $(".start-item").each(function (t, time) {
-//         if (
-//           $("#end-time").html().includes("am") &&
-//           ($(time).html().includes("pm") || $(time).html().includes("12:00am"))
-//         ) {
-//           $(time).hide();
-//         } else {
-//           $(time).show();
-//           if ($(time).html().includes("pm")) {
-//             starting_time = Number($(time).text().replace(":00pm", ""));
-//             starting_time += 12;
-//           } else if ($(time).html().includes("12:00am")) {
-//             starting_time = Number($(time).text().replace(":00am", ""));
-//             starting_time += 12;
-//           } else {
-//             starting_time = Number($(time).text().replace(":00am", ""));
-//           }
-//           if (starting_time >= ending_time) {
-//             $(time).hide();
-//           } else {
-//             $(time).show();
-//           }
-//         }
-//       });
-//     }
-//   }
-// });
-
 $(document)
   .off("click", "#save")
   .on("click", "#save", function () {
@@ -219,36 +129,151 @@ $(document).on("click", "#clear", function () {
   $(".sleep").removeClass("sleep");
 });
 
-function addEvent() {
+function addToCalendar() {
+  $(document)
+    .off("click", "#save")
+    .on("click", "#save", function () {
+      var name = $("#name").val().trim();
+      var day = $("#day").text().trim();
+      var starting_time = $("#start-time").text().trim();
+      var ending_time = $("#end-time").text().trim();
+      var flexible = $("#flexible").is(":checked");
+      var special = $("#special-marker").text().trim();
+
+      var time_begun = false;
+      if (!flexible) {
+        if (day == "Day") {
+          alert("No day given on rigid event " + name + ".");
+        }
+        $(".day").each(function (w, week) {
+          if ($(week).hasClass(day.substring(0, 3).toLowerCase())) {
+            if ($(week).parent().children(".time").text() == ending_time) {
+              if (special != "Special Category") {
+                $(".temp-schedule")
+                  .addClass(special.toLowerCase())
+                  .removeClass("temp-schedule");
+                //Special classes: Class, Extracurricular, Exercise, Studying, Eating, Sleeping
+              } else {
+                $(".temp-schedule")
+                  .addClass("general-schedule")
+                  .removeClass("temp-schedule");
+              }
+              return false;
+            } else {
+              if ($(week).parent().children(".time").text() == starting_time) {
+                $(week).text(name);
+                time_begun = true;
+                $(week).addClass("temp-schedule");
+              } else if (time_begun) {
+                $(week).addClass("temp-schedule");
+              }
+            }
+          }
+        });
+      } else {
+        var begin = 0;
+        var end = 0;
+        if (starting_time.includes("pm")) {
+          begin = Number(starting_time.replace(":00pm", ""));
+          begin += 12;
+        } else if (starting_time.includes("12:00am")) {
+          begin = Number(starting_time.replace(":00am", ""));
+          begin += 12;
+        } else {
+          begin = Number(starting_time.replace(":00am", ""));
+        }
+        if (ending_time.includes("pm")) {
+          end = Number(ending_time.replace(":00pm", ""));
+          end += 12;
+        } else if (ending_time.includes("12:00am")) {
+          end = Number(ending_time.replace(":00am", ""));
+          end += 12;
+        } else {
+          end = Number(ending_time.replace(":00am", ""));
+        }
+        var duration = end - begin;
+        time_begun = false;
+
+        if (day != "Day") {
+          var i = 0;
+          $(".day").each(function (w, week) {
+            if ($(week).hasClass(day.substring(0, 3).toLowerCase())) {
+              if (i == duration) {
+                if (special != "Special Category") {
+                  $(".temp-schedule")
+                    .addClass(special.toLowerCase())
+                    .removeClass("temp-schedule");
+                  //Special classes: Class, Extracurricular, Exercise, Studying
+                } else {
+                  $(".temp-schedule")
+                    .addClass("general-schedule")
+                    .removeClass("temp-schedule");
+                }
+                return false;
+              } else {
+                if (
+                  !$(week).hasClass("general-schedule") &&
+                  !$(week).hasClass("sleep") &&
+                  !$(week).hasClass("eat") &&
+                  !$(week).hasClass("class") &&
+                  !$(week).hasClass("studying") &&
+                  !$(week).hasClass("exercise") &&
+                  !$(week).hasClass("extracurricular")
+                ) {
+                  if (i == 0) {
+                    $(week).text(name);
+                    time_begun = true;
+                    $(week).addClass("temp-schedule");
+                    i++;
+                  } else if (time_begun && i < duration) {
+                    $(week).addClass("temp-schedule");
+                    i++;
+                  }
+                } else {
+                  $(".temp-schedule").text("");
+                  $(".temp-schedule").removeClass("temp-schedule");
+                  i = 0;
+                }
+              }
+            }
+          });
+          if (i == 0) {
+            alert(
+              "Cannot schedule flexible event " +
+                name +
+                " on " +
+                day +
+                " due to there not being enough time."
+            );
+          }
+        } else {
+          alert("No day given on rigid event " + name + ".");
+        }
+      }
+    });
+
+  $(document).on("click", "#clear", function () {
+    $(".general-schedule").text("");
+    $(".general-schedule").removeClass("general-schedule");
+    $(".eat").text("");
+    $(".eat").removeClass("eat");
+    $(".sleep").text("");
+    $(".sleep").removeClass("sleep");
+  });
+}
+
+function convertToJson() {
   // Get form data
-  var name = document.getElementById("name").value;
-  var day = document.getElementById("day").value;
-  var start = document.getElementById("start-time").value;
-  var end = document.getElementById("end-time").value;
-  var category = document.getElementById("special-marker").value;
-
-  // Create FormData object
-  var formData = new FormData();
-  formData.append("name", name);
-  formData.append("day", day);
-  formData.append("start-time", start);
-  formData.append("end-time", end);
-  formData.append("special-marker", category);
-
-  // Make AJAX request
-  var xhr = new XMLHttpRequest();
-  xhr.open("POST", "save-event.php", true);
-
-  // Set up callback function
-  xhr.onload = function () {
-    if (xhr.status == 200) {
-      // Handle the response from the server
-      alert(xhr.responseText);
-    } else {
-      alert("Error: " + xhr.status);
-    }
+  var formData = {
+    eventName: document.getElementById("name").value,
+    day: document.getElementById("day"),
+    category: document.getElementById("special-marker").value,
+    startTime: document.getElementById("start-time").value,
+    endTime: document.getElementById("end-time").value,
   };
 
-  // Send the FormData
-  xhr.send(formData);
+  // Convert to JSON
+  var jsonData = JSON.stringify(formData);
+  console.log(jsonData);
+  // STORE BACK IN DB HERE
 }
