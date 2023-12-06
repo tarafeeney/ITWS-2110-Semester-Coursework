@@ -1,4 +1,5 @@
 <?php
+require("config.php");
   //php to start session for user after login
   session_start();
 
