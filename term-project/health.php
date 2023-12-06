@@ -87,6 +87,7 @@
       integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
       crossorigin="anonymous"
     ></script>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI/tZ1ZkO7pFb4HNb8u6zijcP5l9+8FkgeNkGTimeSOb9dj +h4TVSM9a2GQRbF" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/health.css" />
   </head>
