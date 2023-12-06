@@ -96,6 +96,7 @@
         ?>
       </fieldset>
 
+      <!-- PULL FROM CALENDAR TABLE -->
       <fieldset id="classes">
         <legend>Classes</legend>
         <div class="colClass1 class">
