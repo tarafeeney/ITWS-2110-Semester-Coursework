@@ -154,7 +154,7 @@
       </fieldset>
 
     <fieldset id="suggested-workout">
-        <legend>Workout</legend>
+        <legend>Today's Workout</legend>
         <section id="muscle-groups">
             <h4 id="dayofWeek" class="muscle-group"></h4>
             <ul id="workout"></ul>
@@ -171,7 +171,7 @@
                 {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
                 {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
                 {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
-                {day: 'Saturday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
+                {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
                 {day: 'Sunday', exercise: 'Rest Day',workout: 'No workouts today!'}
             ];
 
@@ -182,6 +182,14 @@
             const day = schedule.find((thisDay) => thisDay.day === today);
 
             dayofWeek.textContent = `${day.exercise}`;
+
+            workouts = day.workout.split(', ').map(data => {
+                workout = document.createElement('li');
+                workout.classList.add("exercise");
+                workout.textContent = data;
+                return workout;
+            });
+            workouts.forEach(data => workoutList.appendChild(data));
 
         }
 
