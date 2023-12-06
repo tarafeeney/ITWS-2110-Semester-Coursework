@@ -46,26 +46,6 @@
       <h2>Let's see what's coming up.</h2>
     </div>
 
-    <fieldset id="classes">
-        <legend>Classes</legend>
-        <div class="colClass1">
-          <h6>Intro to Biology</h6>
-          <p>M/Th 2:00-3:50</p>
-        </div>
-        <div class="colClass2">
-          <h6>Comp Organization</h6>
-          <p>T/F 8:00-9:50</p>
-        </div>
-        <div class="colClass3">
-          <h6>Foundations of CS</h6>
-          <p>T/F 10:00-11:50</p>
-        </div>
-        <div class="colClass4">
-          <h6>Web Sys Development</h6>
-          <p>T/F 2:00-3:50</p>
-        </div>
-      </fieldset>
-
     <div id="page-content">
       <fieldset id="assignments">
         <legend>Upcoming Assignments</legend>
@@ -124,7 +104,25 @@
       </fieldset>
 
     </div>
-
+    <fieldset id="classes">
+        <legend>Classes</legend>
+        <div class="colClass1">
+          <h6>Intro to Biology</h6>
+          <p>M/Th 2:00-3:50</p>
+        </div>
+        <div class="colClass2">
+          <h6>Comp Organization</h6>
+          <p>T/F 8:00-9:50</p>
+        </div>
+        <div class="colClass3">
+          <h6>Foundations of CS</h6>
+          <p>T/F 10:00-11:50</p>
+        </div>
+        <div class="colClass4">
+          <h6>Web Sys Development</h6>
+          <p>T/F 2:00-3:50</p>
+        </div>
+      </fieldset>
     <div>
 
       <fieldset id="widget1"> <!-- New fieldset for Widget 1 -->
