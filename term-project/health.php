@@ -208,11 +208,11 @@
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
-            dayofWeek.textContent = `${today}: ${day.exercise}`;
+            dayofWeek.textContent = `${day.exercise}`;
 
             workouts = day.workout.split(', ').map(data => {
                 workout = document.createElement('li');
-                workout.classList.add("mystyle");
+                workout.classList.add("exercise");
                 workout.textContent = data;
                 return workout;
             });
