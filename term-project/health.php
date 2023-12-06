@@ -117,7 +117,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('water', -1)">-</button>
             <h6><span id="counter-water"><?php echo $waterval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('water', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('water', 1)">+</button>
           </div>
           <p id="water-goal">Goal: 8 cups</p>
         </section>
@@ -127,7 +127,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('sleep', -1)">-</button>
             <h6><span id="counter-sleep"><?php echo $sleepval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('sleep', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('sleep', 1)">+</button>
           </div>
           <p id="sleep-goal">Goal: 8 hours</p>
         </section>
@@ -137,7 +137,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('study', -1)">-</button>
             <h6><span id="counter-study"><?php echo $studyval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('study', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('study', 1)">+</button>
           </div>
           <p id="study-goal">Goal: 2 hours</p>
         </section>
@@ -147,7 +147,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('exercise', -1)">-</button>
             <h6><span id="counter-exercise"><?php echo $exerciseval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('exercise', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('exercise', 1)">+</button>
           </div>
           <p id="exercise-goal">Goal: 1 hour</p>
         </section>
@@ -210,7 +210,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('fruit', -1)">-</button>
             <h6><span id="counter-fruit"><?php echo $fruitval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('fruit', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('fruit', 1)">+</button>
           </div>
           <p id="fruit-goal">Goal: 2 cups</p>
         </section>
@@ -220,7 +220,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('vegetables', -1)">-</button>
             <h6><span id="counter-vegetables"><?php echo $vegval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('vegetables', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('vegetables', 1)">+</button>
           </div>
           <p id="vegetables-goal">Goal: 2.5 cups</p>
         </section>
@@ -230,7 +230,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('grain', -1)">-</button>
             <h6><span id="counter-grain"><?php echo $grainval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('grain', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('grain', 1)">+</button>
           </div>
           <p id="grain-goal">Goal: 6 ounces</p>
         </section>
@@ -240,7 +240,7 @@
           <div class='count'>
               <button class="change-value" type="submit" name="tracker-type" onclick="updateValue('protein', -1)">-</button>
             <h6><span id="counter-protein"><?php echo $proteinval; ?></span></h6>
-            <button class="change-value" type="submit" name="change-value" onclick="updateValue('protein', 1)">-</button>
+            <button class="change-value" type="submit" name="change-value" onclick="updateValue('protein', 1)">+</button>
           </div>
           <p id="protein-goal">Goal: 6 ounces</p>
         </section>
