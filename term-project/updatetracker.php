@@ -3,18 +3,12 @@ require('config.php');
 session_start();
 $user = $_SESSION['username'];
 
-$data = json_decode(file_get_contents('php://input'), true);
+$trackerType = $_GET["tracker_type"];
+$changeValue = $_GET["change_value"];
 
-// Check if data is received
-if ($data) {
-    // Extract data
-    $trackerType = $data['trackerType'];
-    $changeValue = $data['changeValue'];
-    
-    $sql = "UPDATE `health` SET `" . $trackerType . "` = `" . $changeValue . " WHERE `user` = '" . $user . "';";
-    $conn->query($sql);
+$sql = "UPDATE `health` SET `" . $trackerType . "` = `" . $changeValue . " WHERE `user` = '" . $user . "';";
+$conn->query($sql);
 
-}
 
 $conn->close();
 ?>
