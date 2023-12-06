@@ -159,9 +159,9 @@
           <section class="tracker" id="water">
           <h5>Water</h5>
           <div class="count">
-            <button class="change-value" onclick="changeValue('water', -1)">-</button>
+            <button class="change-value" onclick="updateValue('water', -1)">-</button>
             <h6><span id="counter-study"><?php echo $waterval; ?></span></h6>
-            <button class="change-value" onclick="changeValue('water', 1)">+</button>  
+            <button class="change-value" onclick="updateValue('water', 1)">+</button>  
           </div>
           <p id="water-goal">Goal: 8 cups</p>
         </section>
@@ -169,9 +169,9 @@
         <section class="tracker" id="sleep">
           <h5>Sleep</h5>
           <div class="count">
-            <button class="change-value" onclick="changeValue('sleep', -1)">-</button>
+            <button class="change-value" onclick="updateValue('sleep', -1)">-</button>
             <h6><span id="counter-study"><?php echo $sleepval; ?></span></h6>
-            <button class="change-value" onclick="changeValue('sleep', 1)">+</button>  
+            <button class="change-value" onclick="updateValue('sleep', 1)">+</button>  
           </div>
           <p id="sleep-goal">Goal: 8 hours</p>
         </section>

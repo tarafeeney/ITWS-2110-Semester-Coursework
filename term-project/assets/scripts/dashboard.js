@@ -1,61 +1,19 @@
-document
-  .getElementById("increase-value-water")
-  .addEventListener("click", increaseWater);
-document
-  .getElementById("decrease-value-water")
-  .addEventListener("click", decreaseWater);
-
-var counterWater = document.getElementById("counter-water");
-var water = 0;
-
-function increaseWater() {
-  water++;
-  counterWater.textContent = water;
+function updatePHP(trackerType, val) {
+  // Data to be sent as JSON
+  var xmlhttp = new XMLHttpRequest();
+  xmlhttp.open(
+    "GET",
+    "updatetracker.php?tracker_type=" + trackerType + "&change_value=" + val,
+    true
+  );
+  xmlhttp.send();
 }
 
-function decreaseWater() {
-  water--;
-  counterWater.textContent = water;
-}
+function updateValue(type, val) {
+  var tracker = document.getElementById("counter-" + type);
+  var current = tracker.innerHTML;
+  var newval = parseInt(current) + val;
+  tracker.innerHTML = newval;
 
-//sleep
-
-document
-  .getElementById("increase-value-sleep")
-  .addEventListener("click", increaseSleep);
-document
-  .getElementById("decrease-value-sleep")
-  .addEventListener("click", decreaseSleep);
-
-var counterSleep = document.getElementById("counter-sleep");
-var sleep = 0;
-
-function increaseSleep() {
-  sleep++;
-  counterSleep.textContent = sleep;
-}
-
-function decreaseSleep() {
-  sleep--;
-  counterSleep.textContent = sleep;
-}
-
-function changeValue(trackerType, change) {
-  $.ajax({
-    type: "POST",
-    url: "update_tracker.php",
-    data: {
-      tracker_type: trackerType,
-      change_value: change,
-    },
-    success: function (response) {
-      console.log(response);
-      // Update the displayed value
-      if (trackerType === "water") {
-        $("#counter-water").text(response);
-      } else if (trackerType === "sleep") {
-        $("#counter-sleep").text(response);
-      }
-    },
-  });
+  updatePHP(type, newval);
 }
