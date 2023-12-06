@@ -44,7 +44,8 @@ fieldset legend {
 }
 
 .assignment h6 {
-  font-size: 13px;
+  padding: 5px;
+  font-size: 14px;
 }
 
 .assignment p {
