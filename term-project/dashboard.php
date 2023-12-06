@@ -141,7 +141,6 @@ require("config.php");
 
             const today = new Date().toLocaleString('en-US', {weekday: 'long'});
             const dayofWeek = document.getElementById('dayofWeek');
-            const workoutList = document.getElementById('workout');
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
