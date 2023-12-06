@@ -37,6 +37,20 @@ fieldset legend {
   border: none;
 }
 
+.clock {
+  margin-left: 25%;
+}
+
+#study {
+  width: 40%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#assignments {
+  width: 30%;
+}
+
 .assignment {
   background-color: rgb(82, 82, 82);
   margin: 5px;
@@ -56,6 +70,20 @@ fieldset legend {
   padding: 5px;
 }
 
+button #add-assignment {
+  background-color: #e57124;
+  padding: 5px 20px;
+  color: var(--offWhite);
+  border-radius: 10px;
+  margin-left: 25%;
+  margin-bottom: 20px;
+}
+
+#classes {
+  text-align: center;
+  width: 25%;
+}
+
 .class {
   background-color: rgb(82, 82, 82);
   border-radius: 8px;
@@ -71,57 +99,15 @@ fieldset legend {
   margin-bottom: 0px;
 }
 
-.clock {
-  margin-left: 25%;
-}
-
-#study {
-  width: 40%;
-  display: flex;
-  flex-wrap: wrap;
-}
-
-#assignments {
-  width: 30%;
-}
-
-#classes {
-  text-align: center;
-  width: 25%;
-}
-
-.best {
-  margin-top: 20px;
-}
-
-#widget1 {
-  margin-left: 50px;
-  margin-right: 50px;
-}
-
+#widget1,
 #widget2 {
   margin-left: 50px;
   margin-right: 50px;
 }
 
-.btn {
-  color: white;
-  background-color: #e57124;
-  border: darkgrey;
-}
-
-#logout {
+li #logout {
   background-color: var(--orange);
   color: var(--offWhite);
   border-radius: 10px;
   padding: 5px 10px;
-}
-
-button #add-assignment {
-  background-color: #e57124;
-  padding: 5px 20px;
-  color: var(--offWhite);
-  border-radius: 10px;
-  margin-left: 25%;
-  margin-bottom: 20px;
 }

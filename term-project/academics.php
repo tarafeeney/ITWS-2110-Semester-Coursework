@@ -119,7 +119,7 @@
       <fieldset id="study">
         <legend>Clock</legend>
         <div class="col class">
-          <iframe class="clock" src="https://free.timeanddate.com/clock/i952nvgk/n12/szw310/szh310/hoc292929/hbw3/hfce57124/cf100/hgr0/fas14/fac292929/fdi70/mqcfff/mql10/mqw2/mqd96/mhcfff/mhl15/mhw2/mhd96/mmcfff/mml8/hhcbbb/hmcddd/hsceee" frameborder="0" width="100%" height="310px" margin-left="0px"></iframe>
+          <iframe class="clock" src="https://free.timeanddate.com/clock/i952nvgk/n12/szw310/szh310/hoc292929/hbw3/hfce57124/cf100/hgr0/fas14/fac292929/fdi70/mqcfff/mql10/mqw2/mqd96/mhcfff/mhl15/mhw2/mhd96/mmcfff/mml8/hhcbbb/hmcddd/hsceee" frameborder="0" width="100%" height="310px"></iframe>
         </div>
       </fieldset>
 
