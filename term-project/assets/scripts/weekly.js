@@ -232,10 +232,10 @@ function convertToJson(previous) {
   console.log("jsonData:");
   console.log(jsonData);
 
-  console.log("existing.events:");
-  console.log(existingJsonObject.events);
+  console.log("existing:");
+  console.log(existingJsonObject);
 
-  existingJsonObject.events.push(jsonData);
+  existingJsonObject.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
 
   console.log("combined");
