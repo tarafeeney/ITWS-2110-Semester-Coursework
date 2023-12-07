@@ -38,7 +38,7 @@ function load_today(events) {
   var today_day = new Date().getDay();
   var sortedEvents = [];
   var counter = 0;
-  parsed.events.forEach((event) => {
+  events.events.forEach((event) => {
     if (event.day == today_day) var newdisplay = [0, 0, 0];
     var start = event.startTime;
     newdisplay[0] = event.name;
