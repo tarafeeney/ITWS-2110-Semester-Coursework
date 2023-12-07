@@ -267,28 +267,20 @@ function convertToJson(previous) {
   if (previous != "") {
     existingJsonObject = JSON.parse(previous);
   }
-
+  var nameval = document.getElementById("name").value;
   var dayval = $("#day").text().trim();
   var categoryval = $("#special-marker").text().trim();
   var startTimeval = $("#start-time").text().trim();
   var endTimeval = $("#end-time").text().trim();
-  // Get form data
-  var formData = {
-    eventName: document.getElementById("name").value,
+
+  var jsonData = JSON.stringify({
+    name: nameval,
     day: dayval,
     category: categoryval,
     startTime: startTimeval,
     endTime: endTimeval,
-  };
+  });
 
-  formData = JSON.parse(formData);
-
-  // Convert to JSON
-  var combined = {
-    ...existingJsonObject,
-    ...formData,
-  };
-
-  console.log(combined);
+  console.log(jsonData);
   // STORE BACK IN DB HERE
 }
