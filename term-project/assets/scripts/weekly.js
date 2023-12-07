@@ -214,8 +214,9 @@ $(document).on("click", "#clear", function () {
 function convertToJson(previous) {
   console.log("previous");
   console.log(previous);
-  var existingJsonObject = JSON.stringify(previous);
-  existingJsonObject = JSON.parse(previous);
+
+  var existingJsonObject = JSON.stringify(previous[0][1]);
+  existingJsonObject = JSON.parse(existingJsonObject);
 
   var nameval = document.getElementById("name").value;
   var dayval = $("#day").text().trim();
