@@ -9,8 +9,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $pass = $_POST['register_password'];
 
     ### ADD USERNAME DUPLICATION ERROR CHECKING HERE ###
-
-    $sql = "INSERT INTO loginTable (user, pass) VALUES ('$user', '$pass');";
+    $hash = password_hash($userPassword, PASSWORD_DEFAULT);
+    $sql = "INSERT INTO loginTable (user, pass, hash) VALUES ('$user', '$pass','$hash');";
 
     if ($conn->query($sql) === TRUE) {
         # inititilize trackers to 0 upon new user registration
@@ -21,6 +21,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     } else {
         echo "Error: " . $sql . "<br>" . $conn->error;
     }
+
 
     $conn->close();
 }
