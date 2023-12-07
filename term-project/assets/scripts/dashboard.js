@@ -77,13 +77,13 @@ function load_today(events) {
     // Create <li> element for startTime
     const startTimeLi = document.createElement("li");
     startTimeLi.classList.add("list-group-item", "time");
-    startTimeLi.textContent = event[1]; // Assuming event[1] is the startTime
+    startTimeLi.textContent = event[1].substring(0, event[1].length - 2); // Assuming event[1] is the startTime
     ulElement.appendChild(startTimeLi);
 
     // Create <li> element for Name
     const nameLi = document.createElement("li");
     nameLi.classList.add("list-group-item", "event");
-    nameLi.textContent = event[0].substring(event[0].length - 2); // Assuming event[0] is the Name
+    nameLi.textContent = event[0]; // Assuming event[0] is the Name
     ulElement.appendChild(nameLi);
 
     // Append the <ul> element to the glanceEventsDiv
