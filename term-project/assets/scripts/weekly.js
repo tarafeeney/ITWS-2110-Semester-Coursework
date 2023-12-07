@@ -212,7 +212,8 @@ $(document).on("click", "#clear", function () {
 });
 
 function convertToJson(previous) {
-  console.log("previous " + previous);
+  console.log(previous);
+  console.log(previous);
 
   var existingJsonObject = JSON.parse(previous);
 
@@ -233,22 +234,21 @@ function convertToJson(previous) {
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
 
-  console.log("combined " + combined);
+  // console.log("combined " + combined);
   // STORE BACK IN DB HERE
 }
 
 $(document).ready(function () {
-  // Attach a click event handler to the "Save" button
-  $("#save").on("submit", function () {
-    // When the button is clicked, execute the code inside this block
+  $("#save").on("click", function () {
     $.ajax({
       url: "getevents.php",
       type: "POST",
       dataType: "json", // Expect JSON response
       success: function (response) {
         var events = response.events;
+        console.log("events");
         console.log(events);
-        convertToJson("events " + events);
+        convertToJson(events);
       },
       error: function (xhr, status, error) {
         console.error(xhr.responseText);
