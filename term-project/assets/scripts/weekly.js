@@ -213,38 +213,27 @@ $(document).on("click", "#clear", function () {
 
 function convertToJson(previous) {
   var jsonevents = previous[0].events.toString();
-  var existingevents = JSON.stringify(jsonevents);
-
   var existingJsonObject = JSON.parse(jsonevents);
 
-  console.log("existing object");
-  console.log(existingJsonObject);
+  var nameval = document.getElementById("name").value;
+  var dayval = $("#day").text().trim();
+  var categoryval = $("#special-marker").text().trim();
+  var startTimeval = $("#start-time").text().trim();
+  var endTimeval = $("#end-time").text().trim();
 
-  // var nameval = document.getElementById("name").value;
-  // var dayval = $("#day").text().trim();
-  // var categoryval = $("#special-marker").text().trim();
-  // var startTimeval = $("#start-time").text().trim();
-  // var endTimeval = $("#end-time").text().trim();
+  var jsonData = JSON.stringify({
+    name: nameval,
+    day: dayval,
+    category: categoryval,
+    startTime: startTimeval,
+    endTime: endTimeval,
+  });
 
-  // var jsonData = JSON.stringify({
-  //   name: nameval,
-  //   day: dayval,
-  //   category: categoryval,
-  //   startTime: startTimeval,
-  //   endTime: endTimeval,
-  // });
+  existingJsonObject.push(jsonData);
+  var combined = JSON.stringify(existingJsonObject);
 
-  // console.log("jsonData:");
-  // console.log(jsonData);
-
-  // console.log("existing:");
-  // console.log(existingJsonObject);
-
-  // existingJsonObject.push(jsonData);
-  // var combined = JSON.stringify(existingJsonObject);
-
-  // console.log("combined");
-  // console.log(combined);
+  console.log("combined");
+  console.log(combined);
 }
 
 $(document).ready(function () {
