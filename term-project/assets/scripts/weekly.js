@@ -212,8 +212,11 @@ $(document).on("click", "#clear", function () {
 });
 
 function convertToJson(previous) {
-  console.log("previous");
-  console.log(previous);
+  console.log("previous[0]");
+  console.log(previous[0]);
+
+  console.log("previous[0][1]");
+  console.log(previous[0][1]);
 
   var existingJsonObject = JSON.stringify(previous[0][1]);
   existingJsonObject = JSON.parse(existingJsonObject);
