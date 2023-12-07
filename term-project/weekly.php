@@ -1002,6 +1002,6 @@
       </p>
     </footer>
 
-    <script src="./assets/scripts/weekly.js"></script>
+    <script src="./assets/scripts/weekly2.js"></script>
   </body>
 </html>
