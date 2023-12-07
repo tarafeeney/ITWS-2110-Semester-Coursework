@@ -405,10 +405,3 @@ $(document).ready(function () {
     },
   });
 });
-
-// on page load (use jquery):
-// use ajax to get and store json object (done)
-// iterate through objects (done)
-// call js function (parameters: name, day, start time, end time, category) (done)
-// js function replicates above function ^^ to put events on page
-// add schedule to dashboard (store in array / sort first)
