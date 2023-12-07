@@ -220,8 +220,8 @@ function saveEvents(newJson) {
 }
 
 function convertToJson(previous) {
-  console.log(previous);
   var existingJsonObject = JSON.parse(previous);
+  console.log("previous (obj):");
   console.log(existingJsonObject);
 
   var nameval = document.getElementById("name").value;
@@ -239,11 +239,16 @@ function convertToJson(previous) {
   });
 
   // jsonData = jsonData.substring(1, jsonData.length - 1);
+  console.log("jsonData:");
+  console.log(jsonData);
 
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
 
-  saveEvents(combined);
+  console.log("combined:");
+  console.log(combined);
+
+  // saveEvents(combined);
 }
 
 $(document).ready(function () {
