@@ -262,7 +262,9 @@ function addToCalendar() {
   });
 }
 
-function convertToJson() {
+function convertToJson(previous) {
+  var existingJsonObject = JSON.parse(previous);
+
   var dayval = $("#day").text().trim();
   var categoryval = $("#special-marker").text().trim();
   var startTimeval = $("#start-time").text().trim();
@@ -278,6 +280,7 @@ function convertToJson() {
 
   // Convert to JSON
   var jsonData = JSON.stringify(formData);
-  console.log(jsonData);
+  existingJsonObject += jsonData;
+  console.log(existingJsonObject);
   // STORE BACK IN DB HERE
 }

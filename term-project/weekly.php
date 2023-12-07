@@ -2,6 +2,9 @@
   require("config.php");
   session_start();
   $user = $_SESSION["username"];
+
+  $sql = "SELECT `events` FROM `calendar` WHERE `user` = '" . $user . "';"
+  $prevjson = $conn->query($sql);
 ?>
 
 <!DOCTYPE html>
@@ -974,7 +977,7 @@
               class="btn btn-primary"
               id="save"
               data-bs-dismiss="modal"
-              onclick="convertToJson()"
+              onclick="convertToJson(<?php $prevjson ?>)"
             >
               Save changes
             </button>
