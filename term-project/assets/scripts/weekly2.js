@@ -281,6 +281,9 @@ function convertToJson(previous) {
     endTime: endTimeval,
   });
 
-  console.log(jsonData);
+  existingJsonObject.push(jsonData);
+  var combined = JSON.stringify(existingJsonObject);
+
+  console.log(combined);
   // STORE BACK IN DB HERE
 }
