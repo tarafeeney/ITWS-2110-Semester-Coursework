@@ -980,7 +980,6 @@
               class="btn btn-primary"
               id="save"
               data-bs-dismiss="modal"
-              type="submit"
             >
               Save changes
             </button>
