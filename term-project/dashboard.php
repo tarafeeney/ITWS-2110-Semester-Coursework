@@ -218,5 +218,7 @@ require("config.php");
         Elizabeth Rice
       </p>
     </footer>
+
+    <script src="./assets/scripts/dashboard.js"></script>
   </body>
 </html>
