@@ -9,8 +9,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $pass = $_POST['register_password'];
 
     ### ADD USERNAME DUPLICATION ERROR CHECKING HERE ###
-    $hash = password_hash($userPassword, PASSWORD_DEFAULT);
-    $sql = "INSERT INTO loginTable (user, pass, hash) VALUES ('$user', '$pass','$hash');";
+    $hash = password_hash($pass, PASSWORD_DEFAULT);
+    $sql = "INSERT INTO loginTable (user, pass, hashPass) VALUES ('$user', '$pass','$hash');";
 
     if ($conn->query($sql) === TRUE) {
         # inititilize trackers to 0 upon new user registration

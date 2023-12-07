@@ -9,7 +9,7 @@
         $pass = $_POST['login_password'];
 
         $sql = "SELECT * FROM loginTable WHERE user = '$user' AND pass = '$pass' ";
-        $sql2 = "SELECT hashPass FROM logintable WHERE user = ?";
+        $sql2 = "SELECT hashPass FROM logintable WHERE user = '$user'";
         $a = $conn->prepare($sql2);
         $a->bind_param("s", $user);
         $a->execute();
