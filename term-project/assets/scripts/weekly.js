@@ -211,6 +211,20 @@ $(document).on("click", "#clear", function () {
   $(".sleep").removeClass("sleep");
 });
 
+function saveEvents(newJson) {
+  $.ajax({
+    url: "saveevents.php?events=" + newJson,
+    type: "GET",
+    dataType: "json", // Expect JSON response
+    success: function (response) {
+      console.log(response);
+    },
+    error: function (xhr, status, error) {
+      console.error(xhr.responseText);
+    },
+  });
+}
+
 function convertToJson(previous) {
   var jsonevents = previous[0].events.toString();
   var existingJsonObject = JSON.parse(jsonevents);
@@ -221,16 +235,18 @@ function convertToJson(previous) {
   var startTimeval = $("#start-time").text().trim();
   var endTimeval = $("#end-time").text().trim();
 
-  var jsonData = JSON.parse({
-    name: nameval.toString(),
-    day: dayval.toString(),
-    category: categoryval.toString(),
-    startTime: startTimeval.toString(),
-    endTime: endTimeval.toString(),
+  var jsonData = JSON.stringify({
+    name: nameval,
+    day: dayval,
+    category: categoryval,
+    startTime: startTimeval,
+    endTime: endTimeval,
   });
 
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
+
+  saveEvents(combined);
 }
 
 $(document).ready(function () {
