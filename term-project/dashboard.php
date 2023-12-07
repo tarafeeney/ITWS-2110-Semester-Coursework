@@ -128,7 +128,7 @@ require("config.php");
         <a id="see-schedule" href="./weekly.html"> See on schedule </a>
       </fieldset>
 
-    <script>
+    <!-- <script>
         function printWorkout() {
             const schedule = [
                 {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
@@ -156,7 +156,7 @@ require("config.php");
 
         document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
         printWorkout();
-    </script>
+    </script> -->
 
           <fieldset id="trackers">
             <legend>Your Trackers</legend>
