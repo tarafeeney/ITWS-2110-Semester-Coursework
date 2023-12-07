@@ -263,8 +263,9 @@ function addToCalendar() {
 }
 
 function convertToJson(previous) {
-  //   var existingJsonObject = JSON.parse(previous);
   console.log(previous);
+
+  //   var existingJsonObject = JSON.parse(previous);
 
   //   var nameval = document.getElementById("name").value;
   //   var dayval = $("#day").text().trim();

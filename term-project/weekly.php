@@ -2,7 +2,6 @@
   require("config.php");
   session_start();
   $user = $_SESSION['username'];
-  $previous = "";
   $sql = "SELECT `events` FROM `calendar` WHERE `user` = 'test';";
   $result = $conn->query($sql);
   if($result->num_rows > 0) {
@@ -981,7 +980,7 @@
               class="btn btn-primary"
               id="save"
               data-bs-dismiss="modal"
-              onclick="convertToJson('<?php $previous; ?>')"
+              onclick="convertToJson('<?php echo $previous; ?>')"
             >
               Save changes
             </button>
