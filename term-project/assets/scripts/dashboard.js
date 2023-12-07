@@ -58,7 +58,9 @@ $(document).ready(function () {
     success: function (response) {
       console.log("working here");
       var events = response.events;
+      console.log(events);
       var parsed = JSON.parse(events);
+
       load_today(events);
     },
     error: function (xhr, status, error) {
