@@ -221,8 +221,7 @@ function saveEvents(newJson) {
 
 function convertToJson(previous) {
   console.log(previous);
-  var jsonevents = previous[0].events;
-  var existingJsonObject = JSON.parse(jsonevents);
+  var existingJsonObject = JSON.parse(previous);
   console.log(existingJsonObject);
 
   var nameval = document.getElementById("name").value;
