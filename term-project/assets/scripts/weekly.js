@@ -212,12 +212,6 @@ $(document).on("click", "#clear", function () {
 });
 
 function convertToJson(previous) {
-  console.log("previous[0]");
-  console.log(previous[0]);
-
-  console.log("previous[0].events");
-  console.log(previous[0].events);
-
   var existingJsonObject = JSON.stringify(previous[0].events);
   existingJsonObject = JSON.parse(existingJsonObject);
 
@@ -235,11 +229,17 @@ function convertToJson(previous) {
     endTime: endTimeval,
   };
 
+  console.log("jsonData:");
+  console.log(jsonData);
+
+  console.log("existing:");
+  console.log(existingJsonObject);
+
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
 
-  // console.log("combined " + combined);
-  // STORE BACK IN DB HERE
+  console.log("combined");
+  console.log(combined);
 }
 
 $(document).ready(function () {
@@ -250,8 +250,6 @@ $(document).ready(function () {
       dataType: "json", // Expect JSON response
       success: function (response) {
         var events = response.events;
-        console.log("events");
-        console.log(events);
         convertToJson(events);
       },
       error: function (xhr, status, error) {
