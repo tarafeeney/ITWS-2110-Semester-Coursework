@@ -20,9 +20,6 @@
 
         // Close the database connection
         $conn->close();
-    } else {
-        // If the query fails, return an error message
-        echo "Error: " . $sql . "<br>" . $conn->error;
     }
 
 ?>

@@ -262,9 +262,6 @@ function addToCalendar() {
   });
 }
 
-var savebtn = document.getElementById("save");
-savebtn.addEventListener("submit", getEvents());
-
 function convertToJson(previous) {
   console.log(previous);
 
@@ -276,13 +273,13 @@ function convertToJson(previous) {
   var startTimeval = $("#start-time").text().trim();
   var endTimeval = $("#end-time").text().trim();
 
-  var jsonData = JSON.stringify({
+  var jsonData = {
     name: nameval,
     day: dayval,
     category: categoryval,
     startTime: startTimeval,
     endTime: endTimeval,
-  });
+  };
 
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
@@ -291,18 +288,22 @@ function convertToJson(previous) {
   // STORE BACK IN DB HERE
 }
 
-function getEvents() {
-  $.ajax({
-    url: "getevents.php",
-    type: "POST",
-    dataType: "json", // Expect JSON response
-    success: function (response) {
-      var events = response.events;
-      console.log(events);
-      convertToJson(events);
-    },
-    error: function (xhr, status, error) {
-      console.error(xhr.responseText);
-    },
+$(document).ready(function () {
+  // Attach a click event handler to the "Save" button
+  $("#save").on("click", function () {
+    // When the button is clicked, execute the code inside this block
+    $.ajax({
+      url: "getevents.php",
+      type: "POST",
+      dataType: "json", // Expect JSON response
+      success: function (response) {
+        var events = response.events;
+        console.log(events);
+        convertToJson(events);
+      },
+      error: function (xhr, status, error) {
+        console.error(xhr.responseText);
+      },
+    });
   });
-}
+});
