@@ -221,13 +221,13 @@ function convertToJson(previous) {
   var startTimeval = $("#start-time").text().trim();
   var endTimeval = $("#end-time").text().trim();
 
-  var jsonData = {
+  var jsonData = JSON.stringify({
     name: nameval,
     day: dayval,
     category: categoryval,
     startTime: startTimeval,
     endTime: endTimeval,
-  };
+  });
 
   console.log("jsonData:");
   console.log(jsonData);
