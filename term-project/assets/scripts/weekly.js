@@ -221,13 +221,13 @@ function convertToJson(previous) {
   var startTimeval = $("#start-time").text().trim();
   var endTimeval = $("#end-time").text().trim();
 
-  var jsonData = {
-    name: nameval,
-    day: dayval,
-    category: categoryval,
-    startTime: startTimeval,
-    endTime: endTimeval,
-  };
+  var jsonData = JSON.parse({
+    name: nameval.toString(),
+    day: dayval.toString(),
+    category: categoryval.toString(),
+    startTime: startTimeval.toString(),
+    endTime: endTimeval.toString(),
+  });
 
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
