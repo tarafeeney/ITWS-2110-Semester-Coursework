@@ -222,6 +222,7 @@ function saveEvents(newJson) {
 function convertToJson(previous) {
   var jsonevents = previous[0].events.toString();
   var existingJsonObject = JSON.parse(jsonevents);
+  console.log(existingJsonObject);
 
   var nameval = document.getElementById("name").value;
   var dayval = $("#day").text().trim();
