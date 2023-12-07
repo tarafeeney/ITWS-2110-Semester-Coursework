@@ -38,17 +38,19 @@ function load_today(events) {
   var today_day = new Date().getDay();
   var sortedEvents = [];
   var counter = 0;
+  var newdisplay = [];
+
   events.events.forEach((event) => {
     let evname = event.name;
     let evstart = event.startTime;
     let start24 = get24hr(event.startTime);
 
     if (event.day == today_day) {
-      var newdisplay = [];
       newdisplay[0] = event.name;
       newdisplay[1] = event.startTime;
       newdisplay[2] = start24;
     }
+
     console.log(newdisplay);
     sortedEvents.push(newdisplay);
     console.log(sortedEvents);
@@ -64,7 +66,6 @@ $(document).ready(function () {
     type: "POST",
     dataType: "json", // Expect JSON response
     success: function (response) {
-      console.log("working here");
       var events = response.events;
       var parsed = JSON.parse(events);
       load_today(parsed);
