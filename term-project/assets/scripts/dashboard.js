@@ -35,10 +35,12 @@ function get24hr(time) {
 }
 
 function load_today(events) {
+  console.log(events);
   var today_day = new Date().getDay();
   var sortedEvents = [];
   var counter = 0;
   events.events.forEach((event) => {
+    console.log(event);
     if (event.day == today_day) var newdisplay = [0, 0, 0];
     var start = event.startTime;
     newdisplay[0] = event.name;
@@ -59,7 +61,6 @@ $(document).ready(function () {
       console.log("working here");
       var events = response.events;
       var parsed = JSON.parse(events);
-      console.log(parsed);
       load_today(parsed);
     },
     error: function (xhr, status, error) {
