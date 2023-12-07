@@ -263,25 +263,26 @@ function addToCalendar() {
 }
 
 function convertToJson(previous) {
-  var existingJsonObject = JSON.parse(previous);
+  //   var existingJsonObject = JSON.parse(previous);
+  console.log(previous);
 
-  var nameval = document.getElementById("name").value;
-  var dayval = $("#day").text().trim();
-  var categoryval = $("#special-marker").text().trim();
-  var startTimeval = $("#start-time").text().trim();
-  var endTimeval = $("#end-time").text().trim();
+  //   var nameval = document.getElementById("name").value;
+  //   var dayval = $("#day").text().trim();
+  //   var categoryval = $("#special-marker").text().trim();
+  //   var startTimeval = $("#start-time").text().trim();
+  //   var endTimeval = $("#end-time").text().trim();
 
-  var jsonData = JSON.stringify({
-    name: nameval,
-    day: dayval,
-    category: categoryval,
-    startTime: startTimeval,
-    endTime: endTimeval,
-  });
+  //   var jsonData = JSON.stringify({
+  //     name: nameval,
+  //     day: dayval,
+  //     category: categoryval,
+  //     startTime: startTimeval,
+  //     endTime: endTimeval,
+  //   });
 
-  existingJsonObject.events.push(jsonData);
-  var combined = JSON.stringify(existingJsonObject);
+  //   existingJsonObject.events.push(jsonData);
+  //   var combined = JSON.stringify(existingJsonObject);
 
-  console.log(combined);
+  //   console.log(combined);
   // STORE BACK IN DB HERE
 }
