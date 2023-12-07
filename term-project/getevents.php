@@ -9,7 +9,7 @@
     // Check if the query was successful
     if ($result) {
         if ($result->num_rows > 0) {
-            $row = $result->fetch_assoc()
+            $row = $result->fetch_assoc();
             $data = $row["events"];
         }
 
