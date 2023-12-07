@@ -239,7 +239,7 @@ function convertToJson(previous) {
 
 $(document).ready(function () {
   // Attach a click event handler to the "Save" button
-  $("#save").on("click", function () {
+  $("#save").on("submit", function () {
     // When the button is clicked, execute the code inside this block
     $.ajax({
       url: "getevents.php",
