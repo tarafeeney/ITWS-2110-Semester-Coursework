@@ -238,17 +238,7 @@ function convertToJson(previous) {
     endTime: endTimeval,
   };
 
-  // jsonData = jsonData.substring(1, jsonData.length - 1);
-  console.log("jsonData:");
-  console.log(jsonData);
-
-  existingJsonObject.events.push(jsonData);
-  var combined = JSON.stringify(existingJsonObject);
-
-  console.log("combined:");
-  console.log(combined);
-
-  // saveEvents(combined);
+  saveEvents(combined);
 }
 
 $(document).ready(function () {
