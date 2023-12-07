@@ -49,7 +49,6 @@ function load_today(events) {
 
   var sortedEvents = [];
   var counter = 0;
-  var newdisplay = [];
 
   events.events.forEach((event) => {
     let evname = event.name;
@@ -57,6 +56,7 @@ function load_today(events) {
     let start24 = get24hr(event.startTime);
 
     if (event.day == today_day) {
+      var newdisplay = [];
       newdisplay[0] = event.name;
       newdisplay[1] = event.startTime;
       newdisplay[2] = start24;
