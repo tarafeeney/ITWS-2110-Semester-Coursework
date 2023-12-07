@@ -1,5 +1,8 @@
 function sortByTime(events) {
-  events.sort((a, b) => {
+  // Create a new array for each element to avoid modifying the original array
+  const sortedEvents = events.map((event) => [...event]);
+
+  sortedEvents.sort((a, b) => {
     // Extract the third index (24-hour time) from each sub-array
     const timeA = a[2];
     const timeB = b[2];
@@ -8,7 +11,7 @@ function sortByTime(events) {
     return timeA.localeCompare(timeB);
   });
 
-  return events;
+  return sortedEvents;
 }
 
 function get24hr(time) {
@@ -52,14 +55,6 @@ function load_today(events) {
     let evname = event.name;
     let evstart = event.startTime;
     let start24 = get24hr(event.startTime);
-    console.log(
-      event.name,
-      event.day,
-      event.category,
-      event.startTime,
-      event.endTime,
-      start24
-    );
 
     if (event.day == today_day) {
       newdisplay[0] = event.name;
