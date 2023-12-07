@@ -215,13 +215,7 @@ function saveEvents(newJson) {
   $.ajax({
     url: "saveevents.php?events=" + newJson,
     type: "GET",
-    dataType: "json", // Expect JSON response
-    success: function (response) {
-      console.log(response);
-    },
-    error: function (xhr, status, error) {
-      console.error(xhr.responseText);
-    },
+    dataType: "json",
   });
 }
 
