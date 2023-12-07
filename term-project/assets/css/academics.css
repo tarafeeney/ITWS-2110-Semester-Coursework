@@ -70,14 +70,21 @@ fieldset legend {
   padding: 5px;
 }
 
-button #add-assignment {
+#add-assignment {
   background-color: #e57124;
-  padding: 5px 20px;
+  padding: 5px;
   color: var(--offWhite);
-  border-radius: 10px;
-  margin-left: 25%;
-  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
 }
+
+#add-assignment:hover {
+  background-color: #d45e1e;
+}
+
 
 #classes {
   text-align: center;
