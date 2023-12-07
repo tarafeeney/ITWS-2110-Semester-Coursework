@@ -214,10 +214,17 @@ $(document).on("click", "#clear", function () {
 function convertToJson(previous) {
   var jsonevents = previous[0].events.toString();
   var existingevents = JSON.stringify(jsonevents);
-  var existingJsonObject = JSON.parse(existingevents);
+  try {
+    var jsonObject = JSON.parse(jsonString);
+    // Your code using jsonObject
+  } catch (error) {
+    console.error("Error parsing JSON:", error);
+  }
 
-  console.log("existing object");
-  console.log(existingJsonObject);
+  // var existingJsonObject = JSON.parse(existingevents);
+
+  // console.log("existing object");
+  // console.log(existingJsonObject);
 
   // var nameval = document.getElementById("name").value;
   // var dayval = $("#day").text().trim();
