@@ -41,6 +41,13 @@ function load_today(events) {
   var newdisplay = [];
 
   events.events.forEach((event) => {
+    console.log(
+      event.name,
+      event.day,
+      event.category,
+      event.starttime,
+      event.endTime
+    );
     let evname = event.name;
     let evstart = event.startTime;
     let start24 = get24hr(event.startTime);
