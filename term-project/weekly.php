@@ -1,7 +1,7 @@
 <?php 
   require("config.php");
   session_start();
-  $user = $_SESSION["username"];
+  $user = $_SESSION['username'];
 
   $sql = "SELECT `events` FROM `calendar` WHERE `user` = '" . $user . "';";
   $result = $conn->query($sql);
