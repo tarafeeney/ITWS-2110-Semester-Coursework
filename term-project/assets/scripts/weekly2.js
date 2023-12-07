@@ -287,7 +287,6 @@ function convertToJson(previous) {
     ...formData,
   };
 
-  combined.stringify();
   console.log(combined);
   // STORE BACK IN DB HERE
 }
