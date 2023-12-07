@@ -232,8 +232,8 @@ function convertToJson(previous) {
   console.log("jsonData:");
   console.log(jsonData);
 
-  console.log("existing:");
-  console.log(existingJsonObject);
+  console.log("existing.events:");
+  console.log(existingJsonObject.events);
 
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
