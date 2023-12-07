@@ -6,7 +6,8 @@
   $sql = "SELECT `events` FROM `calendar` WHERE `user` = '" . $user . "';";
   $result = $conn->query($sql);
   if($result->num_rows > 0) {
-    $previous = $result;
+    $row = $result->fetch_assoc();
+    $previous = $row["events"];
   } else {
     $previous = "";
   }
