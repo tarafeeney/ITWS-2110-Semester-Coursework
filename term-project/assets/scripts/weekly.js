@@ -215,8 +215,8 @@ function convertToJson(previous) {
   console.log("previous[0]");
   console.log(previous[0]);
 
-  console.log("previous[0][1]");
-  console.log(previous[0][1]);
+  console.log("previous[0].events");
+  console.log(previous[0].events);
 
   var existingJsonObject = JSON.stringify(previous[0][1]);
   existingJsonObject = JSON.parse(existingJsonObject);
