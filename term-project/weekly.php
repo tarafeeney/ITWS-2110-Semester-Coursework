@@ -980,7 +980,6 @@
               class="btn btn-primary"
               id="save"
               data-bs-dismiss="modal"
-              onclick="convertToJson('<?php echo json_encode($previous); ?>')"
             >
               Save changes
             </button>

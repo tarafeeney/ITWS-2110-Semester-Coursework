@@ -262,6 +262,9 @@ function addToCalendar() {
   });
 }
 
+var savebtn = document.getElementById("save");
+savebtn.addEventListener("click", convertToJson());
+
 function convertToJson(previous) {
   console.log(previous);
 
@@ -286,4 +289,19 @@ function convertToJson(previous) {
 
   //   console.log(combined);
   // STORE BACK IN DB HERE
+}
+
+function getEvents() {
+  $.ajax({
+    url: "getevents.php",
+    type: "POST",
+    success: function (response) {
+      console.log(response);
+      convertToJson(response);
+    },
+    error: function (xhr, status, error) {
+      // Handle errors
+      console.error(xhr.responseText);
+    },
+  });
 }
