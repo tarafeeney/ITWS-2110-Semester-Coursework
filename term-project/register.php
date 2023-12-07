@@ -19,7 +19,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $_SESSION['username'] = $user;
         header("Location: dashboard.php");
     } else {
-        echo "Error: " . $sql . "<br>" . $conn->error;
+        header("Location: error.html");
+
     }
 
 

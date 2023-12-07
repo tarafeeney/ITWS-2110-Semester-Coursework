@@ -20,9 +20,7 @@
             $_SESSION['username'] = $user;
             header("Location: dashboard.php");
         } else {
-            echo "Login failed. Check your credentials and try again.\n";
-            echo "$pass\n";
-            echo "$hashedPass\n";
+            header("Location: error.html");
         }
         $conn->close();
     }
