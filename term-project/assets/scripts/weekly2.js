@@ -282,8 +282,12 @@ function convertToJson(previous) {
   };
 
   // Convert to JSON
-  existingJsonObject = jsonData;
-  existingJsonObject.stringify();
-  console.log(existingJsonObject);
+  var combined = {
+    ...existingJsonObject,
+    ...formData,
+  };
+
+  combined.stringify();
+  console.log(combined);
   // STORE BACK IN DB HERE
 }
