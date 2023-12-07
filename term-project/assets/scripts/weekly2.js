@@ -295,12 +295,15 @@ function getEvents() {
   $.ajax({
     url: "getevents.php",
     type: "POST",
+    dataType: "json", // Expect JSON response
     success: function (response) {
-      console.log(response);
-      convertToJson(response);
+      // Assuming the response is an object with a property named 'events'
+      var events = response.events;
+
+      // Use the 'events' variable as needed
+      console.log("Events retrieved:", events);
     },
     error: function (xhr, status, error) {
-      // Handle errors
       console.error(xhr.responseText);
     },
   });

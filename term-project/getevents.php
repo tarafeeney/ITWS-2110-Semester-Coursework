@@ -3,17 +3,26 @@
   session_start();
   $user = $_SESSION['username'];
 
-  function getEvents() {
-    $sql = "SELECT `events` FROM `calendar` WHERE `user` = 'test';";
-    $result = $conn->query($sql);
-    if($result->num_rows > 0) {
-      $row = $result->fetch_assoc();
-      $previous = $row['events'];
-    }
-    echo $previous;
-  }
+  $sql = "SELECT `events` FROM `calendar` WHERE `user` = '" . $user . "';";
+$result = $conn->query($sql);
 
-    if (isset($_SERVER['HTTP_X_REQUESTED_WITH']) && strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest') {
-        getEvents();
+// Check if the query was successful
+if ($result) {
+    $data = array();
+
+    // Fetch the result as an associative array
+    while ($row = $result->fetch_assoc()) {
+        $data[] = $row;
     }
+
+    // Return the data as JSON
+    echo json_encode(array("events" => $data));
+
+    // Close the database connection
+    $conn->close();
+} else {
+    // If the query fails, return an error message
+    echo "Error: " . $sql . "<br>" . $conn->error;
+}
+
 ?>
