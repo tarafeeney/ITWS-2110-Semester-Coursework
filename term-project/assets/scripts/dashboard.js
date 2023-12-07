@@ -45,7 +45,7 @@ function load_today(events) {
       event.name,
       event.day,
       event.category,
-      event.starttime,
+      event.startTime,
       event.endTime
     );
     let evname = event.name;
