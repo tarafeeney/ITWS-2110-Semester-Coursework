@@ -1,3 +1,13 @@
+<?php
+  //php to start session for user after login
+  session_start();
+
+  if (!isset($_SESSION['username'])) {
+      header("Location: index.php");
+      exit();
+  }
+  $user = $_SESSION['username'];
+?>
 
 <!DOCTYPE html>
 <html lang="en">
