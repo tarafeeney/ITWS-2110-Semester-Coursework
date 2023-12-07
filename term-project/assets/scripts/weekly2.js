@@ -281,6 +281,8 @@ function convertToJson(previous) {
     endTime: endTimeval,
   };
 
+  formData = JSON.parse(formData);
+
   // Convert to JSON
   var combined = {
     ...existingJsonObject,
