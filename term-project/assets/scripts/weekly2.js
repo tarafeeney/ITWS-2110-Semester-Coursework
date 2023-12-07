@@ -282,8 +282,8 @@ function convertToJson(previous) {
   };
 
   // Convert to JSON
-  var jsonData = JSON.stringify(formData);
-  existingJsonObject += jsonData;
+  existingJsonObject = jsonData;
+  existingJsonObject.stringify();
   console.log(existingJsonObject);
   // STORE BACK IN DB HERE
 }
