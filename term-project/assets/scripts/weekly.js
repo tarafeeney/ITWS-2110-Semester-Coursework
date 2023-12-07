@@ -262,12 +262,124 @@ $(document).ready(function () {
   });
 });
 
-function putOnCalendar(name, day, category, start, end) {
-  console.log(name);
-  console.log(day);
-  console.log(category);
-  console.log(start);
-  console.log(end);
+function putOnCalendar(name1, day1, category1, start1, end1) {
+  var name = name1;
+  var day = day1;
+  var starting_time = start1;
+  var ending_time = end1;
+  var flexible = false;
+  var special = category1;
+
+  var time_begun = false;
+  if (!flexible) {
+    if (day == "Day") {
+      alert("No day given on rigid event " + name + ".");
+    }
+    $(".day").each(function (w, week) {
+      if ($(week).hasClass(day.substring(0, 3).toLowerCase())) {
+        if ($(week).parent().children(".time").text() == ending_time) {
+          if (special != "Special Category") {
+            $(".temp-schedule")
+              .addClass(special.toLowerCase())
+              .removeClass("temp-schedule");
+            //Special classes: Class, Extracurricular, Exercise, Studying, Eating, Sleeping
+          } else {
+            $(".temp-schedule")
+              .addClass("general-schedule")
+              .removeClass("temp-schedule");
+          }
+          return false;
+        } else {
+          if ($(week).parent().children(".time").text() == starting_time) {
+            $(week).text(name);
+            time_begun = true;
+            $(week).addClass("temp-schedule");
+          } else if (time_begun) {
+            $(week).addClass("temp-schedule");
+          }
+        }
+      }
+    });
+  } else {
+    var begin = 0;
+    var end = 0;
+    if (starting_time.includes("pm")) {
+      begin = Number(starting_time.replace(":00pm", ""));
+      begin += 12;
+    } else if (starting_time.includes("12:00am")) {
+      begin = Number(starting_time.replace(":00am", ""));
+      begin += 12;
+    } else {
+      begin = Number(starting_time.replace(":00am", ""));
+    }
+    if (ending_time.includes("pm")) {
+      end = Number(ending_time.replace(":00pm", ""));
+      end += 12;
+    } else if (ending_time.includes("12:00am")) {
+      end = Number(ending_time.replace(":00am", ""));
+      end += 12;
+    } else {
+      end = Number(ending_time.replace(":00am", ""));
+    }
+    var duration = end - begin;
+    time_begun = false;
+
+    if (day != "Day") {
+      var i = 0;
+      $(".day").each(function (w, week) {
+        if ($(week).hasClass(day.substring(0, 3).toLowerCase())) {
+          if (i == duration) {
+            if (special != "Special Category") {
+              $(".temp-schedule")
+                .addClass(special.toLowerCase())
+                .removeClass("temp-schedule");
+              //Special classes: Class, Extracurricular, Exercise, Studying
+            } else {
+              $(".temp-schedule")
+                .addClass("general-schedule")
+                .removeClass("temp-schedule");
+            }
+            return false;
+          } else {
+            if (
+              !$(week).hasClass("general-schedule") &&
+              !$(week).hasClass("sleep") &&
+              !$(week).hasClass("eat") &&
+              !$(week).hasClass("class") &&
+              !$(week).hasClass("studying") &&
+              !$(week).hasClass("exercise") &&
+              !$(week).hasClass("extracurricular")
+            ) {
+              if (i == 0) {
+                $(week).text(name);
+                time_begun = true;
+                $(week).addClass("temp-schedule");
+                i++;
+              } else if (time_begun && i < duration) {
+                $(week).addClass("temp-schedule");
+                i++;
+              }
+            } else {
+              $(".temp-schedule").text("");
+              $(".temp-schedule").removeClass("temp-schedule");
+              i = 0;
+            }
+          }
+        }
+      });
+      if (i == 0) {
+        alert(
+          "Cannot schedule flexible event " +
+            name +
+            " on " +
+            day +
+            " due to there not being enough time."
+        );
+      }
+    } else {
+      alert("No day given on rigid event " + name + ".");
+    }
+  }
 }
 
 $(document).ready(function () {
@@ -295,8 +407,8 @@ $(document).ready(function () {
 });
 
 // on page load (use jquery):
-// use ajax to get and store json object
-// iterate through objects
-// call js function (parameters: name, day, start time, end time, category)
+// use ajax to get and store json object (done)
+// iterate through objects (done)
+// call js function (parameters: name, day, start time, end time, category) (done)
 // js function replicates above function ^^ to put events on page
 // add schedule to dashboard (store in array / sort first)
