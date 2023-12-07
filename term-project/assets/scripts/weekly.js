@@ -251,6 +251,7 @@ $(document).ready(function () {
       type: "POST",
       dataType: "json", // Expect JSON response
       success: function (response) {
+        console.log(response);
         var events = response.events;
         convertToJson(events);
       },
