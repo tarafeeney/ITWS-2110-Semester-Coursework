@@ -263,31 +263,31 @@ function addToCalendar() {
 }
 
 var savebtn = document.getElementById("save");
-savebtn.addEventListener("click", getEvents());
+savebtn.addEventListener("submit", getEvents());
 
 function convertToJson(previous) {
   console.log(previous);
 
-  //   var existingJsonObject = JSON.parse(previous);
+  var existingJsonObject = JSON.parse(previous);
 
-  //   var nameval = document.getElementById("name").value;
-  //   var dayval = $("#day").text().trim();
-  //   var categoryval = $("#special-marker").text().trim();
-  //   var startTimeval = $("#start-time").text().trim();
-  //   var endTimeval = $("#end-time").text().trim();
+  var nameval = document.getElementById("name").value;
+  var dayval = $("#day").text().trim();
+  var categoryval = $("#special-marker").text().trim();
+  var startTimeval = $("#start-time").text().trim();
+  var endTimeval = $("#end-time").text().trim();
 
-  //   var jsonData = JSON.stringify({
-  //     name: nameval,
-  //     day: dayval,
-  //     category: categoryval,
-  //     startTime: startTimeval,
-  //     endTime: endTimeval,
-  //   });
+  var jsonData = JSON.stringify({
+    name: nameval,
+    day: dayval,
+    category: categoryval,
+    startTime: startTimeval,
+    endTime: endTimeval,
+  });
 
-  //   existingJsonObject.events.push(jsonData);
-  //   var combined = JSON.stringify(existingJsonObject);
+  existingJsonObject.events.push(jsonData);
+  var combined = JSON.stringify(existingJsonObject);
 
-  //   console.log(combined);
+  console.log(combined);
   // STORE BACK IN DB HERE
 }
 
@@ -297,11 +297,8 @@ function getEvents() {
     type: "POST",
     dataType: "json", // Expect JSON response
     success: function (response) {
-      // Assuming the response is an object with a property named 'events'
       var events = response.events;
-
-      // Use the 'events' variable as needed
-      console.log("Events retrieved:", events);
+      convertToJson(events);
     },
     error: function (xhr, status, error) {
       console.error(xhr.responseText);
