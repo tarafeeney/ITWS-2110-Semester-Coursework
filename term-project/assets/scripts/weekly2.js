@@ -281,7 +281,7 @@ function convertToJson(previous) {
     endTime: endTimeval,
   });
 
-  existingJsonObject.push(jsonData);
+  existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
 
   console.log(combined);
