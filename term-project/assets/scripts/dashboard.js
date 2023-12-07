@@ -36,6 +36,14 @@ function get24hr(time) {
 
 function load_today(events) {
   var today_day = new Date().getDay();
+  if (today_day == 0) today_day = "Sunday";
+  else if (today_day == 1) today_day = "Monday";
+  else if (today_day == 2) today_day = "Tuesday";
+  else if (today_day == 3) today_day = "Wednesday";
+  else if (today_day == 4) today_day = "Thursday";
+  else if (today_day == 5) today_day = "Friday";
+  else if (today_day == 6) today_day = "Saturday";
+
   var sortedEvents = [];
   var counter = 0;
   var newdisplay = [];
@@ -54,13 +62,11 @@ function load_today(events) {
     );
 
     if (event.day == today_day) {
-      console.log("correct day");
       newdisplay[0] = event.name;
       newdisplay[1] = event.startTime;
       newdisplay[2] = start24;
+      sortedEvents.push(newdisplay);
     }
-
-    sortedEvents.push(newdisplay);
   });
 
   var sortedByTime = sortByTime(sortedEvents);
