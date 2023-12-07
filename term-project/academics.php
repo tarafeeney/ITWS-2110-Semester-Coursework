@@ -1,13 +1,3 @@
-<?php
-  //php to start session for user after login
-  session_start();
-
-  if (!isset($_SESSION['username'])) {
-      header("Location: index.php");
-      exit();
-  }
-  $user = $_SESSION['username'];
-?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -98,22 +88,21 @@
 
       <!-- PULL FROM CALENDAR TABLE -->
       <fieldset id="classes">
-        <legend>Classes</legend>
+        <legend>Links to Resources</legend>
         <div class="colClass1 class">
-          <h6>Intro to Biology</h6>
-          <p>M/Th 2:00-3:50</p>
+          <h6><a href="https://info.rpi.edu/advising-learning-assistance" style="color:white">ALAC Resource</a></h6>
         </div>
         <div class="colClass2 class">
-          <h6>Comp Organization</h6>
-          <p>T/F 8:00-9:50</p>
+          <h6><a href="https://info.rpi.edu/advising-learning-assistance/learning-assistance/#TutoringServices" style="color:white">Tutoring Resource</a></h6>
         </div>
         <div class="colClass3 class">
-          <h6>Foundations of CS</h6>
-          <p>T/F 10:00-11:50</p>
+          <h6><a href="https://info.rpi.edu/advising-learning-assistance/advising" style="color:white">Advising</a></h6>
         </div>
         <div class="colClass4 class">
-          <h6>Web Sys Development</h6>
-          <p>T/F 2:00-3:50</p>
+          <h6><a href ="https://quacs.org/spring2024/#/" style="color:white">Schedule Help</a></h6>
+        </div>
+        <div class="colClass4 class">
+          <h6><a href ="https://success.studentlife.rpi.edu/current-students/academic-and-personal-support/resources-students" style="color:white">Overall Student Help</a></h6>
         </div>
       </fieldset>
 
