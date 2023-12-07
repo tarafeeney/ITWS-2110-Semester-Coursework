@@ -76,6 +76,7 @@ $(document).ready(function () {
     type: "POST",
     dataType: "json", // Expect JSON response
     success: function (response) {
+      console.log("working here");
       var events = response.events;
       var parsed = JSON.parse(events);
       load_today(events);
