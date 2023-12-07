@@ -261,3 +261,42 @@ $(document).ready(function () {
     });
   });
 });
+
+function putOnCalendar(name, day, category, start, end) {
+  console.log(name);
+  console.log(day);
+  console.log(category);
+  console.log(start);
+  console.log(end);
+}
+
+$(document).ready(function () {
+  $.ajax({
+    url: "getevents.php",
+    type: "POST",
+    dataType: "json", // Expect JSON response
+    success: function (response) {
+      var events = response.events;
+      var parsed = JSON.parse(events);
+      parsed.events.forEach((event) => {
+        putOnCalendar(
+          event.name,
+          event.day,
+          event.category,
+          event.startTime,
+          event.endTime
+        );
+      });
+    },
+    error: function (xhr, status, error) {
+      console.error(xhr.responseText);
+    },
+  });
+});
+
+// on page load (use jquery):
+// use ajax to get and store json object
+// iterate through objects
+// call js function (parameters: name, day, start time, end time, category)
+// js function replicates above function ^^ to put events on page
+// add schedule to dashboard (store in array / sort first)
