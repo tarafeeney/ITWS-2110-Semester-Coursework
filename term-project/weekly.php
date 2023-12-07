@@ -4,7 +4,12 @@
   $user = $_SESSION["username"];
 
   $sql = "SELECT `events` FROM `calendar` WHERE `user` = '" . $user . "';"
-  $prevjson = $conn->query($sql);
+  $result = $conn->query($sql);
+  if($result->num_rows > 0) {
+    $previous = $result;
+  } else {
+    $previous = "";
+  }
 ?>
 
 <!DOCTYPE html>
@@ -977,7 +982,7 @@
               class="btn btn-primary"
               id="save"
               data-bs-dismiss="modal"
-              onclick="convertToJson(<?php $prevjson ?>)"
+              onclick="convertToJson(<?php $previous ?>)"
             >
               Save changes
             </button>
