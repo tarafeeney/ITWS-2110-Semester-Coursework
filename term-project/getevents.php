@@ -8,8 +8,9 @@
 
     // Check if the query was successful
     if ($result) {
-        while ($row = $result->fetch_assoc()) {
-            $data[] = $row;
+        if ($result->num_rows > 0) {
+            $row = $result->fetch_assoc();
+            $data = $row["events"];
         }
 
         // Return the data as JSON
