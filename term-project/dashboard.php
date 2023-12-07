@@ -57,38 +57,9 @@ require("config.php");
     <div class="page-content">
       <fieldset id="day-at-a-glance">
         <legend>Today at a Glance</legend>
-        <ul class="list-group list-group-horizontal" id="first">
-          <li class="list-group-item time">8:00</li>
-          <li class="list-group-item event">Comp Org</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">10:00</li>
-          <li class="list-group-item event">FOCS</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">12:00</li>
-          <li class="list-group-item event">Lunch</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">2:00</li>
-          <li class="list-group-item event">Web Sys</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">4:00</li>
-          <li class="list-group-item event">Workout</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">6:00</li>
-          <li class="list-group-item event">Dinner</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">8:00</li>
-          <li class="list-group-item event">Study</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">11:00</li>
-          <li class="list-group-item event">Bedtime</li>
-        </ul>
+        <div id="glance-events">
+        </div>
+
       </fieldset>
 
       <div id="everything-else">

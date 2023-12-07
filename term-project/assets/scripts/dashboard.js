@@ -66,6 +66,29 @@ function load_today(events) {
 
   var sortedByTime = sortByTime(sortedEvents);
   console.log(sortedByTime);
+
+  const glanceEventsDiv = document.getElementById("glance-events");
+  // iterate through the sortedByTime array
+  sortedByTime.forEach((event) => {
+    // Create <ul> element
+    const ulElement = document.createElement("ul");
+    ulElement.classList.add("list-group", "list-group-horizontal");
+
+    // Create <li> element for startTime
+    const startTimeLi = document.createElement("li");
+    startTimeLi.classList.add("list-group-item", "time");
+    startTimeLi.textContent = event[1]; // Assuming event[1] is the startTime
+    ulElement.appendChild(startTimeLi);
+
+    // Create <li> element for Name
+    const nameLi = document.createElement("li");
+    nameLi.classList.add("list-group-item", "event");
+    nameLi.textContent = event[0]; // Assuming event[0] is the Name
+    ulElement.appendChild(nameLi);
+
+    // Append the <ul> element to the glanceEventsDiv
+    glanceEventsDiv.appendChild(ulElement);
+  });
 }
 
 $(document).ready(function () {
