@@ -2,16 +2,11 @@ $(document).on("click", ".dropdown-item", function () {
   $(this).parents(".dropdown").find(".btn").html($(this).text());
 });
 $(document).on("click", ".time-select", function () {
-  console.log("selecting a time");
   var ending_time = 0;
   var starting_time = 0;
   if ($(this).attr("id") === "end-time") {
-    console.log("selecting a starting time");
     //Make it so you can't schedule an ending time before a starting time
     if (!$("#start-time").html().includes("Start Time")) {
-      console.log(
-        "starting time has already been selected: " + $("#start-time").text()
-      );
       if ($("#start-time").html().includes("pm")) {
         starting_time = Number($("#start-time").text().replace(":00pm", ""));
         starting_time += 12;
@@ -48,9 +43,6 @@ $(document).on("click", ".time-select", function () {
     }
     //Make it so you can't schedule a starting time after an ending time
     if (!$("#end-time").html().includes("End Time")) {
-      console.log(
-        "ending time has already been selected: " + $("#end-time").text()
-      );
       if ($("#end-time").html().includes("pm")) {
         ending_time = Number($("#end-time").text().replace(":00pm", ""));
         ending_time += 12;
