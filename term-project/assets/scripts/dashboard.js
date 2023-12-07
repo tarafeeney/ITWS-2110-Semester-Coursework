@@ -45,11 +45,11 @@ function load_today(events) {
 
     if (event.day == today_day) {
       var newdisplay = [];
-      newdisplay.push(event.name);
-      newdisplay.push(event.startTime);
-      newdisplay.push(start24);
+      newdisplay[0] = event.name;
+      newdisplay[1] = event.startTime;
+      newdisplay[2] = start24;
     }
-
+    console.log(newdisplay);
     sortedEvents.push(newdisplay);
     console.log(sortedEvents);
   });
