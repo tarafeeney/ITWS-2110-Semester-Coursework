@@ -238,7 +238,7 @@ function convertToJson(previous) {
     endTime: endTimeval,
   });
 
-  console.log(jsonData);
+  jsonData = jsonData.substring(1, jsonData.length - 1);
 
   existingJsonObject.events.push(jsonData);
   var combined = JSON.stringify(existingJsonObject);
@@ -253,7 +253,6 @@ $(document).ready(function () {
       type: "POST",
       dataType: "json", // Expect JSON response
       success: function (response) {
-        console.log(response);
         var events = response.events;
         console.log(events);
         convertToJson(events);
