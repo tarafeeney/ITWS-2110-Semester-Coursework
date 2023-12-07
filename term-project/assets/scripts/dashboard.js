@@ -41,26 +41,26 @@ function load_today(events) {
   var newdisplay = [];
 
   events.events.forEach((event) => {
+    let evname = event.name;
+    let evstart = event.startTime;
+    let start24 = get24hr(event.startTime);
     console.log(
       event.name,
       event.day,
       event.category,
       event.startTime,
-      event.endTime
+      event.endTime,
+      start24
     );
-    let evname = event.name;
-    let evstart = event.startTime;
-    let start24 = get24hr(event.startTime);
 
     if (event.day == today_day) {
+      console.log("correct day");
       newdisplay[0] = event.name;
       newdisplay[1] = event.startTime;
       newdisplay[2] = start24;
     }
 
-    console.log(newdisplay);
     sortedEvents.push(newdisplay);
-    console.log(sortedEvents);
   });
 
   var sortedByTime = sortByTime(sortedEvents);
