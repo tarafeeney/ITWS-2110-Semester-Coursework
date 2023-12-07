@@ -220,7 +220,7 @@ function saveEvents(newJson) {
 }
 
 function convertToJson(previous) {
-  var jsonevents = previous[0].events.toString();
+  var jsonevents = previous[0].events;
   var existingJsonObject = JSON.parse(jsonevents);
   console.log(existingJsonObject);
 
