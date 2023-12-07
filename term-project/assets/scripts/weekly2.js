@@ -263,7 +263,7 @@ function addToCalendar() {
 }
 
 var savebtn = document.getElementById("save");
-savebtn.addEventListener("click", convertToJson());
+savebtn.addEventListener("click", getEvents());
 
 function convertToJson(previous) {
   console.log(previous);
