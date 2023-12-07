@@ -35,7 +35,6 @@ function get24hr(time) {
 }
 
 function load_today(events) {
-  console.log(events);
   var today_day = new Date().getDay();
   var sortedEvents = [];
   var counter = 0;
@@ -52,6 +51,7 @@ function load_today(events) {
     }
 
     sortedEvents.push(newdisplay);
+    console.log(sortedEvents);
   });
 
   var sortedByTime = sortByTime(sortedEvents);
