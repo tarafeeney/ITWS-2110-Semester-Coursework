@@ -3,7 +3,7 @@
   session_start();
   $user = $_SESSION['username'];
 
-  $sql = "SELECT `events` FROM `calendar` WHERE `user` = '" . $user . "';";
+  $sql = "SELECT `events` FROM `calendar` WHERE `user` = 'test';";
   $result = $conn->query($sql);
   if($result->num_rows > 0) {
     $row = $result->fetch_assoc();
