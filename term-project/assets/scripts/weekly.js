@@ -215,7 +215,7 @@ function convertToJson(previous) {
   var jsonevents = previous[0].events.toString();
   var existingevents = JSON.stringify(jsonevents);
   try {
-    var jsonObject = JSON.parse(jsonString);
+    var jsonObject = JSON.parse(jsonevents);
     // Your code using jsonObject
   } catch (error) {
     console.error("Error parsing JSON:", error);
