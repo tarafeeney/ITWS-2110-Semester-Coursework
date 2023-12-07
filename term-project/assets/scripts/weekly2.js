@@ -298,6 +298,7 @@ function getEvents() {
     dataType: "json", // Expect JSON response
     success: function (response) {
       var events = response.events;
+      console.log(events);
       convertToJson(events);
     },
     error: function (xhr, status, error) {
