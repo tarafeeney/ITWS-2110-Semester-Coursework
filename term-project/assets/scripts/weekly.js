@@ -253,6 +253,7 @@ $(document).ready(function () {
       success: function (response) {
         console.log(response);
         var events = response.events;
+        console.log(events);
         convertToJson(events);
       },
       error: function (xhr, status, error) {
