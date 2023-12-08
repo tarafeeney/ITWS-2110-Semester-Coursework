@@ -33,6 +33,7 @@ require("config.php");
     <title>Dashboard | Stealth</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/dashboard.css" />
   </head>
@@ -43,7 +44,7 @@ require("config.php");
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.php">Academics</a></li>
         <li><a href="health.php">Health</a></li>
-        <li><a href="weekly.html">Calendar</a></li>
+        <li><a href="weekly.php">Calendar</a></li>
         <li id="logout"><a href="logout.php">Logout</a></li>
       </ul>
     </nav>
@@ -56,38 +57,9 @@ require("config.php");
     <div class="page-content">
       <fieldset id="day-at-a-glance">
         <legend>Today at a Glance</legend>
-        <ul class="list-group list-group-horizontal" id="first">
-          <li class="list-group-item time">8:00</li>
-          <li class="list-group-item event">Comp Org</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">10:00</li>
-          <li class="list-group-item event">FOCS</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">12:00</li>
-          <li class="list-group-item event">Lunch</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">2:00</li>
-          <li class="list-group-item event">Web Sys</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">4:00</li>
-          <li class="list-group-item event">Workout</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">6:00</li>
-          <li class="list-group-item event">Dinner</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">8:00</li>
-          <li class="list-group-item event">Study</li>
-        </ul>
-        <ul class="list-group list-group-horizontal">
-          <li class="list-group-item time">11:00</li>
-          <li class="list-group-item event">Bedtime</li>
-        </ul>
+        <div id="glance-events">
+        </div>
+
       </fieldset>
 
       <div id="everything-else">
@@ -121,11 +93,11 @@ require("config.php");
 
           <div id="health-section">
           <fieldset id="suggested-workout">
-        <legend>Workout</legend>
-            <h4 id="dayofWeek" class="muscle-group"></h4>
-        <h5>Estimated time:</h5>
-        <p>1 hour</p>
-        <a id="see-schedule" href="./weekly.html"> See on schedule </a>
+            <legend>Workout</legend>
+            <h4 id="dayofWeek" class="muscle-group" style="margin-top: 15px; background-color: rgb(72,72,72); border-radius: 10px; padding: 15px 20px;"></h4>
+            <h5 id="est-time" style="padding-top: 20px; padding-bottom: 0px;">Estimated time:</h5>
+            <p style="padding-bottom: 20px;">1 hour</p>
+            <a id="see-schedule" href="./weekly.php" style="margin-bottom: 15px;"> See on schedule </a>
       </fieldset>
 
     <script>
@@ -133,6 +105,7 @@ require("config.php");
             const schedule = [
                 {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
                 {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
+                {day: 'Thursday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
                 {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
                 {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
                 {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
@@ -217,5 +190,7 @@ require("config.php");
         Elizabeth Rice
       </p>
     </footer>
+
+    <script src="./assets/scripts/dashboard.js"></script>
   </body>
 </html>

@@ -1,3 +1,15 @@
+<?php 
+  require("config.php");
+  session_start();
+  $user = $_SESSION['username'];
+  $sql = "SELECT `events` FROM `calendar` WHERE `user` = 'test';";
+  $result = $conn->query($sql);
+  if($result->num_rows > 0) {
+    $row = $result->fetch_assoc();
+    $previous = $row['events'];
+  }
+?>
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -801,13 +813,6 @@
             ></button>
           </div>
           <div class="modal-body">
-            <!--inputs:
-            name
-            time range
-            day range
-            check if flexible?
-            dropdown: class, exercise, extracurricular, studying
-            -->
             <div class="input-group mb-3">
               <input
                 type="text"
@@ -843,6 +848,7 @@
               <button
                 class="btn btn-secondary dropdown-toggle time-select"
                 id="start-time"
+                name="start-time"
                 type="button"
                 data-bs-toggle="dropdown"
                 aria-expanded="false"
@@ -887,6 +893,7 @@
               <button
                 class="btn btn-secondary dropdown-toggle time-select"
                 id="end-time"
+                name="end-time"
                 type="button"
                 data-bs-toggle="dropdown"
                 aria-expanded="false"

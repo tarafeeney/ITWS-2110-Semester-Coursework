@@ -98,7 +98,7 @@
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.php">Academics</a></li>
         <li><a href="health.php">Health</a></li>
-        <li><a href="weekly.html">Calendar</a></li>
+        <li><a href="weekly.php">Calendar</a></li>
         <li id="logout"><a href="logout.php">Logout</a></li>
       </ul>
     </nav>
@@ -153,53 +153,58 @@
         </section>
       </fieldset>
 
-    <fieldset id="suggested-workout">
+      <fieldset id="suggested-workout">
         <legend>Today's Workout</legend>
         <section id="muscle-groups">
-            <h4 id="dayofWeek" class="muscle-group"></h4>
-            <ul id="workout"></ul>
+            <h4 id="dayofWeek" class="muscle-group" style="margin-left: 10%; border-radius: 10px; width: 80%; margin-bottom: 15px;"></h4>
+            <ul id="workout" style="list-style: none; width: 90%; padding-left: 10%; font-size: 18px; background-color: none;"></ul>
         <h5>Estimated time:</h5>
         <p>1 hour</p>
-        <a id="see-schedule" href="./weekly.html"> Put on schedule </a>
+        <a id="see-schedule" href="./weekly.php" style="margin-bottom: 25px;"> Put on schedule </a>
       </fieldset>
       </section>
 
     <script>
         function printWorkout() {
-            const schedule = [
-                {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
-                {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
-                {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
-                {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
-                {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
-                {day: 'Sunday', exercise: 'Rest Day',workout: 'No workouts today!'}
-            ];
+        const schedule = [
+            {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 x 10), Overhead Press (3 x 10), Tricep Extensions (3 x 10)'},
+            {day: 'Tuesday', exercise: 'Pull Day', workout: 'Pull-ups (3  x  10), Rows (3  x  10), Bicep Curls (3 x 10)'},
+            {day: 'Friday', exercise: 'Pull Day', workout: 'Pull-ups (3  x  10), Rows (3  x  10), Bicep Curls (3  x  10)'},
+            {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3  x  10), Calf Raises (2  x  20), Romanian Dead Lifts (3  x  10)'},
+            {day: 'Thursday', exercise: 'Push Day', workout: 'Bench Press (3  x  10), Overhead Press (3  x  10), Tricep Extensions (3  x  10)'},
+            {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3  x  10), Calf Raises (2  x  20), Romanian Dead Lifts (3  x  10)'},
+            {day: 'Sunday', exercise: 'Rest Day', workout: 'No workouts today!'}
+        ];
 
-            const today = new Date().toLocaleString('en-US', {weekday: 'long'});
-            const dayofWeek = document.getElementById('dayofWeek');
-            const workoutList = document.getElementById('workout');
+        const today = new Date().toLocaleString('en-US', {weekday: 'long'});
+        const dayofWeek = document.getElementById('dayofWeek');
+        const workoutList = document.getElementById('workout');
 
-            const day = schedule.find((thisDay) => thisDay.day === today);
+        const day = schedule.find((thisDay) => thisDay.day === today);
 
+        if (day) {
             dayofWeek.textContent = `${day.exercise}`;
 
-            workouts = day.workout.split(', ').map(data => {
-                workout = document.createElement('li');
-                workout.classList.add("exercise");
-                workout.textContent = data;
-                return workout;
-            });
-            workouts.forEach(data => workoutList.appendChild(data));
+            if (day.workout !== 'No workouts today!') {
+                const workouts = day.workout.split(', ').map(data => {
+                    const workout = document.createElement('li');
+                    workout.classList.add("exercise");
+                    workout.style.paddingBottom = '8px;';
+                    workout.style.backgroundColor = 'none';
+                    workout.textContent = data;
+                    return workout;
+                });
 
+                workouts.forEach(data => workoutList.appendChild(data));
+            } else {
+                workoutList.textContent = day.workout;
+            }
+        } else {
+            dayofWeek.textContent = "No workout scheduled for today.";
         }
+    }
+    printWorkout();
 
-        function toggleWorkout() {
-            const workoutList = document.getElementById('workout');
-            workoutList.style.display = (workoutList.style.display === 'none') ? 'block' : 'none';
-        }
-
-        document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
-        printWorkout();
     </script>
 
 

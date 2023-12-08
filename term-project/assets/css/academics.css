@@ -38,7 +38,7 @@ fieldset legend {
 }
 
 .clock {
-  margin-left: 25%;
+  margin-left: 20%;
 }
 
 #study {
@@ -48,7 +48,7 @@ fieldset legend {
 }
 
 #assignments {
-  width: 30%;
+  width: 40%;
 }
 
 .assignment {
@@ -70,14 +70,21 @@ fieldset legend {
   padding: 5px;
 }
 
-button #add-assignment {
+#add-assignment {
   background-color: #e57124;
-  padding: 5px 20px;
+  padding: 5px;
   color: var(--offWhite);
-  border-radius: 10px;
-  margin-left: 25%;
-  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
 }
+
+#add-assignment:hover {
+  background-color: #d45e1e;
+}
+
 
 #classes {
   text-align: center;
@@ -89,6 +96,7 @@ button #add-assignment {
   border-radius: 8px;
   padding: 20px;
   margin: 5px;
+  
 }
 
 .class h6 {

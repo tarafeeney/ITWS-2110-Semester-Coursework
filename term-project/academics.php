@@ -36,7 +36,7 @@
         <li><a href="dashboard.php">Home</a></li>
         <li><a href="academics.php">Academics</a></li>
         <li><a href="health.php">Health</a></li>
-        <li><a href="weekly.html">Calendar</a></li>
+        <li><a href="weekly.php">Calendar</a></li>
         <li id="logout"><a href="logout.php">Logout</a></li>
       </ul>
     </nav>
@@ -98,22 +98,21 @@
 
       <!-- PULL FROM CALENDAR TABLE -->
       <fieldset id="classes">
-        <legend>Classes</legend>
+        <legend>Links to Resources</legend>
         <div class="colClass1 class">
-          <h6>Intro to Biology</h6>
-          <p>M/Th 2:00-3:50</p>
+          <h6><a href="https://info.rpi.edu/advising-learning-assistance" style="color:white">ALAC Resource</a></h6>
         </div>
         <div class="colClass2 class">
-          <h6>Comp Organization</h6>
-          <p>T/F 8:00-9:50</p>
+          <h6><a href="https://quacs.org/spring2024/#/" style="color:white">QuACS</a></h6>
         </div>
         <div class="colClass3 class">
-          <h6>Foundations of CS</h6>
-          <p>T/F 10:00-11:50</p>
+          <h6><a href="https://submitty.cs.rpi.edu/authentication/login" style="color:white">Submitty</a></h6>
         </div>
         <div class="colClass4 class">
-          <h6>Web Sys Development</h6>
-          <p>T/F 2:00-3:50</p>
+          <h6><a href ="https://sis.rpi.edu/" style="color:white">SIS</a></h6>
+        </div>
+        <div class="colClass4 class">
+          <h6><a href ="https://info.rpi.edu/" style="color:white">General Student Resources - RPInfo</a></h6>
         </div>
       </fieldset>
 
