@@ -49,6 +49,7 @@ fieldset legend {
 .muscle-group {
   padding: 15px;
   background-color: rgb(82, 82, 82);
+  font-size: 18px;
 }
 
 .accordion-body {
@@ -110,10 +111,6 @@ fieldset legend {
   font-size: x-large;
   border-radius: 50%;
   width: 40px;
-}
-
-.active-exercise {
-  display: none;
 }
 
 .muscle {
