@@ -61,9 +61,13 @@ fieldset legend {
   text-align: center;
 }
 
+#est-time {
+  padding-top: 25px;
+  padding-bottom: 15px;
+}
+
 #suggested-workout p {
-  margin-top: 15px;
-  margin-bottom: 0px;
+  padding-bottom: 20px;
 }
 
 .plus {
