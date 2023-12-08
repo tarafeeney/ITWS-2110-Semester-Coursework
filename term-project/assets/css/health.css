@@ -209,7 +209,8 @@ footer {
 
 .exercise {
   background-color: rgb(82, 82, 82);
-  padding: 5px 20px;
+  padding: 10px 20px;
   border-radius: 10px;
   list-style: none;
+  margin-bottom: 10px;
 }
