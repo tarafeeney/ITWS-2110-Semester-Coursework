@@ -82,9 +82,9 @@
               // Output data of each row
               while($row = $result->fetch_assoc()) {
                 echo '<div class="row assignment">
-                <div class="col-sm-8 assignmentName" style="height: 25px;"> <h6 style="font-size: 18px; margin-left: 15px; margin-top: 8px;">' . $row["assignmentName"] . '</h6></div>
+                <div class="col-sm-8 assignmentName"> <h6 style="font-size: 18px; margin-left: 15px; margin-top: 15;px;">' . $row["assignmentName"] . '</h6></div>
                 <div class="col-sm-4 assignmentDate">
-                  <p style="font-size: 18px; text-align: center; padding: 5px;">' . substr($row["assignmentDate"], 5) . '</p>
+                  <p style="font-size: 18px; text-align: center; padding: 5px; margin-top: 15px;">' . substr($row["assignmentDate"], 5) . '</p>
                 </div>
               </div>';
               }
