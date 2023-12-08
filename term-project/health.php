@@ -181,7 +181,11 @@
 
             const day = schedule.find((thisDay) => thisDay.day === today);
 
+            if (day) {
             dayofWeek.textContent = `${day.exercise}`;
+        } else {
+            dayofWeek.textContent = "No workout scheduled for today.";
+        }
         }
 
         document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
