@@ -157,7 +157,7 @@
         <legend>Today's Workout</legend>
         <section id="muscle-groups">
             <h4 id="dayofWeek" class="muscle-group" style="margin-left: 10%; border-radius: 10px; width: 80%; margin-bottom: 15px;"></h4>
-            <ul id="workout" style="list-style: none; width: 80%; margin-left: 8%; font-size: 18px;"></ul>
+            <ul id="workout" style="list-style: none; width: 80%; margin-left: 5%; font-size: 18px;"></ul>
         <h5>Estimated time:</h5>
         <p>1 hour</p>
         <a id="see-schedule" href="./weekly.php" style="margin-bottom: 25px;"> Put on schedule </a>
@@ -168,8 +168,8 @@
         function printWorkout() {
         const schedule = [
             {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 x 10), Overhead Press (3 x 10), Tricep Extensions (3 x 10)'},
-            {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3  x  10), Rows (3  x  10), Bicep Curls (3 x 10)'},
-            {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3  x  10), Rows (3  x  10), Bicep Curls (3  x  10)'},
+            {day: 'Tuesday', exercise: 'Pull Day', workout: 'Pull-ups (3  x  10), Rows (3  x  10), Bicep Curls (3 x 10)'},
+            {day: 'Friday', exercise: 'Pull Day', workout: 'Pull-ups (3  x  10), Rows (3  x  10), Bicep Curls (3  x  10)'},
             {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3  x  10), Calf Raises (2  x  20), Romanian Dead Lifts (3  x  10)'},
             {day: 'Thursday', exercise: 'Push Day', workout: 'Bench Press (3  x  10), Overhead Press (3  x  10), Tricep Extensions (3  x  10)'},
             {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3  x  10), Calf Raises (2  x  20), Romanian Dead Lifts (3  x  10)'},
