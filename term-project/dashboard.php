@@ -93,18 +93,19 @@ require("config.php");
 
           <div id="health-section">
           <fieldset id="suggested-workout">
-        <legend>Workout</legend>
-            <h4 id="dayofWeek" class="muscle-group"></h4>
-        <h5>Estimated time:</h5>
-        <p>1 hour</p>
-        <a id="see-schedule" href="./weekly.html"> See on schedule </a>
+            <legend>Workout</legend>
+            <h4 id="dayofWeek" class="muscle-group" style="margin-top: 15px; background-color: rgb(72,72,72); border-radius: 10px; padding: 15px 20px;"></h4>
+            <h5 id="est-time" style="padding-top: 20px; padding-bottom: 0px;">Estimated time:</h5>
+            <p style="padding-bottom: 20px;">1 hour</p>
+            <a id="see-schedule" href="./weekly.php" style="margin-bottom: 15px;"> See on schedule </a>
       </fieldset>
 
-    <!-- <script>
+    <script>
         function printWorkout() {
             const schedule = [
                 {day: 'Monday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
                 {day: 'Tuesday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
+                {day: 'Thursday', exercise: 'Push Day', workout: 'Bench Press (3 sets of 10), Overhead Press (3 sets of 10), Tricep Extensions (3 sets of 10)'},
                 {day: 'Friday', exercise: 'Pull Day', workout: '(Assisted or Unassisted) Pull-ups (3 sets of 10), Rows (3 sets of 10), Bicep Curls (3 sets of 10)'},
                 {day: 'Wednesday', exercise: 'Leg Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
                 {day: 'Saturday', exercise: 'Legs Day', workout: 'Squats (3 sets of 10), Calf Raises (2 sets of 20), Romanian Dead Lifts (3 sets of 10)'},
@@ -128,7 +129,7 @@ require("config.php");
 
         document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
         printWorkout();
-    </script> -->
+    </script>
 
           <fieldset id="trackers">
             <legend>Your Trackers</legend>
