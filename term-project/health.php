@@ -157,7 +157,7 @@
         <legend>Today's Workout</legend>
         <section id="muscle-groups">
             <h4 id="dayofWeek" class="muscle-group" style="margin-left: 10%; border-radius: 10px; width: 80%; margin-bottom: 15px;"></h4>
-            <ul id="workout" style="list-style: none; width: 90%; padding-left: 7%; font-size: 18px; background-color: none;"></ul>
+            <ul id="workout" style="list-style: none; width: 90%; padding-left: 10%; font-size: 18px; background-color: none;"></ul>
         <h5>Estimated time:</h5>
         <p>1 hour</p>
         <a id="see-schedule" href="./weekly.php" style="margin-bottom: 25px;"> Put on schedule </a>
