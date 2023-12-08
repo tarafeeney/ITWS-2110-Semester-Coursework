@@ -156,11 +156,11 @@
       <fieldset id="suggested-workout">
         <legend>Today's Workout</legend>
         <section id="muscle-groups">
-            <h4 id="dayofWeek" class="muscle-group" style="margin-left: 10%; border-radius: 10px; width: 80%; margin-bottom: 15px;"></h4>
+            <h4 id="dayofWeek" class="muscle-group" style="background-color: rgb(72,72,72); border-radius: 10px; padding: 10px; margin-left: 10%; width: 80%; margin-bottom: 25px;"></h4>
             <ul id="workout" style="list-style: none; width: 90%; padding-left: 10%; font-size: 18px; background-color: none;"></ul>
-        <h5>Estimated time:</h5>
+        <h5 style="margin-top: 25px;">Estimated time:</h5>
         <p>1 hour</p>
-        <a id="see-schedule" href="./weekly.php" style="margin-bottom: 25px;"> Put on schedule </a>
+        <a id="see-schedule" href="./weekly.php" style="margin-top: 20px; margin-bottom: 25px;"> Put on schedule </a>
       </fieldset>
       </section>
 
