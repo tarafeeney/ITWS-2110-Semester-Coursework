@@ -93,11 +93,11 @@ require("config.php");
 
           <div id="health-section">
           <fieldset id="suggested-workout">
-        <legend>Workout</legend>
-            <h4 id="dayofWeek" class="muscle-group"></h4>
-        <h5 id="est-time">Estimated time:</h5>
-        <p>1 hour</p>
-        <a id="see-schedule" href="./weekly.php"> See on schedule </a>
+            <legend>Workout</legend>
+            <h4 id="dayofWeek" class="muscle-group" style="padding-top: 15px;"></h4>
+            <h5 id="est-time" style="padding-top: 25px; padding-bottom: 15px;">Estimated time:</h5>
+            <p style="padding-bottom: 20px;">1 hour</p>
+            <a id="see-schedule" href="./weekly.php"> See on schedule </a>
       </fieldset>
 
     <script>
