@@ -201,7 +201,6 @@
         }
     }
 
-    document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
     printWorkout();
 
     </script>
