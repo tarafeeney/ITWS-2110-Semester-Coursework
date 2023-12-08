@@ -103,16 +103,16 @@
           <h6><a href="https://info.rpi.edu/advising-learning-assistance" style="color:white">ALAC Resource</a></h6>
         </div>
         <div class="colClass2 class">
-          <h6><a href="https://info.rpi.edu/advising-learning-assistance/learning-assistance/#TutoringServices" style="color:white">Tutoring Resource</a></h6>
+          <h6><a href="https://quacs.org/spring2024/#/" style="color:white">QuACS</a></h6>
         </div>
         <div class="colClass3 class">
-          <h6><a href="https://info.rpi.edu/advising-learning-assistance/advising" style="color:white">Advising</a></h6>
+          <h6><a href="https://submitty.cs.rpi.edu/authentication/login" style="color:white">Submitty</a></h6>
         </div>
         <div class="colClass4 class">
-          <h6><a href ="https://quacs.org/spring2024/#/" style="color:white">Schedule Help</a></h6>
+          <h6><a href ="https://sis.rpi.edu/" style="color:white">SIS</a></h6>
         </div>
         <div class="colClass4 class">
-          <h6><a href ="https://success.studentlife.rpi.edu/current-students/academic-and-personal-support/resources-students" style="color:white">Overall Student Help</a></h6>
+          <h6><a href ="https://info.rpi.edu/" style="color:white">General Student Resources - RPInfo</a></h6>
         </div>
       </fieldset>
 
