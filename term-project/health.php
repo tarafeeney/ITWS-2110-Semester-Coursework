@@ -182,20 +182,6 @@
             const day = schedule.find((thisDay) => thisDay.day === today);
 
             dayofWeek.textContent = `${day.exercise}`;
-
-            workouts = day.workout.split(', ').map(data => {
-                workout = document.createElement('li');
-                workout.classList.add("exercise");
-                workout.textContent = data;
-                return workout;
-            });
-            workouts.forEach(data => workoutList.appendChild(data));
-
-        }
-
-        function toggleWorkout() {
-            const workoutList = document.getElementById('workout');
-            workoutList.style.display = (workoutList.style.display === 'none') ? 'block' : 'none';
         }
 
         document.getElementById('dayofWeek').addEventListener('click', toggleWorkout);
