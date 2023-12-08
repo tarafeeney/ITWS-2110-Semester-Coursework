@@ -69,7 +69,7 @@
               />
             </div>
           </div>
-          <button id="add-assignment" type="submit">Add Assignment</button>
+          <button id="add-assignment" type="submit" style="width: 100%; margin-bottom: 15px;">Add Assignment</button>
         </form>
 
         <?php
@@ -82,9 +82,9 @@
               // Output data of each row
               while($row = $result->fetch_assoc()) {
                 echo '<div class="row assignment">
-                <div class="col-sm-8 assignmentName"> <h6>' . $row["assignmentName"] . '</h6></div>
+                <div class="col-sm-8 assignmentName"> <h6 style="font-size: 18px; margin-left: 15px; margin-top: 10px;">' . $row["assignmentName"] . '</h6></div>
                 <div class="col-sm-4 assignmentDate">
-                  <p>' . substr($row["assignmentDate"], 5) . '</p>
+                  <p style="font-size: 18px; text-align: center; margin-top: 10px;">' . substr($row["assignmentDate"], 5) . '</p>
                 </div>
               </div>';
               }
@@ -100,19 +100,19 @@
       <fieldset id="classes">
         <legend>Links to Resources</legend>
         <div class="colClass1 class">
-          <h6><a href="https://info.rpi.edu/advising-learning-assistance" style="color:white">ALAC Resource</a></h6>
+          <h6><a href="https://info.rpi.edu/advising-learning-assistance" style="color:white; text-decoration: none;">ALAC Resource</a></h6>
         </div>
         <div class="colClass2 class">
-          <h6><a href="https://quacs.org/spring2024/#/" style="color:white">QuACS</a></h6>
+          <h6><a href="https://quacs.org/spring2024/#/" style="color:white;text-decoration: none;">QuACS</a></h6>
         </div>
         <div class="colClass3 class">
-          <h6><a href="https://submitty.cs.rpi.edu/authentication/login" style="color:white">Submitty</a></h6>
+          <h6><a href="https://submitty.cs.rpi.edu/authentication/login" style="color:white; text-decoration: none;">Submitty</a></h6>
         </div>
         <div class="colClass4 class">
-          <h6><a href ="https://sis.rpi.edu/" style="color:white">SIS</a></h6>
+          <h6><a href ="https://sis.rpi.edu/" style="color:white;text-decoration: none;">SIS</a></h6>
         </div>
         <div class="colClass4 class">
-          <h6><a href ="https://info.rpi.edu/" style="color:white">General Student Resources - RPInfo</a></h6>
+          <h6><a href ="https://info.rpi.edu/" style="color:white; text-decoration: none;">RPInfo</a></h6>
         </div>
       </fieldset>
 
@@ -124,14 +124,6 @@
       </fieldset>
 
       </div>
-
-      <!-- <fieldset id="widget1"> 
-        <legend>Study Music Suggestions</legend>
-        <div class="widgets-container">
-            <div class="widget1">
-                <iframe style="border-radius: 12px;" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8NTLI2TtZa6?utm_source=generator" width="100%" height="400" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            </div>
-        </div> -->
         
       </fieldset>
       <fieldset id="widget2"> 
