@@ -100,16 +100,16 @@
       <fieldset id="classes">
         <legend>Links to Resources</legend>
         <div class="colClass1 class">
-          <h6><a href="https://info.rpi.edu/advising-learning-assistance" style="color:white">ALAC Resource</a></h6>
+          <h6><a href="https://info.rpi.edu/advising-learning-assistance" style="color:white; text-decoration: none;">ALAC Resource</a></h6>
         </div>
         <div class="colClass2 class">
-          <h6><a href="https://quacs.org/spring2024/#/" style="color:white">QuACS</a></h6>
+          <h6><a href="https://quacs.org/spring2024/#/" style="color:white;text-decoration: none;">QuACS</a></h6>
         </div>
         <div class="colClass3 class">
-          <h6><a href="https://submitty.cs.rpi.edu/authentication/login" style="color:white">Submitty</a></h6>
+          <h6><a href="https://submitty.cs.rpi.edu/authentication/login" style="color:white; text-decoration: none;">Submitty</a></h6>
         </div>
         <div class="colClass4 class">
-          <h6><a href ="https://sis.rpi.edu/" style="color:white">SIS</a></h6>
+          <h6><a href ="https://sis.rpi.edu/" style="color:white;text-decoration: none;">SIS</a></h6>
         </div>
         <div class="colClass4 class">
           <h6><a href ="https://info.rpi.edu/" style="color:white; text-decoration: none;">RPInfo</a></h6>
