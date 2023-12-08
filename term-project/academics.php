@@ -69,7 +69,7 @@
               />
             </div>
           </div>
-          <button id="add-assignment" type="submit" style="width: 90%; margin-left: 5%;">Add Assignment</button>
+          <button id="add-assignment" type="submit" style="width: 100%; margin-bottom: 15px;">Add Assignment</button>
         </form>
 
         <?php
