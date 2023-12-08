@@ -46,6 +46,10 @@ fieldset legend {
   padding: 20px;
 }
 
+#suggested-workout li {
+  padding-bottom: 8px;
+}
+
 .muscle-group {
   padding: 15px;
   background-color: rgb(82, 82, 82);
