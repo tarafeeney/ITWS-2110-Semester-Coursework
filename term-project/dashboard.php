@@ -95,9 +95,9 @@ require("config.php");
           <fieldset id="suggested-workout">
             <legend>Workout</legend>
             <h4 id="dayofWeek" class="muscle-group" style="padding-top: 15px;"></h4>
-            <h5 id="est-time" style="padding-top: 25px; padding-bottom: 15px;">Estimated time:</h5>
+            <h5 id="est-time" style="padding-top: 20px; padding-bottom: 0px;">Estimated time:</h5>
             <p style="padding-bottom: 20px;">1 hour</p>
-            <a id="see-schedule" href="./weekly.php"> See on schedule </a>
+            <a id="see-schedule" href="./weekly.php" style="margin-bottom: 15px;"> See on schedule </a>
       </fieldset>
 
     <script>
